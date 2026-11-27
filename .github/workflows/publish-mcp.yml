@@ -66,7 +66,7 @@ jobs:
       - name: Build the wheel, the source distribution and the npm tarball (the same file the build check runs on every push; it publishes nothing)
         run: bash build_packages.sh
 
-      - name: The built packages start, answer the four tools and refuse an altered folder (installed in throwaway environments)
+      - name: The built packages start, answer the tools and refuse an altered folder (installed in throwaway environments)
         env:
           AUTHORITY_RISK_SLOW: "1"
         run: python3 -m unittest tests.test_install -v
@@ -127,5 +127,5 @@ jobs:
           npm install --global npm@^11.5.1 --silent
           npm --version
 
-      - name: Publish the tarball built above (provenance is recorded automatically for a public repository)
-        run: npm publish dist-npm/authority-risk-mcp-*.tgz --access public
+      - name: Publish the tarball built above (provenance is asked for explicitly: the publish fails if it cannot be recorded)
+        run: npm publish dist-npm/authority-risk-mcp-*.tgz --access public --provenance

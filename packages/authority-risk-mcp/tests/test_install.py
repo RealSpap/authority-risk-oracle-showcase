@@ -63,12 +63,12 @@ class TestInstalled(unittest.TestCase):
 
     def test_the_installed_python_command_answers_the_four_tools_and_refuses_an_altered_folder(self):
         cmd = [os.path.join(self.venv, "bin", "authority-risk-mcp")]
-        v = subprocess.run(cmd + ["--version"], capture_output=True, text=True); self.assertEqual(v.stdout.strip(), "authority-risk-mcp 0.1.0")
+        v = subprocess.run(cmd + ["--version"], capture_output=True, text=True); self.assertEqual(v.stdout.strip(), "authority-risk-mcp 0.1.1")
         self.check_session(cmd)
 
     def test_the_installed_npm_command_does_the_same_through_the_launcher(self):
         cmd = [os.path.join(self.proj, "node_modules", ".bin", "authority-risk-mcp")]
-        v = subprocess.run(cmd + ["--version"], capture_output=True, text=True); self.assertEqual(v.stdout.strip(), "authority-risk-mcp 0.1.0")
+        v = subprocess.run(cmd + ["--version"], capture_output=True, text=True); self.assertEqual(v.stdout.strip(), "authority-risk-mcp 0.1.1")
         self.check_session(cmd)
 
     def test_the_npm_launcher_says_what_is_missing_when_there_is_no_python(self):
@@ -78,16 +78,16 @@ class TestInstalled(unittest.TestCase):
 
     def test_both_packages_carry_the_same_name_version_licence_and_registry_name_and_no_private_detail(self):
         py = open(os.path.join(self.src, "pyproject.toml"), encoding="utf-8").read(); pj = json.load(open(os.path.join(self.src, "npm", "package.json")))
-        self.assertIn('name = "authority-risk-mcp"', py); self.assertIn('version = "0.1.0"', py); self.assertEqual((pj["name"], pj["version"], pj["license"], pj["author"]), ("authority-risk-mcp", "0.1.0", "MIT", "RealSpap"))
+        self.assertIn('name = "authority-risk-mcp"', py); self.assertIn('version = "0.1.1"', py); self.assertEqual((pj["name"], pj["version"], pj["license"], pj["author"]), ("authority-risk-mcp", "0.1.1", "MIT", "RealSpap <contact@realspap.com>"))
         self.assertEqual(pj["mcpName"], "io.github.RealSpap/authority-risk-mcp"); self.assertIn("mcp-name: io.github.RealSpap/authority-risk-mcp", open(os.path.join(self.src, "README.md"), encoding="utf-8").read())
         self.assertEqual(pj["repository"]["url"], "git+https://github.com/RealSpap/authority-risk-oracle-showcase.git")
-        sj = json.load(open(os.path.join(self.src, "server.json"))); self.assertEqual(sj["name"], pj["mcpName"]); self.assertEqual({p["registryType"] for p in sj["packages"]}, {"pypi", "npm"}); self.assertTrue(all(p["version"] == "0.1.0" and p["identifier"] == "authority-risk-mcp" for p in sj["packages"]))
+        sj = json.load(open(os.path.join(self.src, "server.json"))); self.assertEqual(sj["name"], pj["mcpName"]); self.assertEqual({p["registryType"] for p in sj["packages"]}, {"pypi", "npm"}); self.assertTrue(all(p["version"] == "0.1.1" and p["identifier"] == "authority-risk-mcp" for p in sj["packages"]))
         import re
         blob = "".join(open(f, encoding="utf-8", errors="ignore").read() for f in glob.glob(os.path.join(self.src, "**", "*"), recursive=True) if os.path.isfile(f) and not f.endswith((".tgz", ".pyc")) and "/_vendor/" not in f and "/npm/python/" not in f)
-        for needle in (r"@[A-Za-z0-9.-]+\.(com|org|net|io|ch|fr)\b", "/" + "Users/", "cer" + "veau|anthro" + "pic|Claude Code|Co-Authored|Generated with", r"\b(S[p]ap)\b(?!\w)"):
+        for needle in (r"@[A-Za-z0-9.-]+\.(com|org|net|io|ch|fr)\b", "/" + "Users/", "cer" + "veau|anthro" + "pic|Cl" + "aude|Co-Authored|Generated with", r"\b(S[p]ap)\b(?!\w)"):
             for m in re.finditer(needle, blob, re.I):
                 s = blob[max(0, m.start() - 30):m.end() + 30].replace("\n", " ")
-                self.assertTrue("github.com" in s or "RealSpap" in s or "example." in s or "noreply" in s or "mcp.so" in s, "private detail? %r" % s)
+                self.assertTrue("github.com" in s or "RealSpap" in s or "example." in s or "noreply" in s or "mcp.so" in s or "contact@realspap.com" in s, "private detail? %r" % s)
         self.assertEqual(glob.glob(os.path.join(self.src, "**", "*.pem"), recursive=True) + glob.glob(os.path.join(self.src, "**", ".env*"), recursive=True), [])
 
     @unittest.skipUnless(os.environ.get("AUTHORITY_RISK_LIVE") == "1", "set AUTHORITY_RISK_LIVE=1 to call the installed server against the real watch-data branch")

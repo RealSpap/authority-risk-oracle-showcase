@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "authority-risk-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "Read-only MCP server: who can change a smart contract, how fast, and how strong the setup is. Reads the signed files of the Authority Risk Oracle Watch."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "RealSpap" }]
+authors = [{ name = "RealSpap", email = "contact@realspap.com" }]
 keywords = ["mcp", "model-context-protocol", "smart-contracts", "security", "defi", "admin-keys", "multisig", "timelock", "ai-agents"]
 classifiers = [
   "Development Status :: 4 - Beta",

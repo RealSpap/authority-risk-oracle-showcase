@@ -14,15 +14,15 @@ The workflow `.github/workflows/publish-mcp.yml` holds no secret. PyPI and npm e
 
 1. The lot that adds `packages/authority-risk-mcp` and the workflow is pushed to `main` (the tag must contain the workflow file).
 2. Check the three version numbers agree (`pyproject.toml`, `npm/package.json`, `server.json`); the workflow refuses otherwise.
-3. Tag and push the tag yourself: `git tag mcp-v0.1.0 && git push origin mcp-v0.1.0`.
-4. GitHub > Actions > "Publish authority-risk-mcp" > Run workflow > "Use workflow from": Tag `mcp-v0.1.0`. It tests, builds, installs both packages in throwaway environments and calls the tools; then it waits for you at `pypi` and `npm`.
+3. Tag and push the tag yourself: `git tag mcp-v0.1.1 && git push origin mcp-v0.1.1`.
+4. GitHub > Actions > "Publish authority-risk-mcp" > Run workflow > "Use workflow from": Tag `mcp-v0.1.1`. It tests, builds, installs both packages in throwaway environments and calls the tools; then it waits for you at `pypi` and `npm`.
 5. Approve `pypi`, then `npm`. Check `pip index versions authority-risk-mcp` and `npm view authority-risk-mcp`.
 6. **Registry.** With both packages published, in `packages/authority-risk-mcp`: `mcp-publisher login github` (device code in a browser), then `mcp-publisher publish`. The registry checks `mcpName` in the npm package and the `mcp-name:` line in the PyPI README against `server.json`. Then check: `curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.RealSpap/authority-risk-mcp"`.
-7. **Try it as a user:** `uvx authority-risk-mcp --version` and `npx -y authority-risk-mcp --version`, then the configuration block of the README in Claude Desktop or Cursor.
+7. **Try it as a user:** `uvx authority-risk-mcp --version` and `npx -y authority-risk-mcp --version`, then the configuration block of the README in an MCP client.
 
 ## If something is wrong after a release
 
-PyPI: "yank" the version in the project's page (it stays installable by exact pin). npm: `npm deprecate authority-risk-mcp@0.1.0 "reason"`. Neither can be deleted and re-used: fix forward with 0.1.1.
+PyPI: "yank" the version in the project's page (it stays installable by exact pin). npm: `npm deprecate authority-risk-mcp@<version> "reason"`. Neither can be deleted and re-used: fix forward with the next patch version.
 
 ## The build is checked before any tag
 

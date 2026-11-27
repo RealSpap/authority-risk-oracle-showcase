@@ -39,6 +39,17 @@ class NotRead(Exception):
     """The files could not be fetched (no network, a 404, a timeout): unknown, not tampered."""
 
 
+def _plain_rel(rel):
+    """A manifest path is read or written only if it is a plain relative name: ASCII, printable, no backslash, none of : * ? " < > |, no empty / '.' / '..' segment, no segment ending in a dot or a space."""
+    if not rel or not (rel.isascii() and rel.isprintable()) or "\\" in rel or rel.startswith("/") or any(c in rel for c in ':*?"<>|'): return False   # also the characters a Windows path treats as a drive, a stream or a wildcard
+    return all(s not in ("", ".", "..") and not s.endswith((".", " ")) for s in rel.split("/"))
+
+
+def _inside(path, root):
+    root = os.path.realpath(root)
+    return os.path.commonpath([os.path.realpath(path), root]) == root
+
+
 def _loopback(host):
     return host in ("127.0.0.1", "localhost", "[::1]", "::1")
 
@@ -188,24 +199,22 @@ class Store:
             ts.append(ra)
         return (self.now() - min(ts)) / 3600 if ts else None
 
-    @staticmethod
-    def _plain(rel):
-        """A manifest name that stays inside the folder: relative, no `..`, no backslash, no empty part, no NUL. The producer refuses the others; a reader must not write what a manifest names without the same rule."""
-        parts = str(rel).split("/")
-        return bool(rel) and "\\" not in rel and "\0" not in rel and not rel.startswith("/") and all(p not in ("", ".", "..") for p in parts)
-
     def _wanted(self, m):
-        return sorted(r for r in m["files"] if self._plain(r) and (r in NEEDED or any(r.startswith(p) for p in NEEDED_PREFIX) and r.endswith(".json")))
+        # a name that is not a plain relative name is never asked for nor written (the head already ignored the doubtful ones; its test pins that); two names that differ only by case are refused
+        w = sorted(r for r in m["files"] if _plain_rel(r) and (r in NEEDED or any(r.startswith(p) for p in NEEDED_PREFIX) and r.endswith(".json")))
+        if len({r.casefold() for r in w}) != len(w): raise IntegrityFailed("the manifest lists two paths that differ only by case")
+        return w
 
     def _check_local(self, m):
         # a file the folder has and the signed manifest does not list is a file nobody signed: it must not be read as if it were verified
         present = [r for r in NEEDED if os.path.isfile(os.path.join(self.data_dir, r))]
         sdir = os.path.join(self.data_dir, "scores")
         if os.path.isdir(sdir): present += ["scores/" + n for n in sorted(os.listdir(sdir)) if n.endswith(".json")]
-        unlisted = [r for r in present if r not in m["files"]]
-        if unlisted: raise IntegrityFailed("%s in the folder is not listed in the signed manifest: nobody signed it" % ", ".join(unlisted[:3]))
+        wanted_ = set(self._wanted(m)); unlisted = [r for r in present if r not in wanted_]
+        if unlisted: raise IntegrityFailed("%s in the folder is not listed in the signed manifest, or its name is not a plain relative name: nobody signed it" % ", ".join(unlisted[:3]))
         for rel in self._wanted(m):
             p = os.path.join(self.data_dir, rel)
+            if not _inside(p, self.data_dir): raise IntegrityFailed("%s leaves the folder" % rel)
             if not os.path.isfile(p): continue   # a file the folder does not have is a file not read, which the tools say
             if hashlib.sha256(open(p, "rb").read()).hexdigest() != m["files"][rel]: raise IntegrityFailed("%s in the folder does not match its signature.json" % rel)
 
@@ -214,7 +223,9 @@ class Store:
         try:
             for rel in self._wanted(m):
                 data = self._fetch_any(rel, expect_sha=m["files"][rel])
-                dest = os.path.join(new, rel); os.makedirs(os.path.dirname(dest), exist_ok=True); open(dest, "wb").write(data)
+                dest = os.path.join(new, rel)
+                if not _inside(dest, new): raise IntegrityFailed("%s leaves the folder" % rel)
+                os.makedirs(os.path.dirname(dest), exist_ok=True); open(dest, "wb").write(data)
         except BaseException:
             shutil.rmtree(new, ignore_errors=True); raise
         old = self._tmp; self._tmp = new; self._dir = new

@@ -1105,18 +1105,28 @@
    "chain": "ethereum",
    "timelock": "Arbitrum L1 Timelock",
    "what": "nested timelock"
+  },
+  "arbitrum:0x5f5e4892bab94d94dc57a3edea3c138167c4df0f:0x45df550e6be80ad04db7341b9919101f5b8638341fdc317bf683d2cc87a90b23": {
+   "outcome": "warned",
+   "first_seen_utc": "2026-11-28T19:00:47Z",
+   "due_utc": "2026-12-12T18:04:29Z",
+   "notice_hours": 335.1,
+   "state": "queued",
+   "chain": "arbitrum",
+   "timelock": "arbitrum timelock 0x5f5e\u2026df0f, found by the independent reader (1 tracked contract)",
+   "what": "parameter change"
   }
  },
- "updated_utc": "2026-11-28T13:00:55Z",
+ "updated_utc": "2026-11-28T19:00:47Z",
  "summary": {
   "since_utc": "2026-10-12T08:35:43Z",
-  "warned": 76,
+  "warned": 77,
   "seen_without_notice": 0,
   "missed": 1,
   "baseline": 26,
-  "warned_with_a_known_notice": 76,
+  "warned_with_a_known_notice": 77,
   "shortest_notice_hours": 14.0,
-  "median_notice_hours": 21.4,
+  "median_notice_hours": 21.6,
   "note": "warned: seen while queued and not yet executable (the notice is real); seen_without_notice: still queued but already executable when first seen; missed: queued after the ledger started and already applied when first seen (faster than the 6-hour cadence); baseline: applied before the ledger started, counted as neither."
  }
 }

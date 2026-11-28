@@ -1,10 +1,10 @@
 {
- "run_utc": "2026-11-28T13:00:55Z",
+ "run_utc": "2026-11-28T19:00:47Z",
  "state": "degraded",
  "health": {
   "state": "degraded",
   "reasons": [
-   "role scan incomplete on 1 oracle(s) (hyperliquid-hyperevm), 836994 blocks not read yet: a role event inside them was not seen yet"
+   "role scan incomplete on 1 oracle(s) (hyperliquid-hyperevm), 738837 blocks not read yet: a role event inside them was not seen yet"
   ]
  },
  "findings": {
@@ -15,7 +15,7 @@
   ]
  },
  "reasons": [
-  "role scan incomplete on 1 oracle(s) (hyperliquid-hyperevm), 836994 blocks not read yet: a role event inside them was not seen yet",
+  "role scan incomplete on 1 oracle(s) (hyperliquid-hyperevm), 738837 blocks not read yet: a role event inside them was not seen yet",
   "1 retired target(s) listed apart, not counted stale (information, no change of state; names in latest.json `retired`)",
   "3 second-opinion disagreement(s) to review",
   "9 second-opinion disagreement(s) corroborated: the reader itself read and verified a second, weaker authority path on chain (listed in second_opinion.json under corroborated_disagreements with the facts read, recomputed at every run, not counted as a disagreement to review)",
@@ -31,7 +31,7 @@
   "retired": 1,
   "alarms": 0,
   "unread": [],
-  "role_scan_behind_blocks": 836994,
+  "role_scan_behind_blocks": 738837,
   "chain_ok": true,
   "chain_entries": 445,
   "signed": true,
@@ -47,12 +47,12 @@
   },
   "methodology_mixed": 0,
   "disputes_open": 0,
-  "review_items": 30
+  "review_items": 48
  },
  "what": "the run's health in one record: ok / degraded / alarm with the reasons; written by scripts/run_status.py after every Watch run",
- "main_last_commit_age_days": 0,
+ "main_last_commit_age_days": 1,
  "runs_7d": 28,
- "previous_run_utc": "2026-11-28T07:00:49Z",
+ "previous_run_utc": "2026-11-28T13:00:55Z",
  "hours_since_previous_run": 6.0,
- "run_id": "46147417020.1"
+ "run_id": "46178852652.1"
 }

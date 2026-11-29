@@ -38,9 +38,7 @@ python3 integrations/authority_facts_gate_strict.py https://realspap.github.io/o
 # label of a Uniswap v3 factory on Robinhood Chain mainnet (chain ID 4663)
 ```
 
-This command is expected to end with a refusal (exit 1): the label says it did not read how many keys it takes to move this contract, and `--strict` refuses a label that lists anything it did not read. A refusal is a message, not a score, and not a failure of the command.
-
-The label is that same Uniswap v3 factory on Robinhood Chain mainnet (chain ID 4663).
+This command is expected to end with a refusal (exit 1): the label says it did not read how many keys it takes to move this contract, and `--strict` refuses a label that lists anything it did not read. A refusal is a message, not a score, and not a failure of the command. The label is that same Uniswap v3 factory on Robinhood Chain mainnet (chain ID 4663).
 
 - **A score is not a status.** A contract can score 100 and be `UNVERIFIED`, and none of these commands reads the status: [details](docs/LIMITS.md#a-score-is-not-a-status).
 - **The composite on the chain is not the cap.** For Robinhood Chain rollup contracts, `l1CappedComposite` (lower than the on-chain composite of command 2, both in `api/scores.json`) is published in `api/scores.json` only: [details](docs/LIMITS.md#the-composite-on-the-chain-is-not-the-cap).

@@ -50,10 +50,10 @@
      "timestamp": 1795795828
     }
    ],
-   "control": 44,
+   "control": 59,
    "status": "ok",
-   "fromBlock": 120099887,
-   "toBlock": 125237486,
+   "fromBlock": 120284145,
+   "toBlock": 125416719,
    "days_read": 7
   },
   {
@@ -107,8 +107,8 @@
    ],
    "control": 23,
    "status": "ok",
-   "fromBlock": 26465532,
-   "toBlock": 26515791,
+   "fromBlock": 26467328,
+   "toBlock": 26517586,
    "days_read": 7
   },
   {
@@ -117,8 +117,8 @@
    "events": [],
    "control": 24,
    "status": "ok",
-   "fromBlock": 526319927,
-   "toBlock": 528358954,
+   "fromBlock": 526384404,
+   "toBlock": 528420677,
    "days_read": 7
   },
   {
@@ -127,8 +127,8 @@
    "events": [],
    "control": null,
    "status": "UNREAD (call budget exhausted)",
-   "fromBlock": 60492452,
-   "toBlock": 63516456,
+   "fromBlock": 60600407,
+   "toBlock": 63624407,
    "days_read": 7
   },
   {
@@ -137,8 +137,8 @@
    "events": [],
    "control": 1,
    "status": "ok",
-   "fromBlock": 50154045,
-   "toBlock": 51277677,
+   "fromBlock": 50194218,
+   "toBlock": 51317885,
    "days_read": 7
   },
   {
@@ -346,119 +346,20 @@
    ],
    "control": 13,
    "status": "ok",
-   "fromBlock": 38344047,
-   "toBlock": 38918260,
+   "fromBlock": 38365644,
+   "toBlock": 38939857,
    "days_read": 7
   },
   {
    "ecosystem": "monad",
    "safes": 13,
-   "events": [
-    {
-     "name": "AddedOwner",
-     "value": "0x3103\u20264256",
-     "block": 126184977,
-     "tx": "bf9ea0cf4e12b829dc4a2770757b3b97192c3e15edd9776e565d24fe40a1293e",
-     "safe": "0xdA3da5c8f93c0B7630412B8cd7dE571011Df8963",
-     "groups": [
-      "euler_dao"
-     ],
-     "timestamp": 1795880265
-    },
-    {
-     "name": "AddedOwner",
-     "value": "0x754c\u2026C802",
-     "block": 126184977,
-     "tx": "bf9ea0cf4e12b829dc4a2770757b3b97192c3e15edd9776e565d24fe40a1293e",
-     "safe": "0xdA3da5c8f93c0B7630412B8cd7dE571011Df8963",
-     "groups": [
-      "euler_dao"
-     ],
-     "timestamp": 1795880265
-    },
-    {
-     "name": "AddedOwner",
-     "value": "0xE8D1\u202606C5",
-     "block": 126184977,
-     "tx": "bf9ea0cf4e12b829dc4a2770757b3b97192c3e15edd9776e565d24fe40a1293e",
-     "safe": "0xdA3da5c8f93c0B7630412B8cd7dE571011Df8963",
-     "groups": [
-      "euler_dao"
-     ],
-     "timestamp": 1795880265
-    },
-    {
-     "name": "AddedOwner",
-     "value": "0x62F1\u2026897c",
-     "block": 126184977,
-     "tx": "bf9ea0cf4e12b829dc4a2770757b3b97192c3e15edd9776e565d24fe40a1293e",
-     "safe": "0xdA3da5c8f93c0B7630412B8cd7dE571011Df8963",
-     "groups": [
-      "euler_dao"
-     ],
-     "timestamp": 1795880265
-    },
-    {
-     "name": "RemovedOwner",
-     "value": "0x6dfb\u2026E58e",
-     "block": 126184977,
-     "tx": "bf9ea0cf4e12b829dc4a2770757b3b97192c3e15edd9776e565d24fe40a1293e",
-     "safe": "0xdA3da5c8f93c0B7630412B8cd7dE571011Df8963",
-     "groups": [
-      "euler_dao"
-     ],
-     "timestamp": 1795880265
-    },
-    {
-     "name": "RemovedOwner",
-     "value": "0x4236\u2026eF60",
-     "block": 126184977,
-     "tx": "bf9ea0cf4e12b829dc4a2770757b3b97192c3e15edd9776e565d24fe40a1293e",
-     "safe": "0xdA3da5c8f93c0B7630412B8cd7dE571011Df8963",
-     "groups": [
-      "euler_dao"
-     ],
-     "timestamp": 1795880265
-    },
-    {
-     "name": "RemovedOwner",
-     "value": "0x91Ef\u202690dE",
-     "block": 126184977,
-     "tx": "bf9ea0cf4e12b829dc4a2770757b3b97192c3e15edd9776e565d24fe40a1293e",
-     "safe": "0xdA3da5c8f93c0B7630412B8cd7dE571011Df8963",
-     "groups": [
-      "euler_dao"
-     ],
-     "timestamp": 1795880265
-    },
-    {
-     "name": "RemovedOwner",
-     "value": "0x6901\u2026fc9a",
-     "block": 126184977,
-     "tx": "bf9ea0cf4e12b829dc4a2770757b3b97192c3e15edd9776e565d24fe40a1293e",
-     "safe": "0xdA3da5c8f93c0B7630412B8cd7dE571011Df8963",
-     "groups": [
-      "euler_dao"
-     ],
-     "timestamp": 1795880265
-    },
-    {
-     "name": "RemovedOwner",
-     "value": "0x48f4\u2026b51e",
-     "block": 126184977,
-     "tx": "bf9ea0cf4e12b829dc4a2770757b3b97192c3e15edd9776e565d24fe40a1293e",
-     "safe": "0xdA3da5c8f93c0B7630412B8cd7dE571011Df8963",
-     "groups": [
-      "euler_dao"
-     ],
-     "timestamp": 1795880265
-    }
-   ],
-   "control": 1,
-   "status": "ok",
-   "fromBlock": 126144773,
-   "toBlock": 126230692,
-   "days_read": 0.3
+   "events": [],
+   "control": 0,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 6 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 126216358,
+   "toBlock": 126302286,
+   "days_read": 0.3,
+   "control_witness": 6
   },
   {
    "ecosystem": "hyperliquid",
@@ -466,8 +367,8 @@
    "events": [],
    "control": 2,
    "status": "ok",
-   "fromBlock": 52234240,
-   "toBlock": 52497703,
+   "fromBlock": 52256202,
+   "toBlock": 52519665,
    "days_read": 3.0
   }
  ]

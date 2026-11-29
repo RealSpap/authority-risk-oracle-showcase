@@ -384,7 +384,7 @@
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 86400,
    "grace": 1209600,
-   "window_blocks": 3768224,
+   "window_blocks": 3578698,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -397,25 +397,10 @@
    "address": "0x4d6ce4f4498d59eed397bcbc687805a07f9b2346",
    "family": "oz",
    "status": "ok",
-   "queued_events": 95,
+   "queued_events": 94,
    "latest_queued": 1795711002,
    "pending": [],
    "recent": [
-    {
-     "block": 524795322,
-     "tx": "0x1fa9b1023b635f2a78ba24c3be0fc9bb7813c27f6c988acb2b1a790188e72154",
-     "id": "0xe7f3cd54d77c68bb907bd096fa6d8623f06110fbb6ccb3d29063fe15f3f7649d",
-     "index": 0,
-     "target": "0x5126A82E52F78B73fdE29B0D9800170e77AbfdcA",
-     "value": 0,
-     "selector": "0xd59b2fdb",
-     "delay": 86400,
-     "signature": "setLzDelegate(address)",
-     "calls": 1,
-     "still_queued": false,
-     "queued_at": 1794845271,
-     "decoded": "parameter change"
-    },
     {
      "block": 525661291,
      "tx": "0xd0b7d32f325cd154329746e24930c3dcb27da594e8f2f3a1ffdd5a330b75f5d4",
@@ -495,7 +480,7 @@
    "discovered": true,
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 86400,
-   "window_blocks": 3768224,
+   "window_blocks": 3578698,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -547,7 +532,7 @@
    "discovered": true,
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 1209600,
-   "window_blocks": 3744891,
+   "window_blocks": 3557647,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -829,7 +814,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 0,
    "window_blocks": 3000000,
-   "window_days_est": 4.1,
+   "window_days_est": 4.5,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x87673a619fc4f3fc08068a0bb04f60aa2d04ca62"
@@ -881,7 +866,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 86400,
    "window_blocks": 3000000,
-   "window_days_est": 4.1,
+   "window_days_est": 4.6,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x14b107cf534239c59571b066cb6497a321da897c"
@@ -901,7 +886,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 86400,
    "window_blocks": 3000000,
-   "window_days_est": 4.2,
+   "window_days_est": 4.7,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x5c98b2d892b37c9a1d3b69472bddc172a64cdc09"
@@ -942,9 +927,9 @@
    ]
   }
  ],
- "discovered_utc": "2026-11-28T19:13:35Z",
+ "discovered_utc": "2026-11-29T01:13:39Z",
  "discovered": 16,
- "squads_utc": "2026-11-28T19:19:33Z",
+ "squads_utc": "2026-11-29T01:19:34Z",
  "not_shown": [
   "squads"
  ]

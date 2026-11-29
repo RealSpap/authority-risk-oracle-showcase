@@ -1,6 +1,6 @@
 # HELP aro_run_timestamp_seconds UTC time of the last Watch run (Unix seconds)
 # TYPE aro_run_timestamp_seconds gauge
-aro_run_timestamp_seconds 1795892447
+aro_run_timestamp_seconds 1795914046
 # HELP aro_oracle_read 1 when the oracle was read at the last run, 0 when it was not (its targets are then unknown, not zero)
 # TYPE aro_oracle_read gauge
 aro_oracle_read{oracle="Robinhood Chain"} 1
@@ -27,7 +27,7 @@ aro_oracle_targets{oracle="Solana (Devnet)"} 26
 # TYPE aro_oracle_stale_targets gauge
 aro_oracle_stale_targets{oracle="Robinhood Chain"} 0
 aro_oracle_stale_targets{oracle="Ethereum L1 (Sepolia)"} 0
-aro_oracle_stale_targets{oracle="Arbitrum (Sepolia)"} 0
+aro_oracle_stale_targets{oracle="Arbitrum (Sepolia)"} 13
 aro_oracle_stale_targets{oracle="Base (Sepolia)"} 0
 aro_oracle_stale_targets{oracle="Tempo (Moderato)"} 0
 aro_oracle_stale_targets{oracle="Plasma"} 0
@@ -39,12 +39,12 @@ aro_oracle_stale_targets{oracle="Solana (Devnet)"} 0
 aro_targets 203
 # HELP aro_targets_stale Targets whose score is stale
 # TYPE aro_targets_stale gauge
-aro_targets_stale 0
+aro_targets_stale 13
 # HELP aro_status The run's health, one series per state, 1 for the current one
 # TYPE aro_status gauge
 aro_status{state="ok"} 0
-aro_status{state="degraded"} 1
-aro_status{state="alarm"} 0
+aro_status{state="degraded"} 0
+aro_status{state="alarm"} 1
 # HELP aro_chain_ok 1 when the hash-chained event log verifies
 # TYPE aro_chain_ok gauge
 aro_chain_ok 1
@@ -55,7 +55,7 @@ aro_signed 1
 # TYPE aro_alerts_active gauge
 aro_alerts_active{severity="high"} 1
 aro_alerts_active{severity="medium"} 2
-aro_alerts_active{severity="info"} 60
+aro_alerts_active{severity="info"} 47
 # HELP aro_second_opinion Targets by verdict of the independent reader
 # TYPE aro_second_opinion gauge
 aro_second_opinion{result="agree"} 135
@@ -282,19 +282,19 @@ aro_target_score{chain="tempo-moderato",target="0x10ee9aac980a180dd4dcfc96c746d6
 aro_target_score{chain="tempo-moderato",target="0xe80694d6fec5d676ad4b7d51478559be8cc54f3e"} 9
 # HELP aro_target_stale 1 when the score is stale
 # TYPE aro_target_stale gauge
-aro_target_stale{chain="arbitrum-sepolia",target="0x3c3d99fd298f679dbc2cecd132b4ec4d0f5e6e72"} 0
-aro_target_stale{chain="arbitrum-sepolia",target="0x1a3c9b1d2f0529d97f2afc5136cc23e58f1fd35b"} 0
-aro_target_stale{chain="arbitrum-sepolia",target="0xe23b4ae3624fb6f7cdef29bc8ead912f1ede6886"} 0
-aro_target_stale{chain="arbitrum-sepolia",target="0x423552c0f05baccac5bfa91c6dcf1dc53a0a1641"} 0
-aro_target_stale{chain="arbitrum-sepolia",target="0xa97684ead0e402dc232d5a977953df7ecbab3cdb"} 0
-aro_target_stale{chain="arbitrum-sepolia",target="0x9c4ec768c28520b50860ea7a15bd7213a9ff58bf"} 0
-aro_target_stale{chain="arbitrum-sepolia",target="0x888888888889758f76e7103c6cbf23abbf58f946"} 0
-aro_target_stale{chain="arbitrum-sepolia",target="0x52aa899454998be5b000ad077a46bbe360f4e497"} 0
-aro_target_stale{chain="arbitrum-sepolia",target="0x1f98431c8ad98523631ae4a59f267346ea31f984"} 0
-aro_target_stale{chain="arbitrum-sepolia",target="0x489ee077994b6658eafa855c308275ead8097c4a"} 0
-aro_target_stale{chain="arbitrum-sepolia",target="0x6bd780e7fdf01d77e4d475c821f1e7ae05409072"} 0
-aro_target_stale{chain="arbitrum-sepolia",target="0xffa10065ce1d1c42fabc46e06b84ed8ffeb4bae5"} 0
-aro_target_stale{chain="arbitrum-sepolia",target="0xff162c694eaa571f685030649814282ea457f169"} 0
+aro_target_stale{chain="arbitrum-sepolia",target="0x3c3d99fd298f679dbc2cecd132b4ec4d0f5e6e72"} 1
+aro_target_stale{chain="arbitrum-sepolia",target="0x1a3c9b1d2f0529d97f2afc5136cc23e58f1fd35b"} 1
+aro_target_stale{chain="arbitrum-sepolia",target="0xe23b4ae3624fb6f7cdef29bc8ead912f1ede6886"} 1
+aro_target_stale{chain="arbitrum-sepolia",target="0x423552c0f05baccac5bfa91c6dcf1dc53a0a1641"} 1
+aro_target_stale{chain="arbitrum-sepolia",target="0xa97684ead0e402dc232d5a977953df7ecbab3cdb"} 1
+aro_target_stale{chain="arbitrum-sepolia",target="0x9c4ec768c28520b50860ea7a15bd7213a9ff58bf"} 1
+aro_target_stale{chain="arbitrum-sepolia",target="0x888888888889758f76e7103c6cbf23abbf58f946"} 1
+aro_target_stale{chain="arbitrum-sepolia",target="0x52aa899454998be5b000ad077a46bbe360f4e497"} 1
+aro_target_stale{chain="arbitrum-sepolia",target="0x1f98431c8ad98523631ae4a59f267346ea31f984"} 1
+aro_target_stale{chain="arbitrum-sepolia",target="0x489ee077994b6658eafa855c308275ead8097c4a"} 1
+aro_target_stale{chain="arbitrum-sepolia",target="0x6bd780e7fdf01d77e4d475c821f1e7ae05409072"} 1
+aro_target_stale{chain="arbitrum-sepolia",target="0xffa10065ce1d1c42fabc46e06b84ed8ffeb4bae5"} 1
+aro_target_stale{chain="arbitrum-sepolia",target="0xff162c694eaa571f685030649814282ea457f169"} 1
 aro_target_stale{chain="base-sepolia",target="0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"} 0
 aro_target_stale{chain="base-sepolia",target="0xe20fcbdbffc4dd138ce8b2e6fbb6cb49777ad64d"} 0
 aro_target_stale{chain="base-sepolia",target="0x420dd381b31aef6683db6b902084cb0ffece40da"} 0

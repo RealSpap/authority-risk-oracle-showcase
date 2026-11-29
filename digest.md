@@ -80,7 +80,7 @@
 - cleared, queued 2026-11-24: Compound Governance Timelock -> 0x676A795fe6E43C17c668de16730c3F690FEB7120 sendMessage(address,bytes,uint32)
 - cleared, queued 2026-11-24: Compound Governance Timelock -> 0x866E82a600A1414e583f7F13623F1aC5d58b0Afa sendMessage(address,bytes,uint32)
 - cleared, queued 2026-11-23: Ethena Timelock -> 0x9D39A5DE30e57443BfF2A8307A4256c8797A3497 setCooldownDuration(uint24)
-- cleared, queued 2026-11-16: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x5126A82E52F78B73fdE29B0D9800170e77AbfdcA setLzDelegate(address)
+- cleared, queued 2026-11-16: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x5126…fdcA setLzDelegate(address)
 - cleared, queued 2026-11-19: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x1eE00C305C51Ff3bE60162456A9B533C07cD9288 updateMaster()
 - cleared, queued 2026-11-22: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x87E765B0f76F9071B7Ff8bCa2A1EB8338AcD14C3 updateAuth(address,uint256)
 - cleared, queued 2026-11-23: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x52Aa899454998Be5b000Ad077a46Bbe360F4e497 collectRevenue(address[])

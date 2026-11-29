@@ -127,5 +127,5 @@ jobs:
           npm install --global npm@^11.5.1 --silent
           npm --version
 
-      - name: Publish the tarball built above (provenance is asked for explicitly: the publish fails if it cannot be recorded)
+      - name: Publish the tarball built above (provenance is asked for explicitly, so the publish fails if it cannot be recorded)
         run: npm publish dist-npm/authority-risk-mcp-*.tgz --access public --provenance

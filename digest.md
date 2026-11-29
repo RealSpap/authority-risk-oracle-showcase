@@ -1,6 +1,6 @@
 # Authority risk digest, 2026-11-29 01:31 UTC
 
-## Needs a person, 2026-11-29T01:31:18Z: 39 item(s) (priority 1: 29, priority 2: 9, priority 3: 1); oldest 49.2 d
+## Needs a person, 2026-11-29T01:31:18Z: 38 item(s) (priority 1: 28, priority 2: 9, priority 3: 1); oldest 49.2 d
 
 ### Overdue: 6 priority-1 item(s) waiting for more than 2 day(s), back in the alarm
 - **queued operation executable** ethereum 0x31BD060f6c0Ce4284Bb30f2C8C27Ca48542347a7 (3.3 d): parameter change: addOracle(address) via Ethena Timelock
@@ -10,14 +10,13 @@
 - **Safe RemovedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (2.8 d): RemovedOwner 0xa1bB…2b53 (compound_v3_pause_guardian)
 - **queued operation executable** robinhood 0x14b107CF534239c59571B066cB6497a321Da897C (2.3 d): 0xa5ecb02a via robinhood timelock 0x0da1…001d, found by the independent reader (1 tracked contract)
 
-### Something happened: read before trusting the score (29)
+### Something happened: read before trusting the score (28)
 - **queued operation executable** ethereum 0x31BD060f6c0Ce4284Bb30f2C8C27Ca48542347a7 (3.3 d): parameter change: addOracle(address) via Ethena Timelock. To do: read the call before it lands. (pending_ops.json)
 - **Safe AddedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (2.8 d): AddedOwner 0x4E2f…3799 (compound_v3_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (2.8 d): AddedOwner 0xbfeF…0ab2 (compound_v3_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (2.8 d): AddedOwner 0x52d4…9888 (compound_v3_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe RemovedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (2.8 d): RemovedOwner 0xa1bB…2b53 (compound_v3_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **queued operation executable** robinhood 0x14b107CF534239c59571B066cB6497a321Da897C (2.3 d): 0xa5ecb02a via robinhood timelock 0x0da1…001d, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
-- **queued operation executable** ethereum 0x2386DC45AdDed673317eF068992F19421B481F4c (1.8 d): nested timelock: executePayload(address,string,bytes) via ethereum-l1 timelock 0x2386…1f4c, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
 - **Safe AddedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (1.3 d): AddedOwner 0x04bF…cCa5 (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (1.3 d): AddedOwner 0x297a…E8da (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (1.3 d): AddedOwner 0xAc0C…95C4 (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)

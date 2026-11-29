@@ -1067,10 +1067,12 @@
    "first_seen_utc": "2026-11-26T07:00:45Z",
    "due_utc": "2026-11-27T01:16:23Z",
    "notice_hours": 18.3,
-   "state": "queued",
+   "state": "resolved",
    "chain": "ethereum",
    "timelock": "ethereum-l1 timelock 0x2386\u20261f4c, found by the independent reader (1 tracked contract)",
-   "what": "nested timelock"
+   "what": "nested timelock",
+   "resolved_seen_utc": "2026-11-29T19:00:44Z",
+   "final_state": "unknown"
   },
   "arbitrum:0x4d6ce4f4498d59eed397bcbc687805a07f9b2346:0x679a64848b9b31860a99204df7663736a4499c5ffb45038b626b5522bb2ae9a5": {
    "outcome": "warned",
@@ -1117,7 +1119,7 @@
    "what": "parameter change"
   }
  },
- "updated_utc": "2026-11-29T13:00:55Z",
+ "updated_utc": "2026-11-29T19:00:44Z",
  "summary": {
   "since_utc": "2026-10-12T08:35:43Z",
   "warned": 77,

@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-11-29T13:19:33Z",
+ "run_utc": "2026-11-29T19:17:41Z",
  "targets": 203,
  "moves_recorded": 58,
  "series": {
@@ -2714,45 +2714,18 @@
  },
  "calibration": {
   "window_days": 14,
-  "actions": 22,
+  "actions": 20,
   "excluded_undecoded": 0,
   "excluded_other_target": 0,
   "under_40": 4,
   "by_band": {
    "critical": 3,
    "weak": 1,
-   "moderate": 15,
-   "decent": 3,
+   "moderate": 12,
+   "decent": 4,
    "strong": 0
   },
   "list": [
-   {
-    "kind": "upgrade executed",
-    "key": "solana:SPoo1Ku8WFXoNDMHPsrGSTSG1Y47rzgn41SLUNakuHy",
-    "t": "2026-11-15T13:34:47Z",
-    "via": "slot 469669929",
-    "tx": null,
-    "score_then": 54,
-    "band_then": "moderate"
-   },
-   {
-    "kind": "upgrade executed",
-    "key": "solana:Jito4APyf642JPZPx3hGc6WWJ8zPKtRbRs4P815Awbb",
-    "t": "2026-11-15T13:34:47Z",
-    "via": "slot 469669929",
-    "tx": null,
-    "score_then": 54,
-    "band_then": "moderate"
-   },
-   {
-    "kind": "upgrade executed",
-    "key": "solana:ADyA8hdefvWN2dbGGWFotbzWxrAvLW83WG6QCVXvJKqw",
-    "t": "2026-11-15T19:02:16Z",
-    "via": "slot 469811067",
-    "tx": null,
-    "score_then": 43,
-    "band_then": "moderate"
-   },
    {
     "kind": "upgrade executed",
     "key": "solana:SP12tWFxD9oJsVWNavTTBZvMbA6gkAmxtVgxdqvyvhY",
@@ -2923,6 +2896,15 @@
     "tx": null,
     "score_then": 59,
     "band_then": "moderate"
+   },
+   {
+    "kind": "upgrade executed",
+    "key": "ethereum-l1:0x52aa899454998be5b000ad077a46bbe360f4e497",
+    "t": "2026-11-29T19:11:58Z",
+    "via": "0x8bdd171da967345a23af927051e8860e6b9fafe7",
+    "tx": null,
+    "score_then": 77,
+    "band_then": "decent"
    }
   ],
   "read_as": "every authority action the watch observed in the window (a timelock operation queued or executed against a tracked contract, an admin change read independently) and the composite score the contract carried at that moment. Small counts prove little; the file grows with every run and the chained log keeps every move"

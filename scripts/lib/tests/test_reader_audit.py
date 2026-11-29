@@ -456,7 +456,7 @@ class TestSnapshotMoneyOverlapsStamp(unittest.TestCase):
         src = read("cross_chain.py")
         self.assertIn("exposure_snapshot_utc", src)
         d = json.load(open(os.path.join(SCRIPTS, "..", "data", "cross_snapshot.json")))
-        self.assertEqual(d["swept_utc"], "2026-10-21")
+        self.assertRegex(d["swept_utc"], r"^\d{4}-\d{2}-\d{2}$")   # the date is written by hand at every sweep: the test checks that it is a date, not which sweep
 
     def test_money_source(self):
         scope = {"c:a": {"scope": "retired"}}

@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-11-30T07:18:41Z",
- "run_utc": "2026-11-30T07:00:55Z",
+ "evaluated_utc": "2026-11-30T13:17:36Z",
+ "run_utc": "2026-11-30T13:00:43Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,29 +34,29 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 32717416.4573002,
+   "tvl_usd": 32481384.974727545,
    "first_seen": "2026-11-28T13:22:00Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 70984214,
-    "oracle_read_at": 1796022297,
+    "oracle_block": 71006067,
+    "oracle_read_at": 1796043974,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1795814309,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 52628516,
-     "block_end": 52628526,
-     "read_gap_seconds": 539,
-     "since_score_push_seconds": 208527
+     "block_start": 52650422,
+     "block_end": 52650433,
+     "read_gap_seconds": 408,
+     "since_score_push_seconds": 230073
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://hyperliquid-testnet.drpc.org --block 70984214",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71006067",
     "reproduce_exact": false
    },
-   "previous_run": "2026-11-30T01:00:41Z",
+   "previous_run": "2026-11-30T07:00:55Z",
    "notified": true
   },
   {
@@ -67,29 +67,29 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 627222672.7477497,
+   "tvl_usd": 615297033.963316,
    "first_seen": "2026-11-28T13:22:00Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 70984214,
-    "oracle_read_at": 1796022297,
+    "oracle_block": 71006067,
+    "oracle_read_at": 1796043974,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1795814309,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 52628516,
-     "block_end": 52628526,
-     "read_gap_seconds": 546,
-     "since_score_push_seconds": 208534
+     "block_start": 52650422,
+     "block_end": 52650433,
+     "read_gap_seconds": 409,
+     "since_score_push_seconds": 230074
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://hyperliquid-testnet.drpc.org --block 70984214",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71006067",
     "reproduce_exact": false
    },
-   "previous_run": "2026-11-30T01:00:41Z",
+   "previous_run": "2026-11-30T07:00:55Z",
    "notified": true
   }
  ],
@@ -102,11 +102,11 @@
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
    "first_seen": "2026-11-28T13:22:00Z",
-   "last_seen": "2026-11-30T07:18:41Z",
-   "times": 180,
+   "last_seen": "2026-11-30T13:17:36Z",
+   "times": 181,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 32717416.4573002
+   "tvl_usd": 32481384.974727545
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
@@ -116,11 +116,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-11-28T13:22:00Z",
-   "last_seen": "2026-11-30T07:18:41Z",
-   "times": 164,
+   "last_seen": "2026-11-30T13:17:36Z",
+   "times": 165,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 627222672.7477497
+   "tvl_usd": 615297033.963316
   },
   {
    "key": "a queued change against this contract is ready to execute now|robinhood:0x14b107cf534239c59571b066cb6497a321da897c",

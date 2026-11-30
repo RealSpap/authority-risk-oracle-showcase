@@ -1,10 +1,21 @@
 {
- "generated_utc": "2026-11-30T07:16:56Z",
+ "generated_utc": "2026-11-30T13:15:57Z",
  "wake_days": 14,
  "safes": 42,
  "read": 42,
  "woke": [],
- "changes": [],
+ "changes": [
+  {
+   "delta": 1,
+   "idle_days": 3.9,
+   "woke": false,
+   "safe": "ethereum-l1:0x3b0a\u20261862",
+   "governs": [
+    "ethereum-l1:0x2cc440b721d2cafd6d64908d6d8c4acc57f8afc3"
+   ],
+   "previous_run": "2026-11-30T07:16:56Z"
+  }
+ ],
  "never_executed": [],
  "stale": 0,
  "unread_chains": [],
@@ -121,10 +132,10 @@
    "never_executed": false
   },
   "ethereum-l1:9f957a8d13d777f4": {
-   "nonce": 784,
+   "nonce": 785,
    "observed_since": "2026-10-10T21:12:49Z",
-   "idle_since": "2026-11-26T13:18:05Z",
-   "last_moved": "2026-11-26T13:18:05Z",
+   "idle_since": "2026-11-30T13:15:57Z",
+   "last_moved": "2026-11-30T13:15:57Z",
    "governs": [
     "ethereum-l1:0x2cc440b721d2cafd6d64908d6d8c4acc57f8afc3"
    ],

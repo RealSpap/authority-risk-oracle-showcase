@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-11-30T01:19:35Z",
+ "run_utc": "2026-11-30T07:18:40Z",
  "targets": 203,
  "moves_recorded": 58,
  "series": {
@@ -2517,6 +2517,11 @@
     "t": "2026-11-11T14:47:47Z",
     "from": "0xa37efe09736cbdf0d29c1f49b85da3169704337c3b89e95453ef57079f9f6439",
     "to": "0xae1451a64f7891c1002ccc93316ccb5050594a277078a4c857debf895f9bb9bb"
+   },
+   {
+    "t": "2026-11-30T01:19:35Z",
+    "from": "0xae1451a64f7891c1002ccc93316ccb5050594a277078a4c857debf895f9bb9bb",
+    "to": "0x3187af8afb3b5a149d25dda7ded0ed67987e6108058daef9e62b61eb2abe85ec"
    }
   ],
   "hyperliquid": [
@@ -2714,27 +2719,18 @@
  },
  "calibration": {
   "window_days": 14,
-  "actions": 20,
+  "actions": 18,
   "excluded_undecoded": 0,
   "excluded_other_target": 0,
   "under_40": 4,
   "by_band": {
    "critical": 3,
    "weak": 1,
-   "moderate": 12,
+   "moderate": 10,
    "decent": 4,
    "strong": 0
   },
   "list": [
-   {
-    "kind": "upgrade executed",
-    "key": "solana:SP12tWFxD9oJsVWNavTTBZvMbA6gkAmxtVgxdqvyvhY",
-    "t": "2026-11-16T06:40:51Z",
-    "via": "slot 469964062",
-    "tx": null,
-    "score_then": 54,
-    "band_then": "moderate"
-   },
    {
     "kind": "upgrade executed",
     "key": "solana:JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
@@ -2850,15 +2846,6 @@
     "via": "slot 472935074",
     "tx": null,
     "score_then": 56,
-    "band_then": "moderate"
-   },
-   {
-    "kind": "timelock op queued (unknown)",
-    "key": "robinhood:0x14b107cf534239c59571b066cb6497a321da897c",
-    "t": "2026-11-25T17:39:32Z",
-    "via": "robinhood timelock 0x0da1\u2026001d, found by the independent reader (1 tracked contract)",
-    "tx": "0xbb013c74e252e4425949cd5b0efd3d08e2ee7c3da3311a53b744cc3dc18bde11",
-    "score_then": 40,
     "band_then": "moderate"
    },
    {

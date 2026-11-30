@@ -1057,10 +1057,13 @@
    "first_seen_utc": "2026-11-25T19:00:49Z",
    "due_utc": "2026-11-26T17:39:32Z",
    "notice_hours": 22.6,
-   "state": "queued",
+   "state": "resolved",
    "chain": "robinhood",
    "timelock": "robinhood timelock 0x0da1\u2026001d, found by the independent reader (1 tracked contract)",
-   "what": "unknown"
+   "what": "unknown",
+   "resolved_seen_utc": "2026-11-30T07:00:55Z",
+   "left_the_files": true,
+   "final_state": "unknown"
   },
   "ethereum:0x2386dc45added673317ef068992f19421b481f4c:0x9c7058ccdfaf899893e531230dc5d0f5873e5235e60a0dedb2b13d22cb91256c": {
    "outcome": "warned",
@@ -1119,7 +1122,7 @@
    "what": "parameter change"
   }
  },
- "updated_utc": "2026-11-30T01:00:41Z",
+ "updated_utc": "2026-11-30T07:00:55Z",
  "summary": {
   "since_utc": "2026-10-12T08:35:43Z",
   "warned": 77,

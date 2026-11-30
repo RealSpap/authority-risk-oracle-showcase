@@ -7,7 +7,7 @@ Then mutants of the new code: each must make at least one test fail."""
 import importlib.util, json, os, sys, types, unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PATH = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("-") else os.path.join(HERE, "..", "watch_run.py")
+PATH = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1].endswith(".py") and os.path.isfile(sys.argv[1]) else os.path.join(HERE, "..", "watch_run.py")   # "python3 -m unittest discover" puts the word "discover" in argv[1]
 sys.path.insert(0, os.path.join(HERE, ".."))
 TEXT = [None]   # the source under test (a mutant replaces it)
 NODE = "https://998.rpc.thirdweb.com"

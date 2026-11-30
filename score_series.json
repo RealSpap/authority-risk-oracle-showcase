@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-11-30T13:17:36Z",
+ "run_utc": "2026-11-30T19:19:47Z",
  "targets": 203,
  "moves_recorded": 58,
  "series": {
@@ -2719,27 +2719,18 @@
  },
  "calibration": {
   "window_days": 14,
-  "actions": 18,
+  "actions": 15,
   "excluded_undecoded": 0,
   "excluded_other_target": 0,
   "under_40": 4,
   "by_band": {
    "critical": 3,
    "weak": 1,
-   "moderate": 10,
+   "moderate": 7,
    "decent": 4,
    "strong": 0
   },
   "list": [
-   {
-    "kind": "upgrade executed",
-    "key": "solana:JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
-    "t": "2026-11-16T19:12:04Z",
-    "via": "slot 470226883",
-    "tx": null,
-    "score_then": 47,
-    "band_then": "moderate"
-   },
    {
     "kind": "timelock op queued (parameter change)",
     "key": "ethereum-l1:0xe3490297a08d6fc8da46edb7b6142e4f461b62d3",
@@ -2813,33 +2804,6 @@
     "band_then": "moderate"
    },
    {
-    "kind": "timelock op queued (parameter change)",
-    "key": "plasma:0x52aa899454998be5b000ad077a46bbe360f4e497",
-    "t": "2026-11-23T07:05:06Z",
-    "via": "plasma timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
-    "tx": "0xd954e39b7231f238f4b90be27709f7d1520ab487f494b584954c5a1ecabcbaee",
-    "score_then": 59,
-    "band_then": "moderate"
-   },
-   {
-    "kind": "timelock op queued (parameter change)",
-    "key": "plasma:0x52aa899454998be5b000ad077a46bbe360f4e497",
-    "t": "2026-11-23T07:05:24Z",
-    "via": "plasma timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
-    "tx": "0x5c80dd4ecb81cd36fad8cb0a36f439fff24891faf263065969d77874b5867e01",
-    "score_then": 59,
-    "band_then": "moderate"
-   },
-   {
-    "kind": "timelock op queued (upgrade)",
-    "key": "plasma:0x52aa899454998be5b000ad077a46bbe360f4e497",
-    "t": "2026-11-23T07:33:40Z",
-    "via": "plasma timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
-    "tx": "0x18d2b0cdd5815cb3ad9c58cf0a88bc623195958ba6b415f176c5b64c63224750",
-    "score_then": 59,
-    "band_then": "moderate"
-   },
-   {
     "kind": "upgrade executed",
     "key": "solana:7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF",
     "t": "2026-11-23T13:12:46Z",
@@ -2892,6 +2856,15 @@
     "tx": null,
     "score_then": 77,
     "band_then": "decent"
+   },
+   {
+    "kind": "upgrade executed",
+    "key": "solana:JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+    "t": "2026-11-30T19:12:48Z",
+    "via": "slot 475802870",
+    "tx": null,
+    "score_then": 47,
+    "band_then": "moderate"
    }
   ],
   "read_as": "every authority action the watch observed in the window (a timelock operation queued or executed against a tracked contract, an admin change read independently) and the composite score the contract carried at that moment. Small counts prove little; the file grows with every run and the chained log keeps every move"

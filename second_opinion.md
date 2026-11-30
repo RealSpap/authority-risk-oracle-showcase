@@ -1,10 +1,4 @@
-## Second opinion, 2026-11-29T19:11:58Z
-
-### 1 upgrade(s) executed since the previous run (2026-11-29T13:13:08Z)
-
-- **0x52aa899454998be5b000ad077a46bbe360f4e497** on ethereum-l1: implementation changed since the previous run: 0xcc331daf69752bece3dc98dbc63eacd5092266a2 -> 0x8bdd171da967345a23af927051e8860e6b9fafe7 (EIP-1967 implementation slot); the score reads who may upgrade, this is an upgrade that happened
-
-The code behind a tracked proxy changed: read what the new implementation does before trusting the score (the private pipeline's implementation check names the selectors added and dropped).
+## Second opinion, 2026-11-30T01:11:49Z
 
 ### 3 disagreement(s) with the published score
 

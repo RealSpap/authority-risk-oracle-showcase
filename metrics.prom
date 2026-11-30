@@ -1,6 +1,6 @@
 # HELP aro_run_timestamp_seconds UTC time of the last Watch run (Unix seconds)
 # TYPE aro_run_timestamp_seconds gauge
-aro_run_timestamp_seconds 1795978844
+aro_run_timestamp_seconds 1796000441
 # HELP aro_oracle_read 1 when the oracle was read at the last run, 0 when it was not (its targets are then unknown, not zero)
 # TYPE aro_oracle_read gauge
 aro_oracle_read{oracle="Robinhood Chain"} 1
@@ -31,7 +31,7 @@ aro_oracle_stale_targets{oracle="Arbitrum (Sepolia)"} 13
 aro_oracle_stale_targets{oracle="Base (Sepolia)"} 0
 aro_oracle_stale_targets{oracle="Tempo (Moderato)"} 0
 aro_oracle_stale_targets{oracle="Plasma"} 0
-aro_oracle_stale_targets{oracle="Monad"} 0
+aro_oracle_stale_targets{oracle="Monad"} 9
 aro_oracle_stale_targets{oracle="Hyperliquid (HyperEVM)"} 0
 aro_oracle_stale_targets{oracle="Solana (Devnet)"} 0
 # HELP aro_targets Targets tracked across the oracles that were read
@@ -39,7 +39,7 @@ aro_oracle_stale_targets{oracle="Solana (Devnet)"} 0
 aro_targets 203
 # HELP aro_targets_stale Targets whose score is stale
 # TYPE aro_targets_stale gauge
-aro_targets_stale 13
+aro_targets_stale 22
 # HELP aro_status The run's health, one series per state, 1 for the current one
 # TYPE aro_status gauge
 aro_status{state="ok"} 0
@@ -53,9 +53,9 @@ aro_chain_ok 1
 aro_signed 1
 # HELP aro_alerts_active Alerts firing now, by severity
 # TYPE aro_alerts_active gauge
-aro_alerts_active{severity="high"} 2
+aro_alerts_active{severity="high"} 1
 aro_alerts_active{severity="medium"} 2
-aro_alerts_active{severity="info"} 47
+aro_alerts_active{severity="info"} 0
 # HELP aro_second_opinion Targets by verdict of the independent reader
 # TYPE aro_second_opinion gauge
 aro_second_opinion{result="agree"} 135
@@ -363,15 +363,15 @@ aro_target_stale{chain="hyperliquid-hyperevm",target="0xa822a9ceb6d6cb5b565bd100
 aro_target_stale{chain="hyperliquid-hyperevm",target="0x2df1c51e09aecf9cacb7bc98cb1742757f163df7"} 0
 aro_target_stale{chain="hyperliquid-hyperevm",target="0x72c98246a98bfe64022a3190e7710e157497170c"} 0
 aro_target_stale{chain="hyperliquid-hyperevm",target="0xffaa4a3d97fe9107cef8a3f48c069f577ff76cc1"} 0
-aro_target_stale{chain="monad",target="0xd691b0afed67f96cec28ab6308cbe5b2c103b7e9"} 0
-aro_target_stale{chain="monad",target="0x188d586ddcf52439676ca21a244753fa19f9ea8e"} 0
-aro_target_stale{chain="monad",target="0x36878c6fca7e0e8a88f90dc410cfbbca5b695c95"} 0
-aro_target_stale{chain="monad",target="0xd651346d7c789536ebf06dc72ae3c8502cd695cc"} 0
-aro_target_stale{chain="monad",target="0x32841a8511d5c2c5b253f45668780b99139e476d"} 0
-aro_target_stale{chain="monad",target="0x8271e06e5887fe5ba05234f5315c19f3ec90e8ad"} 0
-aro_target_stale{chain="monad",target="0xad663ac84052b52be4ed1b27ba416505e84a00bf"} 0
-aro_target_stale{chain="monad",target="0x34793fb9935f7bb5e5ae920fb963f39063e7a615"} 0
-aro_target_stale{chain="monad",target="0xba4dd672062de8feedb665dd4410658864483f1e"} 0
+aro_target_stale{chain="monad",target="0xd691b0afed67f96cec28ab6308cbe5b2c103b7e9"} 1
+aro_target_stale{chain="monad",target="0x188d586ddcf52439676ca21a244753fa19f9ea8e"} 1
+aro_target_stale{chain="monad",target="0x36878c6fca7e0e8a88f90dc410cfbbca5b695c95"} 1
+aro_target_stale{chain="monad",target="0xd651346d7c789536ebf06dc72ae3c8502cd695cc"} 1
+aro_target_stale{chain="monad",target="0x32841a8511d5c2c5b253f45668780b99139e476d"} 1
+aro_target_stale{chain="monad",target="0x8271e06e5887fe5ba05234f5315c19f3ec90e8ad"} 1
+aro_target_stale{chain="monad",target="0xad663ac84052b52be4ed1b27ba416505e84a00bf"} 1
+aro_target_stale{chain="monad",target="0x34793fb9935f7bb5e5ae920fb963f39063e7a615"} 1
+aro_target_stale{chain="monad",target="0xba4dd672062de8feedb665dd4410658864483f1e"} 1
 aro_target_stale{chain="plasma",target="0x6c50b8ca8eeaa1c75dee5b5ea79772acabc92f48"} 0
 aro_target_stale{chain="plasma",target="0x061d8e131f26512348ee5fa42e2df1ba9d6505e9"} 0
 aro_target_stale{chain="plasma",target="0x888888888889758f76e7103c6cbf23abbf58f946"} 0

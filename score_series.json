@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-01T13:14:19Z",
+ "run_utc": "2026-12-01T19:15:33Z",
  "targets": 203,
  "moves_recorded": 58,
  "series": {
@@ -2719,54 +2719,18 @@
  },
  "calibration": {
   "window_days": 14,
-  "actions": 15,
+  "actions": 11,
   "excluded_undecoded": 0,
   "excluded_other_target": 0,
   "under_40": 4,
   "by_band": {
    "critical": 3,
    "weak": 1,
-   "moderate": 7,
-   "decent": 4,
+   "moderate": 6,
+   "decent": 1,
    "strong": 0
   },
   "list": [
-   {
-    "kind": "timelock op queued (parameter change)",
-    "key": "ethereum-l1:0xe3490297a08d6fc8da46edb7b6142e4f461b62d3",
-    "t": "2026-11-17T14:20:47Z",
-    "via": "Ethena Timelock",
-    "tx": "0xbcf11bd519b40a4b7532729e94bf586230e3357619a29d4ad219dff671214d44",
-    "score_then": 73,
-    "band_then": "decent"
-   },
-   {
-    "kind": "timelock op queued (parameter change)",
-    "key": "ethereum-l1:0xe3490297a08d6fc8da46edb7b6142e4f461b62d3",
-    "t": "2026-11-17T14:22:11Z",
-    "via": "Ethena Timelock",
-    "tx": "0xf741fef303c8d26fce0ce84892312255d3ea6279540581ec80f1a32f5ae8e48d",
-    "score_then": 73,
-    "band_then": "decent"
-   },
-   {
-    "kind": "timelock op queued (parameter change)",
-    "key": "ethereum-l1:0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
-    "t": "2026-11-17T14:52:47Z",
-    "via": "Ethena Timelock",
-    "tx": "0x955de27d8c6ddd9ba6441d13b4e2f835565de992bddf7b973daeaf07c1050619",
-    "score_then": 57,
-    "band_then": "moderate"
-   },
-   {
-    "kind": "timelock op queued (parameter change)",
-    "key": "ethereum-l1:0xe3490297a08d6fc8da46edb7b6142e4f461b62d3",
-    "t": "2026-11-17T14:53:35Z",
-    "via": "Ethena Timelock",
-    "tx": "0x86e7822351b7e364e57cee07a3f2274e3edcb44eabd4f77f8a053098d43f654f",
-    "score_then": 73,
-    "band_then": "decent"
-   },
    {
     "kind": "admin changed (independent read)",
     "key": "robinhood:0x0dc846db6a4ec7b5a3e542f7db88049e9add2541",

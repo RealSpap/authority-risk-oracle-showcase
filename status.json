@@ -1,28 +1,24 @@
 {
- "run_utc": "2026-11-30T19:00:46Z",
- "state": "alarm",
+ "run_utc": "2026-12-01T01:00:54Z",
+ "state": "degraded",
  "health": {
   "state": "degraded",
   "reasons": [
-   "role scan incomplete on 1 oracle(s) (hyperliquid-hyperevm), 170461 blocks not read yet: a role event inside them was not seen yet"
+   "role scan incomplete on 1 oracle(s) (hyperliquid-hyperevm), 72407 blocks not read yet: a role event inside them was not seen yet"
   ]
  },
  "findings": {
-  "state": "alarm",
+  "state": "degraded",
   "reasons": [
-   "1 upgrade(s) executed on tracked contracts since the previous run",
-   "3 second-opinion disagreement(s) to review",
-   "1 high alert(s) from the rules firing now (an upgrade was executed: the implementation behind this contract changed since the previous run)"
+   "3 second-opinion disagreement(s) to review"
   ]
  },
  "reasons": [
-  "role scan incomplete on 1 oracle(s) (hyperliquid-hyperevm), 170461 blocks not read yet: a role event inside them was not seen yet",
+  "role scan incomplete on 1 oracle(s) (hyperliquid-hyperevm), 72407 blocks not read yet: a role event inside them was not seen yet",
   "22 of 203 targets stale on the oracles",
   "1 retired target(s) listed apart, not counted stale (information, no change of state; names in latest.json `retired`)",
-  "1 upgrade(s) executed on tracked contracts since the previous run",
   "3 second-opinion disagreement(s) to review",
   "9 second-opinion disagreement(s) corroborated: the reader itself read and verified a second, weaker authority path on chain (listed in second_opinion.json under corroborated_disagreements with the facts read, recomputed at every run, not counted as a disagreement to review)",
-  "1 high alert(s) from the rules firing now (an upgrade was executed: the implementation behind this contract changed since the previous run)",
   "method hash not in registry on 7 oracle(s): no version is shown for it (data/method_versions.json)"
  ],
  "data_location": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/",
@@ -34,7 +30,7 @@
   "retired": 1,
   "alarms": 0,
   "unread": [],
-  "role_scan_behind_blocks": 170461,
+  "role_scan_behind_blocks": 72407,
   "chain_ok": true,
   "chain_entries": 470,
   "signed": true,
@@ -50,12 +46,12 @@
   },
   "methodology_mixed": 0,
   "disputes_open": 0,
-  "review_items": 40
+  "review_items": 38
  },
  "what": "the run's health in one record: ok / degraded / alarm with the reasons; written by scripts/run_status.py after every Watch run",
- "main_last_commit_age_days": 2,
- "runs_7d": 28,
- "previous_run_utc": "2026-11-30T13:00:43Z",
+ "main_last_commit_age_days": 0,
+ "runs_7d": 29,
+ "previous_run_utc": "2026-11-30T19:00:46Z",
  "hours_since_previous_run": 6.0,
- "run_id": "46490445386.1"
+ "run_id": "46549822686.1"
 }

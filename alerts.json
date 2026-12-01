@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-01T01:18:02Z",
- "run_utc": "2026-12-01T01:00:54Z",
+ "evaluated_utc": "2026-12-01T07:18:34Z",
+ "run_utc": "2026-12-01T07:00:49Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,29 +34,29 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 33167424.73333374,
+   "tvl_usd": 33790086.882561564,
    "first_seen": "2026-11-28T13:22:00Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71049977,
-    "oracle_read_at": 1796087164,
+    "oracle_block": 71071925,
+    "oracle_read_at": 1796108705,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1795814309,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 52694340,
-     "block_end": 52694348,
-     "read_gap_seconds": 419,
-     "since_score_push_seconds": 273274
+     "block_start": 52716326,
+     "block_end": 52716333,
+     "read_gap_seconds": 500,
+     "since_score_push_seconds": 294896
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71049977",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71071925",
     "reproduce_exact": false
    },
-   "previous_run": "2026-11-30T19:00:46Z",
+   "previous_run": "2026-12-01T01:00:54Z",
    "notified": true
   },
   {
@@ -67,29 +67,29 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 630961580.9204633,
+   "tvl_usd": 633557821.0046886,
    "first_seen": "2026-11-28T13:22:00Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71049977,
-    "oracle_read_at": 1796087164,
+    "oracle_block": 71071925,
+    "oracle_read_at": 1796108705,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1795814309,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 52694340,
-     "block_end": 52694348,
-     "read_gap_seconds": 420,
-     "since_score_push_seconds": 273275
+     "block_start": 52716326,
+     "block_end": 52716333,
+     "read_gap_seconds": 509,
+     "since_score_push_seconds": 294905
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71049977",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71071925",
     "reproduce_exact": false
    },
-   "previous_run": "2026-11-30T19:00:46Z",
+   "previous_run": "2026-12-01T01:00:54Z",
    "notified": true
   }
  ],
@@ -102,11 +102,11 @@
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
    "first_seen": "2026-11-28T13:22:00Z",
-   "last_seen": "2026-12-01T01:18:02Z",
-   "times": 183,
+   "last_seen": "2026-12-01T07:18:34Z",
+   "times": 184,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 33167424.73333374
+   "tvl_usd": 33790086.882561564
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
@@ -116,11 +116,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-11-28T13:22:00Z",
-   "last_seen": "2026-12-01T01:18:02Z",
-   "times": 167,
+   "last_seen": "2026-12-01T07:18:34Z",
+   "times": 168,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 630961580.9204633
+   "tvl_usd": 633557821.0046886
   },
   {
    "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|solana:JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",

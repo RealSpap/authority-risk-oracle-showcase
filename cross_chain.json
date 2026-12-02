@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T19:15:17Z",
+ "generated_utc": "2026-12-02T01:16:10Z",
  "exposure_snapshot": {
   "swept_utc": "2026-11-27",
   "valid_until_utc": "2026-12-27",
@@ -23,7 +23,7 @@
      "postures": [
       "contract"
      ],
-     "tvl_usd": 949597794.7600247,
+     "tvl_usd": 944432379.270913,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -48,7 +48,7 @@
      "postures": [
       "plain key"
      ],
-     "tvl_usd": 5581507.361828869,
+     "tvl_usd": 5541150.360944977,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -73,7 +73,7 @@
      "postures": [
       "plain key"
      ],
-     "tvl_usd": 38591.465095046995,
+     "tvl_usd": 38588.28230057063,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -111,7 +111,7 @@
      "postures": [
       "contract"
      ],
-     "tvl_usd": 397550854.57547253,
+     "tvl_usd": 391331045.85847014,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -136,7 +136,7 @@
      "postures": [
       "contract"
      ],
-     "tvl_usd": 441539622.6896358,
+     "tvl_usd": 434495792.16741115,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -161,7 +161,7 @@
      "postures": [
       "contract"
      ],
-     "tvl_usd": 12618757911.312103,
+     "tvl_usd": 12459571870.047678,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -186,7 +186,7 @@
      "postures": [
       "contract"
      ],
-     "tvl_usd": 225261987.77223575,
+     "tvl_usd": 224829585.96597117,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -211,7 +211,7 @@
      "postures": [
       "contract"
      ],
-     "tvl_usd": 331521202.0335423,
+     "tvl_usd": 333582274.32149774,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -249,7 +249,7 @@
      "postures": [
       "Safe 5-of-10 (10 plain keys) + contract timelock 336 h"
      ],
-     "tvl_usd": 16772479.020290527,
+     "tvl_usd": 16536222.132730737,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -277,7 +277,7 @@
       "contract owned by a Safe 5-of-10",
       "timelock 24 h"
      ],
-     "tvl_usd": 580550418.037046,
+     "tvl_usd": 584591348.639654,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -338,7 +338,7 @@
       "Safe 5-of-10 (10 plain keys)",
       "timelock 24 h"
      ],
-     "tvl_usd": 4864915859.717159,
+     "tvl_usd": 4844397898.796149,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -429,7 +429,7 @@
      "postures": [
       "contract"
      ],
-     "tvl_usd": 79267573.46817476,
+     "tvl_usd": 76414142.31151271,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -454,7 +454,7 @@
      "postures": [
       "timelock 48 h"
      ],
-     "tvl_usd": 656899063.7270966,
+     "tvl_usd": 653901117.6250479,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -479,7 +479,7 @@
      "postures": [
       "contract"
      ],
-     "tvl_usd": 38203529.9678184,
+     "tvl_usd": 38302814.5741088,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -504,7 +504,7 @@
      "postures": [
       "timelock 48 h"
      ],
-     "tvl_usd": 110448276.54252826,
+     "tvl_usd": 110041805.67750908,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -534,15 +534,15 @@
     "monad": {
      "chain": "Monad",
      "contracts": 1,
-     "composite_min": 64,
-     "composite_max": 64,
+     "composite_min": 63,
+     "composite_max": 63,
      "admin_kinds": {
       "unreadable": 1
      },
      "postures": [
       "not read"
      ],
-     "tvl_usd": 173490390.32877338,
+     "tvl_usd": 172868050.10177234,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -569,7 +569,7 @@
       "not read",
       "timelock 48 h"
      ],
-     "tvl_usd": 1348380.4883363822,
+     "tvl_usd": 1348566.5245900548,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -592,12 +592,12 @@
     }
    },
    "weakest_chain": "monad",
-   "weakest_composite": 64,
+   "weakest_composite": 63,
    "strongest_chain": "plasma",
    "strongest_composite": 68,
-   "spread": 4,
+   "spread": 5,
    "postures_differ": false,
-   "text": "Euler V2: Monad not read (composite 64); Plasma not read / timelock 48 h (composite 68 to 72)"
+   "text": "Euler V2: Monad not read (composite 63); Plasma not read / timelock 48 h (composite 68 to 72)"
   },
   {
    "slug": "compound-v3",
@@ -614,7 +614,7 @@
      "postures": [
       "timelock 24 h"
      ],
-     "tvl_usd": 48234826.52220109,
+     "tvl_usd": 47707336.84690118,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -639,7 +639,7 @@
      "postures": [
       "timelock 24 h"
      ],
-     "tvl_usd": 17378290.605969336,
+     "tvl_usd": 17203081.50915445,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -664,7 +664,7 @@
      "postures": [
       "timelock 48 h"
      ],
-     "tvl_usd": 975979680.6679609,
+     "tvl_usd": 961876031.4449183,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -702,7 +702,7 @@
      "postures": [
       "Safe 5-of-9 (9 plain keys)"
      ],
-     "tvl_usd": 3348891834.036282,
+     "tvl_usd": 3316589445.7967086,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -727,7 +727,7 @@
      "postures": [
       "Safe 6-of-10 (9 plain keys, 1 Safe)"
      ],
-     "tvl_usd": 4198768708.0543084,
+     "tvl_usd": 4162096628.8810577,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -752,7 +752,7 @@
      "postures": [
       "Safe 5-of-9 (9 plain keys)"
      ],
-     "tvl_usd": 643567298.2331337,
+     "tvl_usd": 648021331.4929125,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -777,7 +777,7 @@
      "postures": [
       "Safe 5-of-9 (9 plain keys)"
      ],
-     "tvl_usd": 74682063.9886513,
+     "tvl_usd": 74839025.41562103,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -815,7 +815,7 @@
      "postures": [
       "timelock 24 h"
      ],
-     "tvl_usd": 131010565.58862555,
+     "tvl_usd": 131137757.34868433,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -840,7 +840,7 @@
      "postures": [
       "timelock 24 h"
      ],
-     "tvl_usd": 23396673.475475587,
+     "tvl_usd": 23296271.006963238,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -878,7 +878,7 @@
      "postures": [
       "Safe 3-of-5 (5 plain keys)"
      ],
-     "tvl_usd": 34165891.46459836,
+     "tvl_usd": 34140759.44975929,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -903,7 +903,7 @@
      "postures": [
       "Safe 3-of-5 (5 plain keys)"
      ],
-     "tvl_usd": 1803068.1754478954,
+     "tvl_usd": 1802848.466091928,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -928,7 +928,7 @@
      "postures": [
       "Safe 3-of-5 (5 plain keys)"
      ],
-     "tvl_usd": 145597.54312441254,
+     "tvl_usd": 145348.9034926371,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -966,7 +966,7 @@
      "postures": [
       "not read"
      ],
-     "tvl_usd": 56894869.61306213,
+     "tvl_usd": 55957369.41930174,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -991,7 +991,7 @@
      "postures": [
       "not read"
      ],
-     "tvl_usd": 7837261.750944073,
+     "tvl_usd": 7564897.120613461,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -1029,7 +1029,7 @@
      "postures": [
       "contract owned by a timelock 48 h"
      ],
-     "tvl_usd": 88586401.262289,
+     "tvl_usd": 87849903.13454424,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -1054,7 +1054,7 @@
      "postures": [
       "contract"
      ],
-     "tvl_usd": 280706557.76007473,
+     "tvl_usd": 285994479.4622187,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -1079,7 +1079,7 @@
      "postures": [
       "contract owned by a timelock 48 h"
      ],
-     "tvl_usd": 671669207.5006772,
+     "tvl_usd": 671051604.1825255,
      "targets": [
       {
        "swept_utc": "2026-11-27",
@@ -1104,7 +1104,7 @@
      "postures": [
       "contract owned by a timelock 48 h"
      ],
-     "tvl_usd": 59473980.701166265,
+     "tvl_usd": 59644290.07243755,
      "targets": [
       {
        "swept_utc": "2026-11-27",

@@ -1,9 +1,81 @@
 {
- "generated_utc": "2026-12-01T19:15:34Z",
+ "generated_utc": "2026-12-02T01:16:29Z",
  "compared": 203,
- "new_this_run": 0,
+ "new_this_run": 3,
  "first_seen_oracles": [],
  "moves": [
+  {
+   "run_utc": "2026-12-02T01:16:29Z",
+   "oracle": "arbitrum-sepolia",
+   "target": "0x3c3d99fd298f679dbc2cecd132b4ec4d0f5e6e72",
+   "composite": [
+    47,
+    65
+   ],
+   "methodology_changed": true,
+   "axes": [
+    {
+     "axis": "timelockScore",
+     "label": "timelock",
+     "from": 0,
+     "to": 60,
+     "why": "a delay before changes apply was added (0 \u2192 60)"
+    }
+   ],
+   "block": 334319471,
+   "lastUpdated": [
+    1795123114,
+    1796158935
+   ]
+  },
+  {
+   "run_utc": "2026-12-02T01:16:29Z",
+   "oracle": "monad",
+   "target": "0x32841a8511d5c2c5b253f45668780b99139e476d",
+   "composite": [
+    67,
+    67
+   ],
+   "methodology_changed": true,
+   "axes": [
+    {
+     "axis": "crossExposureScore",
+     "label": "shared control",
+     "from": 85,
+     "to": 55,
+     "why": "a key is now shared with another tracked protocol (85 \u2192 55)"
+    }
+   ],
+   "block": 84530216,
+   "lastUpdated": [
+    1795209276,
+    1796159848
+   ]
+  },
+  {
+   "run_utc": "2026-12-02T01:16:29Z",
+   "oracle": "monad",
+   "target": "0xba4dd672062de8feedb665dd4410658864483f1e",
+   "composite": [
+    64,
+    63
+   ],
+   "methodology_changed": true,
+   "axes": [
+    {
+     "axis": "multisigScore",
+     "label": "multisig",
+     "from": 80,
+     "to": 75,
+     "why": "fewer signatures are now required (80 \u2192 75)"
+    }
+   ],
+   "block": 84530216,
+   "lastUpdated": [
+    1795209276,
+    1796159848
+   ]
+  },
   {
    "run_utc": "2026-11-27T21:50:58Z",
    "oracle": "hyperliquid-hyperevm",

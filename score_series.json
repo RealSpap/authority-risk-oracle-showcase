@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-02T01:16:28Z",
+ "run_utc": "2026-12-02T07:15:02Z",
  "targets": 203,
  "moves_recorded": 60,
  "series": {
@@ -26,8 +26,8 @@
     "from": "watch",
     "method_break": true,
     "method_change": {
-     "from": "0x149f7eccbc88a7a1ded5506cd92687aed1528f7d5602cfa7e3c4ac43df14a048",
-     "to": "0xdfdfedc34ca78e3d78ae1b009e983795c193ba2a39a8e926ae2a6036f755d5a1"
+     "from": "0xdfdfedc34ca78e3d78ae1b009e983795c193ba2a39a8e926ae2a6036f755d5a1",
+     "to": "0x21e8087c871d84cacc49c48be6370449a15cb46514ccbd4ee955d26e868df207"
     }
    }
   ],
@@ -1016,7 +1016,11 @@
     "t": "2026-12-02T01:00:43Z",
     "composite": 63,
     "from": "watch",
-    "method_break": false
+    "method_break": true,
+    "method_change": {
+     "from": "0x0ecf34c47dbe50b94fd1882dd54ae9adf4c44f8a47b142a1e0cbac17e59c0fbd",
+     "to": "0xc42785b3142485e6564b93cb53686465da52c993a4057aca75123abc975db867"
+    }
    }
   ],
   "plasma:0x6c50b8ca8eeaa1c75dee5b5ea79772acabc92f48": [
@@ -2454,6 +2458,11 @@
     "t": "2026-11-03T01:13:39Z",
     "from": "0x149f7eccbc88a7a1ded5506cd92687aed1528f7d5602cfa7e3c4ac43df14a048",
     "to": "0xdfdfedc34ca78e3d78ae1b009e983795c193ba2a39a8e926ae2a6036f755d5a1"
+   },
+   {
+    "t": "2026-12-02T01:16:28Z",
+    "from": "0xdfdfedc34ca78e3d78ae1b009e983795c193ba2a39a8e926ae2a6036f755d5a1",
+    "to": "0x21e8087c871d84cacc49c48be6370449a15cb46514ccbd4ee955d26e868df207"
    }
   ],
   "base": [
@@ -2587,6 +2596,11 @@
     "t": "2026-11-03T01:13:39Z",
     "from": "0xbcc2bb8378d005843c68080516e599fa2e28133e77313445d85427501e0e6285",
     "to": "0x0ecf34c47dbe50b94fd1882dd54ae9adf4c44f8a47b142a1e0cbac17e59c0fbd"
+   },
+   {
+    "t": "2026-12-02T01:16:28Z",
+    "from": "0x0ecf34c47dbe50b94fd1882dd54ae9adf4c44f8a47b142a1e0cbac17e59c0fbd",
+    "to": "0xc42785b3142485e6564b93cb53686465da52c993a4057aca75123abc975db867"
    }
   ],
   "plasma": [

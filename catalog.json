@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T01:26:20Z",
+ "generated_utc": "2026-12-02T07:24:37Z",
  "repo": "RealSpap/authority-risk-oracle-showcase",
  "raw_base": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/",
  "pages": "https://realspap.github.io/oracle/",
@@ -32,7 +32,7 @@
   {
    "path": "alerts.json",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/alerts.json",
-   "bytes": 169040,
+   "bytes": 167995,
    "description": "rules of `../rules.json` firing now (`active`, each with its evidence: the queued operation, tx, when it executes; for the two balance rules, `balance`: symbol, from, to, change_pct, since; the same numbers are in the\u2026",
    "schema": "schema/alerts.schema.json",
    "schema_url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/schema/alerts.schema.json"
@@ -95,7 +95,7 @@
   {
    "path": "digest.md",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/digest.md",
-   "bytes": 35465,
+   "bytes": 38398,
    "description": "the daily report (six read-only checks); since 2026-10-10 it opens with the review queue (what needs a person, from `review_queue.md`), or with a line saying the queue was not read: a missing list is never shown as an\u2026",
    "schema": null,
    "schema_url": null
@@ -134,7 +134,7 @@
   {
    "path": "held_assets.json",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/held_assets.json",
-   "bytes": 13233,
+   "bytes": 13455,
    "description": "what each tracked contract holds by its own account: ERC-4626 `totalAssets()` in `asset()`, the asset's `decimals` and `symbol`, the price from coins.llama.fi (`price_usd`, `price_at`) and `held_usd`; `by_target` keyed\u2026",
    "schema": null,
    "schema_url": null
@@ -142,7 +142,7 @@
   {
    "path": "history.jsonl",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/history.jsonl",
-   "bytes": 27849,
+   "bytes": 27988,
    "description": "one line per run (append-only)",
    "schema": null,
    "schema_url": null
@@ -166,7 +166,7 @@
   {
    "path": "latest.json",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/latest.json",
-   "bytes": 8996,
+   "bytes": 8112,
    "description": "the last run: one line per oracle (read ok, block, targets, stale, retired, and `self_watch`: the oracle watching itself, role events since the previous run, code hash), `retired_total` and `retired` (the targets an\u2026",
    "schema": "schema/latest.schema.json",
    "schema_url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/schema/latest.schema.json"
@@ -182,18 +182,10 @@
   {
    "path": "methodology.json",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/methodology.json",
-   "bytes": 4528,
+   "bytes": 3927,
    "description": "the `methodologyHash` values read on the oracles right now: which oracles carry which hash and how many targets; `mixed` names an oracle whose targets carry two hashes (a push half done); `changes` (since 2026-10-10):\u2026",
    "schema": "schema/methodology.schema.json",
    "schema_url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/schema/methodology.schema.json"
-  },
-  {
-   "path": "methodology.md",
-   "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/methodology.md",
-   "bytes": 864,
-   "description": "",
-   "schema": null,
-   "schema_url": null
   },
   {
    "path": "metrics.prom",
@@ -253,7 +245,7 @@
   {
    "path": "pending_ops.json",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/pending_ops.json",
-   "bytes": 23044,
+   "bytes": 22543,
    "description": "operations queued behind the watched timelocks (ready_at, state, selector, target, tx) and what cleared recently; an operation that became executable more than 7 days ago is not listed, in any file (since 2026-10-15);\u2026",
    "schema": "schema/pending_ops.schema.json",
    "schema_url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/schema/pending_ops.schema.json"
@@ -261,7 +253,7 @@
   {
    "path": "review_queue.json",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/review_queue.json",
-   "bytes": 20895,
+   "bytes": 20082,
    "description": "what a person must look at, from the files of the run, ranked and deduplicated: priority 1, something happened (upgrade executed, admin read changed, transfer in flight, plain key as Safe module, Safe signer or\u2026",
    "schema": "schema/review_queue.schema.json",
    "schema_url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/schema/review_queue.schema.json"
@@ -269,7 +261,7 @@
   {
    "path": "review_queue.md",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/review_queue.md",
-   "bytes": 16116,
+   "bytes": 15649,
    "description": "what a person must look at, from the files of the run, ranked and deduplicated: priority 1, something happened (upgrade executed, admin read changed, transfer in flight, plain key as Safe module, Safe signer or\u2026",
    "schema": "schema/review_queue.schema.json",
    "schema_url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/schema/review_queue.schema.json"
@@ -277,7 +269,7 @@
   {
    "path": "risk_by_cause.json",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/risk_by_cause.json",
-   "bytes": 20605,
+   "bytes": 20746,
    "description": "money at risk by cause, from the independent reads of the run and DefiLlama: for each cause (`plain_key_admin`, `keys_only_multisig`, `unverified_code`, `one_key_freezes`, `upgrade_executable`, `transfer_in_flight`,\u2026",
    "schema": "schema/risk_by_cause.schema.json",
    "schema_url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/schema/risk_by_cause.schema.json"
@@ -301,7 +293,7 @@
   {
    "path": "score_series.json",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/score_series.json",
-   "bytes": 74596,
+   "bytes": 75198,
    "description": "`series`, keyed `<chain>:<address>`: every composite score over time, oldest first, `{t, composite, from}` (`push`: the on-chain value at its push time; `watch`: a move the watch recorded in the hash-chained\u2026",
    "schema": "schema/score_series.schema.json",
    "schema_url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/schema/score_series.schema.json"
@@ -316,7 +308,7 @@
   {
    "path": "second_opinion.json",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/second_opinion.json",
-   "bytes": 303712,
+   "bytes": 304126,
    "description": "an independent reader on every EVM target's real chain (EIP-1967 admin slot then the ProxyAdmin's owner(), else owner(), else admin(); since 2026-10-10, for a target with none of those, the roles path: AccessControl\u2026",
    "schema": "schema/second_opinion.schema.json",
    "schema_url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/schema/second_opinion.schema.json"
@@ -364,7 +356,7 @@
   {
    "path": "status.json",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/status.json",
-   "bytes": 1916,
+   "bytes": 2030,
    "description": "the run's health in one record: `state` ok / degraded / alarm (the worse of `health` and `findings`), the `reasons`, `health` (the Watch itself: signature, chain, every oracle read, role scan without a hole; each with\u2026",
    "schema": null,
    "schema_url": null
@@ -372,7 +364,7 @@
   {
    "path": "trend.jsonl",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/trend.jsonl",
-   "bytes": 226291,
+   "bytes": 227418,
    "description": "one line per run, appended, never rewritten: the numbers the run measured (targets, stale, tracked TVL, money and contracts per cause, agree / disagree / unreadable / changed / upgrades of the independent reader, signer\u2026",
    "schema": null,
    "schema_url": null
@@ -380,7 +372,7 @@
   {
    "path": "trust.json",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/trust.json",
-   "bytes": 224300,
+   "bytes": 223091,
    "description": "a trust status per tracked target, distinct from its score: `VERIFIED`, `PARTIAL`, `STALE`, `DISPUTED`, `UNVERIFIED` or `UNAVAILABLE`, with machine-readable `reasons` (`code`, `dimension`, `effect`) and one state per\u2026",
    "schema": "schema/trust.schema.json",
    "schema_url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/schema/trust.schema.json"
@@ -388,7 +380,7 @@
   {
    "path": "tvl.json",
    "url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/tvl.json",
-   "bytes": 33316,
+   "bytes": 33302,
    "description": "DefiLlama TVL per target, matched by hand (`scripts/tvl_match.py`), with the scope of each number",
    "schema": "schema/tvl.schema.json",
    "schema_url": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/schema/tvl.schema.json"
@@ -477,7 +469,6 @@
   }
  ],
  "undocumented": [
-  "methodology.md",
   "tvl_scope.json"
  ],
  "what": "where each published file is, what it holds and which one answers which question; descriptions come from watch/API.md, so a file without a row there is listed under `undocumented`"

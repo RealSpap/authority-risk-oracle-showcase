@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-02T13:18:31Z",
- "run_utc": "2026-12-02T13:00:58Z",
+ "evaluated_utc": "2026-12-02T19:18:27Z",
+ "run_utc": "2026-12-02T19:00:55Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,29 +34,29 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 32722983.50938847,
+   "tvl_usd": 32461424.450144757,
    "first_seen": "2026-11-28T13:22:00Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71181749,
-    "oracle_read_at": 1796216704,
+    "oracle_block": 71203635,
+    "oracle_read_at": 1796238257,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1795814309,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 52826134,
-     "block_end": 52826141,
-     "read_gap_seconds": 506,
-     "since_score_push_seconds": 402901
+     "block_start": 52848082,
+     "block_end": 52848090,
+     "read_gap_seconds": 542,
+     "since_score_push_seconds": 424490
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://hyperliquid-testnet.drpc.org --block 71181749",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71203635",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-02T07:00:58Z",
+   "previous_run": "2026-12-02T13:00:58Z",
    "notified": true
   },
   {
@@ -67,29 +67,29 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 611159091.6104801,
+   "tvl_usd": 610920711.4786084,
    "first_seen": "2026-11-28T13:22:00Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71181749,
-    "oracle_read_at": 1796216704,
+    "oracle_block": 71203635,
+    "oracle_read_at": 1796238257,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1795814309,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 52826134,
-     "block_end": 52826141,
-     "read_gap_seconds": 510,
-     "since_score_push_seconds": 402905
+     "block_start": 52848082,
+     "block_end": 52848090,
+     "read_gap_seconds": 547,
+     "since_score_push_seconds": 424495
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://hyperliquid-testnet.drpc.org --block 71181749",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71203635",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-02T07:00:58Z",
+   "previous_run": "2026-12-02T13:00:58Z",
    "notified": true
   }
  ],
@@ -102,11 +102,11 @@
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
    "first_seen": "2026-11-28T13:22:00Z",
-   "last_seen": "2026-12-02T13:18:31Z",
-   "times": 189,
+   "last_seen": "2026-12-02T19:18:27Z",
+   "times": 190,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 32722983.50938847
+   "tvl_usd": 32461424.450144757
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
@@ -116,11 +116,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-11-28T13:22:00Z",
-   "last_seen": "2026-12-02T13:18:31Z",
-   "times": 173,
+   "last_seen": "2026-12-02T19:18:27Z",
+   "times": 174,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 611159091.6104801
+   "tvl_usd": 610920711.4786084
   },
   {
    "key": "score improved by 10 or more|arbitrum:0x3c3d99fd298f679dbc2cecd132b4ec4d0f5e6e72",

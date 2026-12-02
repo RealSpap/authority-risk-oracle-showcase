@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generated_utc": "2026-12-02T13:30:41Z",
+ "generated_utc": "2026-12-02T19:29:37Z",
  "rule_version": "1",
  "rule": "(version 1). For each target, every reason that applies is listed with its dimension, a state and an effect. A dimension takes the worst state\nof its reasons. For the status, a reason with effect \"decides\" counts for the state it carries, one with effect \"degrades\" counts for PARTIAL at most, one with\neffect \"info\" for nothing. The status is the first line that matches, from the top:\n\n  UNAVAILABLE  a dimension is unavailable: the oracle holding the target was not read this run, or the trust computation itself failed (trust_not_computed).\n  DISPUTED     a dimension is disputed: an open public dispute, or the independent reader disagrees and nobody has reviewed it.\n  STALE        a dimension is stale: the on-chain score is stale, a pause or Safe-activity state has not been readable for 3 days or more (or for a time that\n               is not known), the Watch run itself is older than 8 hours, the run or one of its input files is dated more than 10 minutes after the\n               present time (an age that is negative says nothing about now), or the independent reader's file is from an earlier run than the Watch's.\n  UNVERIFIED   the independent reader did not read this target (no record, unreadable, or its input file missing), there is nothing to read\n               independently (a native entity), or the score is dated later than the block it was read at (its staleness can never show).\n  PARTIAL      something was checked and something was not: an incomplete reading (modules or admin members not all read, signers not classified, an admin\n               the reader cannot contradict: a contract it did not resolve, a program-derived address), a method that differs or is fixed by decision, an\n               alert not delivered, an unsigned run, a signing key that is not pinned (or cannot be compared), a broken journal, an input file that could not\n               be read or is from an earlier run; the reasons say what.\n  VERIFIED     none of the above. It means the checks listed here passed: not that the contract is safe, and not that the score is right.\n\nA reason whose effect is \"info\" is listed and sets its dimension's state, but never moves the status (a contract with no pause getter, money that no\nsource figures). The eight dimensions: reading, coverage, method, signature, journal, notification, financial_exposure, surveillance.\nUnknown is never ok: an input that could not be read puts its dimension in \"unverified\", not in \"ok\".\n\nWHEN IT IS COMPUTED. trust.json is recomputed only when the Watch runs, right after the files of the run are written. If the Watch stops, the file that stays\npublished keeps its statuses: the rule cannot see its own silence. A consumer must compare `generated_utc` to the present time and decide how old is too old for its use (the Watch is scheduled every 6 hours, but GitHub can start a\nrun hours late, so a file a few hours old can still be the latest one).",
  "rule_sha256": "26c6a093628a5caa399392e83ec9d8c01604fd5af4dc7b585bad91e43eed64b2",
@@ -8,18 +8,18 @@
  "targets": 203,
  "counts": {
   "VERIFIED": 99,
-  "PARTIAL": 44,
+  "PARTIAL": 42,
   "STALE": 1,
   "DISPUTED": 3,
-  "UNVERIFIED": 56,
+  "UNVERIFIED": 58,
   "UNAVAILABLE": 0
  },
  "dimension_counts": {
   "reading": {
-   "ok": 120,
+   "ok": 119,
    "not_applicable": 0,
-   "partial": 23,
-   "unverified": 56,
+   "partial": 22,
+   "unverified": 58,
    "stale": 1,
    "disputed": 3,
    "unavailable": 0
@@ -79,9 +79,9 @@
    "unavailable": 0
   },
   "surveillance": {
-   "ok": 187,
+   "ok": 203,
    "not_applicable": 0,
-   "partial": 16,
+   "partial": 0,
    "unverified": 0,
    "stale": 0,
    "disputed": 0,
@@ -93,7 +93,7 @@
   "signature_key": "pinned",
   "journal": "ok",
   "alert_channels": 1,
-  "watch_run_utc": "2026-12-02T13:00:58Z",
+  "watch_run_utc": "2026-12-02T19:00:55Z",
   "inputs_unread": []
  },
  "by_target": {
@@ -2443,6 +2443,12 @@
    "status": "UNVERIFIED",
    "reasons": [
     {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
+    {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
@@ -2453,12 +2459,6 @@
      "dimension": "reading",
      "effect": "decides",
      "detail": "no contract code at this address: nothing for the independent reader to read"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -2481,7 +2481,7 @@
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "ok",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
    "retry_may_help": false
   },
@@ -2489,6 +2489,12 @@
    "status": "UNVERIFIED",
    "reasons": [
     {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
+    {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
@@ -2505,12 +2511,6 @@
      "dimension": "reading",
      "effect": "decides",
      "detail": "no contract code at this address: nothing for the independent reader to read"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -2533,7 +2533,7 @@
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "unverified",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
    "retry_may_help": false
   },
@@ -2541,6 +2541,12 @@
    "status": "UNVERIFIED",
    "reasons": [
     {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
+    {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
@@ -2557,12 +2563,6 @@
      "dimension": "reading",
      "effect": "decides",
      "detail": "no contract code at this address: nothing for the independent reader to read"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -2585,7 +2585,7 @@
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "unverified",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
    "retry_may_help": false
   },
@@ -2593,6 +2593,12 @@
    "status": "UNVERIFIED",
    "reasons": [
     {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
+    {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
@@ -2609,12 +2615,6 @@
      "dimension": "reading",
      "effect": "decides",
      "detail": "no contract code at this address: nothing for the independent reader to read"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -2637,7 +2637,7 @@
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "unverified",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
    "retry_may_help": false
   },
@@ -2645,6 +2645,12 @@
    "status": "UNVERIFIED",
    "reasons": [
     {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
+    {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
@@ -2661,12 +2667,6 @@
      "dimension": "reading",
      "effect": "decides",
      "detail": "no contract code at this address: nothing for the independent reader to read"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -2689,7 +2689,7 @@
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "unverified",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
    "retry_may_help": false
   },
@@ -2697,16 +2697,16 @@
    "status": "DISPUTED",
    "reasons": [
     {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
+    {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
      "detail": "this method hash has no version in data/method_versions.json"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -2741,13 +2741,19 @@
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "ok",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
    "retry_may_help": false
   },
   "hyperliquid:0x8888888c43cbb7e1c4132542e46831bffd866ed3": {
    "status": "UNVERIFIED",
    "reasons": [
+    {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
     {
      "code": "independent_read_unreadable",
      "dimension": "reading",
@@ -2765,12 +2771,6 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -2793,13 +2793,19 @@
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "unverified",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
    "retry_may_help": false
   },
   "hyperliquid:0x8888888192a4a0593c13532ba48449fc24c3beda": {
    "status": "UNVERIFIED",
    "reasons": [
+    {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
     {
      "code": "independent_read_unreadable",
      "dimension": "reading",
@@ -2811,12 +2817,6 @@
      "dimension": "method",
      "effect": "info",
      "detail": "this method hash has no version in data/method_versions.json"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -2839,7 +2839,7 @@
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "ok",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
    "retry_may_help": false
   },
@@ -2847,16 +2847,16 @@
    "status": "DISPUTED",
    "reasons": [
     {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
+    {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
      "detail": "this method hash has no version in data/method_versions.json"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -2891,7 +2891,7 @@
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "ok",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
    "retry_may_help": false
   },
@@ -2899,6 +2899,12 @@
    "status": "UNVERIFIED",
    "reasons": [
     {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
+    {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
@@ -2909,12 +2915,6 @@
      "dimension": "reading",
      "effect": "decides",
      "detail": "no contract code at this address: nothing for the independent reader to read"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -2937,7 +2937,7 @@
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "ok",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
    "retry_may_help": false
   },
@@ -2945,6 +2945,12 @@
    "status": "UNVERIFIED",
    "reasons": [
     {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
+    {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
@@ -2955,12 +2961,6 @@
      "dimension": "reading",
      "effect": "decides",
      "detail": "no contract code at this address: nothing for the independent reader to read"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -2983,7 +2983,7 @@
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "ok",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
    "retry_may_help": false
   },
@@ -2991,6 +2991,12 @@
    "status": "UNVERIFIED",
    "reasons": [
     {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
+    {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
@@ -3001,12 +3007,6 @@
      "dimension": "reading",
      "effect": "decides",
      "detail": "no contract code at this address: nothing for the independent reader to read"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -3029,7 +3029,7 @@
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "ok",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
    "retry_may_help": false
   },
@@ -3037,6 +3037,12 @@
    "status": "UNVERIFIED",
    "reasons": [
     {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
+    {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
@@ -3047,12 +3053,6 @@
      "dimension": "reading",
      "effect": "decides",
      "detail": "no contract code at this address: nothing for the independent reader to read"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -3075,7 +3075,7 @@
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "ok",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
    "retry_may_help": false
   },
@@ -3083,6 +3083,12 @@
    "status": "UNVERIFIED",
    "reasons": [
     {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
+    {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
@@ -3093,12 +3099,6 @@
      "dimension": "reading",
      "effect": "decides",
      "detail": "no contract code at this address: nothing for the independent reader to read"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -3121,24 +3121,24 @@
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "ok",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
    "retry_may_help": false
   },
   "hyperliquid:0x72c98246a98bfe64022a3190e7710e157497170c": {
-   "status": "PARTIAL",
+   "status": "UNVERIFIED",
    "reasons": [
+    {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
     {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
      "detail": "this method hash has no version in data/method_versions.json"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -3160,20 +3160,26 @@
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "unverified",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "ok",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
    "retry_may_help": false
   },
   "hyperliquid:0xffaa4a3d97fe9107cef8a3f48c069f577ff76cc1": {
-   "status": "PARTIAL",
+   "status": "UNVERIFIED",
    "reasons": [
+    {
+     "code": "block_not_honoured",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+    },
     {
      "code": "method_version_unregistered",
      "dimension": "method",
@@ -3185,12 +3191,6 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
-    },
-    {
-     "code": "oracle_self_watch_unread",
-     "dimension": "surveillance",
-     "effect": "degrades",
-     "detail": "the scan of the oracle's own role events was not read"
     },
     {
      "code": "pause_no_getter",
@@ -3206,16 +3206,16 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "unverified",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
     "journal": "ok",
     "notification": "ok",
     "financial_exposure": "unverified",
-    "surveillance": "partial"
+    "surveillance": "ok"
    },
-   "retry_may_help": true
+   "retry_may_help": false
   },
   "monad:0xd691b0afed67f96cec28ab6308cbe5b2c103b7e9": {
    "status": "UNVERIFIED",

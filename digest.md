@@ -1,9 +1,8 @@
 # Authority risk digest, 2026-12-02 01:26 UTC
 
-## Needs a person, 2026-12-02T01:26:14Z: 46 item(s) (priority 1: 36, priority 2: 9, priority 3: 1); oldest 52.2 d
+## Needs a person, 2026-12-02T01:26:14Z: 45 item(s) (priority 1: 35, priority 2: 9, priority 3: 1); oldest 52.2 d
 
-### Overdue: 27 priority-1 item(s) waiting for more than 2 day(s), back in the alarm
-- **queued operation executable** ethereum 0x31BD060f6c0Ce4284Bb30f2C8C27Ca48542347a7 (6.2 d): parameter change: addOracle(address) via Ethena Timelock
+### Overdue: 26 priority-1 item(s) waiting for more than 2 day(s), back in the alarm
 - **Safe AddedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (5.7 d): AddedOwner 0x4E2f…3799 (compound_v3_pause_guardian)
 - **Safe AddedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (5.7 d): AddedOwner 0xbfeF…0ab2 (compound_v3_pause_guardian)
 - **Safe AddedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (5.7 d): AddedOwner 0x52d4…9888 (compound_v3_pause_guardian)
@@ -31,8 +30,7 @@
 - **Safe RemovedOwner** plasma 0xfD30738fcB5eb5Ba418a84e672007912F991E539 (3.2 d): RemovedOwner 0x6901…fc9a (euler)
 - **Safe RemovedOwner** plasma 0xfD30738fcB5eb5Ba418a84e672007912F991E539 (3.2 d): RemovedOwner 0x48f4…b51e (euler)
 
-### Something happened: read before trusting the score (36)
-- **queued operation executable** ethereum 0x31BD060f6c0Ce4284Bb30f2C8C27Ca48542347a7 (6.2 d): parameter change: addOracle(address) via Ethena Timelock. To do: read the call before it lands. (pending_ops.json)
+### Something happened: read before trusting the score (35)
 - **Safe AddedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (5.7 d): AddedOwner 0x4E2f…3799 (compound_v3_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (5.7 d): AddedOwner 0xbfeF…0ab2 (compound_v3_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (5.7 d): AddedOwner 0x52d4…9888 (compound_v3_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
@@ -130,7 +128,6 @@
 - not attempted: tempo (public RPC returned no control events); monad (public RPC caps eth_getLogs near 100 blocks); hyperliquid (public RPC rate-limits the query)
 
 ## Timelock queue
-- **executable or waiting** Ethena Timelock: 0x31BD060f6c0Ce4284Bb30f2C8C27Ca48542347a7 addOracle(address) ready at 2026-11-25 14:36Z (ready)
 - **executable or waiting** Arbitrum L1 Timelock: 0x3ffFbAdAF827559da092217e474760E2b2c3CeDd execute(address,bytes) ready at 2026-12-01 11:51Z (ready)
 - **executable or waiting** arbitrum timelock 0x5f5e…df0f, found by the independent reader (1 tracked contract): 0xd85E038593d7A098614721EaE955EC2022B9B91B updatePnlHandler(address) ready at 2026-12-12 18:04Z (waiting)
 - cleared, queued 2026-11-16: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x5126…fdcA setLzDelegate(address)

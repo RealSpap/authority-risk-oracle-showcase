@@ -222,7 +222,7 @@
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 86400,
    "grace": 1209600,
-   "window_blocks": 4897165,
+   "window_blocks": 4670270,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -250,7 +250,7 @@
      "signature": "updateMaxSupplyShares(uint256)",
      "calls": 16,
      "ready_at": 1796307124,
-     "state": "waiting",
+     "state": "ready",
      "decoded": "parameter change"
     }
    ],
@@ -349,7 +349,7 @@
    "discovered": true,
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 86400,
-   "window_blocks": 4877419,
+   "window_blocks": 4688372,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -401,7 +401,7 @@
    "discovered": true,
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 1209600,
-   "window_blocks": 4897165,
+   "window_blocks": 4670270,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -473,7 +473,7 @@
    "log_rpc": "https://gateway.tenderly.co/public/mainnet",
    "delay": 86400,
    "grace": 1209600,
-   "window_blocks": 100498,
+   "window_blocks": 100800,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -523,26 +523,10 @@
    "address": "0x4d6ce4f4498d59eed397bcbc687805a07f9b2346",
    "family": "oz",
    "status": "ok",
-   "queued_events": 4,
-   "latest_queued": 1795711008,
+   "queued_events": 0,
+   "latest_queued": null,
    "pending": [],
-   "recent": [
-    {
-     "block": 38737572,
-     "tx": "0x39923d324100475cce2e272dcf879267e71612023135c57c6b7e59b34581702b",
-     "id": "0x84cea19b9108e10fa0c74cd45e81a40bf81c34106e16d9f81bd1ebce6aeb8ea9",
-     "index": 0,
-     "target": "0x4b8E388710BCeAdBa1C97C8954587BDFB17A6B2f",
-     "value": 0,
-     "selector": "0xae5b102e",
-     "delay": 86400,
-     "signature": "updateRole(address,uint256)",
-     "calls": 4,
-     "still_queued": false,
-     "queued_at": 1795711008,
-     "decoded": "authority change"
-    }
-   ],
+   "recent": [],
    "discovered": true,
    "log_rpc": "https://rpc.plasma.to",
    "delay": 86400,
@@ -688,9 +672,9 @@
    ]
   }
  ],
- "discovered_utc": "2026-12-03T13:10:41Z",
+ "discovered_utc": "2026-12-03T19:09:04Z",
  "discovered": 16,
- "squads_utc": "2026-12-03T13:16:45Z",
+ "squads_utc": "2026-12-03T19:14:38Z",
  "not_shown": [
   "squads"
  ]

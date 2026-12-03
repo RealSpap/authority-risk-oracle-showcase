@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-03T13:17:06Z",
- "run_utc": "2026-12-03T13:00:53Z",
+ "evaluated_utc": "2026-12-03T19:14:59Z",
+ "run_utc": "2026-12-03T19:00:51Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,29 +34,29 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 28386211.71508793,
+   "tvl_usd": 31847379.978617072,
    "first_seen": "2026-12-03T07:16:13Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71267398,
-    "oracle_read_at": 1796302972,
+    "oracle_block": 71289360,
+    "oracle_read_at": 1796324584,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1795814309,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 52913882,
-     "block_end": 52913892,
-     "read_gap_seconds": 550,
-     "since_score_push_seconds": 489213
+     "block_start": 52935732,
+     "block_end": 52935749,
+     "read_gap_seconds": 437,
+     "since_score_push_seconds": 510712
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71267398",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71289360",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T07:00:51Z",
+   "previous_run": "2026-12-03T13:00:53Z",
    "notified": true
   },
   {
@@ -67,30 +67,66 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 535182082.6344789,
+   "tvl_usd": 594653225.7768266,
    "first_seen": "2026-11-28T13:22:00Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71267398,
-    "oracle_read_at": 1796302972,
+    "oracle_block": 71289360,
+    "oracle_read_at": 1796324584,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1795814309,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 52913882,
-     "block_end": 52913892,
-     "read_gap_seconds": 551,
-     "since_score_push_seconds": 489214
+     "block_start": 52935732,
+     "block_end": 52935749,
+     "read_gap_seconds": 444,
+     "since_score_push_seconds": 510719
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71267398",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71289360",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T07:00:51Z",
+   "previous_run": "2026-12-03T13:00:53Z",
    "notified": true
+  },
+  {
+   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
+   "severity": "high",
+   "chain": "Robinhood Chain",
+   "target": "0x94bab9693ba2f6358507effcbd372b0660afff9d",
+   "title": "Lighter Robinhood Perps",
+   "score": 54,
+   "delta": 0,
+   "tvl_usd": 96954019.53036912,
+   "first_seen": "2026-12-03T19:14:59Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52",
+    "oracle_block": 160708853,
+    "oracle_read_at": 1796324455,
+    "composite": 54,
+    "previous_composite": 54,
+    "score_last_updated": 1795814610,
+    "second_opinion": {
+     "kind": "contract",
+     "path": "EIP-1967 admin",
+     "block_start": 129221688,
+     "block_end": 129222167,
+     "read_gap_seconds": 675,
+     "since_score_push_seconds": 510520
+    },
+    "reproduce": "cast call 0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52 'getScore(address)' 0x94bab9693ba2f6358507effcbd372b0660afff9d --rpc-url https://rpc.testnet.chain.robinhood.com/rpc --block 160708853",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-03T13:00:53Z",
+   "notified": true,
+   "delivered": [
+    "telegram"
+   ]
   }
  ],
  "history": [
@@ -102,11 +138,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-11-28T13:22:00Z",
-   "last_seen": "2026-12-03T13:17:06Z",
-   "times": 177,
+   "last_seen": "2026-12-03T19:14:59Z",
+   "times": 178,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 535182082.6344789
+   "tvl_usd": 594653225.7768266
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
@@ -116,11 +152,25 @@
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
    "first_seen": "2026-12-03T07:16:13Z",
-   "last_seen": "2026-12-03T13:17:06Z",
-   "times": 192,
+   "last_seen": "2026-12-03T19:14:59Z",
+   "times": 193,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 28386211.71508793
+   "tvl_usd": 31847379.978617072
+  },
+  {
+   "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|robinhood:0x94bab9693ba2f6358507effcbd372b0660afff9d",
+   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
+   "severity": "high",
+   "chain": "Robinhood Chain",
+   "target": "0x94bab9693ba2f6358507effcbd372b0660afff9d",
+   "title": "Lighter Robinhood Perps",
+   "first_seen": "2026-12-03T19:14:59Z",
+   "last_seen": "2026-12-03T19:14:59Z",
+   "times": 1,
+   "score": 54,
+   "delta": 0,
+   "tvl_usd": 96954019.53036912
   },
   {
    "key": "score improved by 10 or more|arbitrum:0x3c3d99fd298f679dbc2cecd132b4ec4d0f5e6e72",

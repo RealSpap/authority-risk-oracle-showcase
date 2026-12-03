@@ -139,7 +139,7 @@
 - cleared, queued 2026-11-24: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x643E32D5a39C1B0a483BCF2C5c2c55C4b982ac06 upgradeTo(address)
 - cleared, queued 2026-11-26: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x51918Bd79C6E5E460783E229Ec018602dAa5Be16 updateRole(address,uint256)
 - cleared, queued 2026-11-26: ethereum-l1 timelock 0x2386…1f4c, found by the independent reader (1 tracked contract) -> 0x2386DC45AdDed673317eF068992F19421B481F4c fulfillBasicOrder_efficient_6GL6yc((address,uint256,uint256,address,address,address,uint256,uint256,uint8,uint256,uint256,bytes32,uint256,bytes32,bytes32,uint256,(uint256,address)[],bytes))
-- cleared, queued 2026-11-26: plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x4b8E388710BCeAdBa1C97C8954587BDFB17A6B2f updateRole(address,uint256)
+- cleared, queued 2026-11-26: plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x4b8E…6B2f updateRole(address,uint256)
 
 ## Code behind tracked targets
 - [CHANGED] Robinhood Chain:0x94bab9693ba2f6358507effcbd372b0660afff9d

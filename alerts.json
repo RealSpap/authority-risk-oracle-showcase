@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-03T01:14:14Z",
- "run_utc": "2026-12-03T01:00:50Z",
+ "evaluated_utc": "2026-12-03T07:16:13Z",
+ "run_utc": "2026-12-03T07:00:51Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -30,33 +30,67 @@
    "rule": "the independent reader disagrees with the admin-key score, with money behind it",
    "severity": "medium",
    "chain": "Hyperliquid",
-   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
-   "title": "Kinetiq kHYPE",
+   "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
+   "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 597075346.8182946,
-   "first_seen": "2026-11-28T13:22:00Z",
-   "new": false,
+   "tvl_usd": 30344869.808896698,
+   "first_seen": "2026-12-03T07:16:13Z",
+   "new": true,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71225562,
-    "oracle_read_at": 1796259784,
+    "oracle_block": 71247505,
+    "oracle_read_at": 1796281365,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1795814309,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 52869824,
-     "block_end": 52869854,
-     "read_gap_seconds": 422,
-     "since_score_push_seconds": 445897
+     "block_start": 52891889,
+     "block_end": 52891896,
+     "read_gap_seconds": 522,
+     "since_score_push_seconds": 467578
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71225562",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71247505",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-02T19:00:55Z",
+   "previous_run": "2026-12-03T01:00:50Z",
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
+   "severity": "medium",
+   "chain": "Hyperliquid",
+   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
+   "title": "Kinetiq kHYPE",
+   "score": 4,
+   "delta": 0,
+   "tvl_usd": 575907358.6358984,
+   "first_seen": "2026-11-28T13:22:00Z",
+   "new": false,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 71247505,
+    "oracle_read_at": 1796281365,
+    "composite": 4,
+    "previous_composite": 4,
+    "score_last_updated": 1795814309,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "EIP-1967 admin -> ProxyAdmin owner()",
+     "block_start": 52891889,
+     "block_end": 52891896,
+     "read_gap_seconds": 526,
+     "since_score_push_seconds": 467582
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71247505",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-03T01:00:50Z",
    "notified": true
   }
  ],
@@ -69,11 +103,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-11-28T13:22:00Z",
-   "last_seen": "2026-12-03T01:14:14Z",
-   "times": 175,
+   "last_seen": "2026-12-03T07:16:13Z",
+   "times": 176,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 597075346.8182946
+   "tvl_usd": 575907358.6358984
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
@@ -82,12 +116,12 @@
    "chain": "Hyperliquid",
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
-   "first_seen": "2026-11-28T13:22:00Z",
-   "last_seen": "2026-12-02T19:18:27Z",
-   "times": 190,
+   "first_seen": "2026-12-03T07:16:13Z",
+   "last_seen": "2026-12-03T07:16:13Z",
+   "times": 191,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 32461424.450144757
+   "tvl_usd": 30344869.808896698
   },
   {
    "key": "score improved by 10 or more|arbitrum:0x3c3d99fd298f679dbc2cecd132b4ec4d0f5e6e72",

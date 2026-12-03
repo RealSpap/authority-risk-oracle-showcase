@@ -3,10 +3,10 @@
 ## Needs a person, 2026-12-03T01:23:52Z: 47 item(s) (priority 1: 34, priority 2: 11, priority 3: 2); oldest 53.2 d
 
 ### Overdue: 26 priority-1 item(s) waiting for more than 2 day(s), back in the alarm
-- **Safe AddedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (6.7 d): AddedOwner 0x4E2f…3799 (compound_v3_pause_guardian)
-- **Safe AddedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (6.7 d): AddedOwner 0xbfeF…0ab2 (compound_v3_pause_guardian)
-- **Safe AddedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (6.7 d): AddedOwner 0x52d4…9888 (compound_v3_pause_guardian)
-- **Safe RemovedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (6.7 d): RemovedOwner 0xa1bB…2b53 (compound_v3_pause_guardian)
+- **Safe AddedOwner** ethereum-l1 0xbbf3…012c (6.7 d): AddedOwner 0x4E2f…3799 (compound_v3_pause_guardian)
+- **Safe AddedOwner** ethereum-l1 0xbbf3…012c (6.7 d): AddedOwner 0xbfeF…0ab2 (compound_v3_pause_guardian)
+- **Safe AddedOwner** ethereum-l1 0xbbf3…012c (6.7 d): AddedOwner 0x52d4…9888 (compound_v3_pause_guardian)
+- **Safe RemovedOwner** ethereum-l1 0xbbf3…012c (6.7 d): RemovedOwner 0xa1bB…2b53 (compound_v3_pause_guardian)
 - **Safe AddedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (5.2 d): AddedOwner 0x04bF…cCa5 (euler_pause_guardian)
 - **Safe AddedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (5.2 d): AddedOwner 0x297a…E8da (euler_pause_guardian)
 - **Safe AddedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (5.2 d): AddedOwner 0xAc0C…95C4 (euler_pause_guardian)
@@ -31,10 +31,10 @@
 - **Safe RemovedOwner** plasma 0xfD30738fcB5eb5Ba418a84e672007912F991E539 (4.2 d): RemovedOwner 0x48f4…b51e (euler)
 
 ### Something happened: read before trusting the score (34)
-- **Safe AddedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (6.7 d): AddedOwner 0x4E2f…3799 (compound_v3_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (6.7 d): AddedOwner 0xbfeF…0ab2 (compound_v3_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (6.7 d): AddedOwner 0x52d4…9888 (compound_v3_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** ethereum-l1 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (6.7 d): RemovedOwner 0xa1bB…2b53 (compound_v3_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** ethereum-l1 0xbbf3…012c (6.7 d): AddedOwner 0x4E2f…3799 (compound_v3_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** ethereum-l1 0xbbf3…012c (6.7 d): AddedOwner 0xbfeF…0ab2 (compound_v3_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** ethereum-l1 0xbbf3…012c (6.7 d): AddedOwner 0x52d4…9888 (compound_v3_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** ethereum-l1 0xbbf3…012c (6.7 d): RemovedOwner 0xa1bB…2b53 (compound_v3_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (5.2 d): AddedOwner 0x04bF…cCa5 (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (5.2 d): AddedOwner 0x297a…E8da (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (5.2 d): AddedOwner 0xAc0C…95C4 (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
@@ -95,10 +95,10 @@
 - Monad: 9 targets, first entry turns stale in 188 h (2026-12-10 21:17 UTC); oldest update 2026-12-01 21:17 UTC
 
 ## Safe authority changes, last 7 days
-- ethereum-l1: RemovedOwner 0xa1bB…2b53 on 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (compound_v3_pause_guardian), tx 17511352ee7420d89ac2a81fa3f45436b7b43e8159b6ed582a764d9f49a18d3e
-- ethereum-l1: AddedOwner 0x4E2f…3799 on 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (compound_v3_pause_guardian), tx ebebbd0c16b38d25f59c52eececfaf1652a7dc179709b28bff0815dfc962efa2
-- ethereum-l1: AddedOwner 0xbfeF…0ab2 on 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (compound_v3_pause_guardian), tx ebebbd0c16b38d25f59c52eececfaf1652a7dc179709b28bff0815dfc962efa2
-- ethereum-l1: AddedOwner 0x52d4…9888 on 0xbbf3f1421D886E9b2c5D716B5192aC998af2012c (compound_v3_pause_guardian), tx ebebbd0c16b38d25f59c52eececfaf1652a7dc179709b28bff0815dfc962efa2
+- ethereum-l1: RemovedOwner 0xa1bB…2b53 on 0xbbf3…012c (compound_v3_pause_guardian), tx 17511352ee7420d89ac2a81fa3f45436b7b43e8159b6ed582a764d9f49a18d3e
+- ethereum-l1: AddedOwner 0x4E2f…3799 on 0xbbf3…012c (compound_v3_pause_guardian), tx ebebbd0c16b38d25f59c52eececfaf1652a7dc179709b28bff0815dfc962efa2
+- ethereum-l1: AddedOwner 0xbfeF…0ab2 on 0xbbf3…012c (compound_v3_pause_guardian), tx ebebbd0c16b38d25f59c52eececfaf1652a7dc179709b28bff0815dfc962efa2
+- ethereum-l1: AddedOwner 0x52d4…9888 on 0xbbf3…012c (compound_v3_pause_guardian), tx ebebbd0c16b38d25f59c52eececfaf1652a7dc179709b28bff0815dfc962efa2
 - arbitrum: RemovedOwner 0xa1bB…2b53 on 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (compound_v3), tx 0d5f22ba275d1c10c3816a6bc62647778004aa238a6f6248ce864014935ac433
 - arbitrum: AddedOwner 0x52d4…9888 on 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (compound_v3), tx 0d5f22ba275d1c10c3816a6bc62647778004aa238a6f6248ce864014935ac433
 - arbitrum: AddedOwner 0x4E2f…3799 on 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (compound_v3), tx 0d5f22ba275d1c10c3816a6bc62647778004aa238a6f6248ce864014935ac433
@@ -154,18 +154,11 @@
 - 16 target(s) added since that snapshot are not fingerprinted yet (informational)
 
 ## Solana Squads v4 multisigs (members, threshold, time lock)
-- [CHANGED] 51smH7pBDKJDgmVnVks3gMWaPQFfmQ5s4Fc223yHcjuH (EXPONENT_MS): time lock (s) 14400 -> 36000
 - [CHANGED] 5JZFPx6Qkg9PAgYMn9wHWirsiEQBfeJuE667MWeRBLPN (REWARD_SUPER_MS): member added 86mC…iMLg (permissions 6); member added CjEM…LZKY (permissions 7); member added FbcW…vHW7 (permissions 7); member removed 6Li1…ueL9; member removed BWyV…1w9C
 - [CHANGED] 5Y93cxqp8rGtjDhxGkehewfhFdxLkrCfPDWookCGeASF (JL_ADMIN_MS, ADMIN_MS): member removed 4Sqa…4Jqp; threshold 5 -> 4
 - [CHANGED] 74QKjjvoSrq2cGqFzzQNN8ox3gomYS1mBwcLsbiYaH8j (ADMIN_MS): member added 6vRh…apm9 (permissions 7); member removed 3Cxn…MEMB; member removed FwZd…YJCX
-- [CHANGED] 7FCPipJWVbPbdHymVt1gJYwKciakkJz5GahdQySemvHk (UPGRADE_MS): member added 6vRh…apm9 (permissions 7); member removed 3Cxn…MEMB; member removed FwZd…YJCX
 - [CHANGED] 7VVPGwvWh37LyhL1tVm6pGUzm3S1u6p17H6ttT9ZEFex (DELEGATE_MS): member added DAk1…KiMf (permissions 7)
-- [CHANGED] 7qipzLR9j1JcvdxE1XJEFgvoyFmgBpgw5hMdHBMPcJtM (DRIFT_MS): member removed 3mpT…qAfS
-- [CHANGED] 8Sr4rQJL2aQT3EL97mbrk1T9VMw4pCS2mxMPp2QBzHQq (LULO_MS): member added 9uyE…Jiuy (permissions 7); member added ENbm…tNmU (permissions 7); member added Ggin…bCjh (permissions 7); member added GqRN…1qYz (permissions 7); member added HKzQ…Yhz5 (permissions 7); member removed 2dMW…AYPT; member removed 2fqV…uiBD; member removed 5c9e…A2A4; member removed 6r76…So9G; member removed 9RDE…g8RZ; member removed At3T…MWTh; member removed BQZ9…JUpk; member removed DvJu…KPZk
-- [CHANGED] AEb1u8FK8EuXLcPtprCy8s4NkqBNoP5mfbuEEop2dJGf (SOLSTICE_MS): member added 5kVC…SK1G (permissions 7); member added GG2k…Ub8E (permissions 7)
-- [CHANGED] BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF (UPGRADE_MS): member added 6M7B…99HV (permissions 2); member added CjEM…LZKY (permissions 5); member removed 2NfC…7gXb; member removed 9FtD…ZMn4
 - [CHANGED] HvYoRSJdVcj6WRWV57yLu2Vmwh1ccqJRdkCwhNsSfRu4 (ADMIN_MS): time lock (s) 0 -> 21600
-- [CHANGED] J3mJ3wz6xkVUk3T8qHnuAYNxsRH3ixHsryYNZAU2vG8P (JL_UPGRADE_MS, UPGRADE_MS): member added 5tjC…LKzv (permissions 7); member removed 8BR8…rz9H
 
 ## Signer accounts (plain EOA, EIP-7702 delegation, contract)
 - [CHANGED] base:0x8769…5838: eoa -> contract

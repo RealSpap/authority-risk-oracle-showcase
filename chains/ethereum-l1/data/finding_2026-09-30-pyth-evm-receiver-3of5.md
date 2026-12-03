@@ -1,6 +1,6 @@
 # Pyth on EVM: prices and upgrades now verified by 3 of 5 Pyth keys, not Wormhole's 13 of 19 (terrain, no tracked market exposed, nothing scored)
 
-2026-09-30. Found by the "titan" competitor pass (`work/2026-09-30-feuille-de-route-titan.md`), re-read here directly. Read-only.
+2026-09-30. Found by the "titan" competitor pass (an internal planning note), re-read here directly. Read-only.
 
 ## What changed on 26 August
 

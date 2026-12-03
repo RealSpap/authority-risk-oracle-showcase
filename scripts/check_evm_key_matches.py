@@ -5,7 +5,7 @@ prints the key itself -- only the (public) derived address.
 
 Added 2026-09-24 after a real incident: the shared EVM updater key's file
 moved during the workspace_PROPRE migration (keys/evm-testnet-shared.json ->
-keys/authority-risk-oracle/evm-testnet-shared/.env, a JSON file despite the
+the shared testnet key file under the keys folder, a JSON file despite the
 name), and every doc in this repo still pointed at the old path -- two
 failed pushes (Monad, Base) before the real path was found, each one
 safely rejected by eth_account before signing (0-byte key), but only by

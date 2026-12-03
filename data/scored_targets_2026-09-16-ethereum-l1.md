@@ -30,7 +30,7 @@ were written from the verified draft, dry-run live (which caught 2 real bugs
 return `None` -- fixed and re-verified clean before this commit), and pushed
 directly to the private repo. This is a **disclosed, deliberate manual
 override** of an automated rejection based on independent re-verification,
-not a silent bypass of the maker-checker gate -- the routine's own
+not a silent bypass of the maker-checker gate -- the pipeline's own
 `ecosystems.json`/`rotation_state.json` are updated in the same commit to
 reflect the phase advancing to `scoring_build`, with this note linked.
 

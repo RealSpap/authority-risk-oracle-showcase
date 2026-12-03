@@ -226,7 +226,7 @@ single-target push in this rotation.
 ## Git note
 
 The local clone at `<local clone>` hit
-the known dataless-`.git`-pack-file-on-iCloud issue again this run
+the known dataless-`.git`-pack-file-on-a-cloud-synced-folder issue again this run
 (`git status` fails with "Operation timed out" reading
 `.git/objects/pack/pack-530e331d...pack`). Per this project's own known-issue
 handling, no repair was attempted from this clone -- commit/push were done

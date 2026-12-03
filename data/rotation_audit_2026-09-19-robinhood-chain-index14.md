@@ -384,7 +384,7 @@ correctness rests on.
 ## Git note
 
 The local clone at `<local clone>` hit the
-known dataless-`.git`-pack-file-on-iCloud issue again this run (`git status`
+known dataless-`.git`-pack-file-on-a-cloud-synced-folder issue again this run (`git status`
 fails with "Operation timed out" reading `.git/objects/pack/pack-530e331d...pack`).
 Per this project's own known-issue handling, no repair was attempted from that
 clone. Every edit, test run and the commit were done in a fresh `gh repo clone`

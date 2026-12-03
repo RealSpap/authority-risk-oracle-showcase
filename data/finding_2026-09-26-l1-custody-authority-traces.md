@@ -8,7 +8,7 @@ public RPCs (publicnode and drpc, identical answers) from what only the verifier
 
 The tracers' addresses were wrong in every trace. For ether.fi, four of six "contract" addresses were implementations or non-proxy contracts, not the live proxies; for the
 Arbitrum and Polygon bridges **all eight addresses had no code or were 39 hex characters long**; the Spark trace pointed at a contract that is not the admin. The verifiers rebuilt each
-map from the chain. Verdicts: 4 REFUTED, 1 PARTIAL, 0 confirmed as traced. A trace without a from-scratch verifier is not usable, which is what the routine's maker-checker rule already says;
+map from the chain. Verdicts: 4 REFUTED, 1 PARTIAL, 0 confirmed as traced. A trace without a from-scratch verifier is not usable, which is what the pipeline's maker-checker rule already says;
 this is one more measured case.
 
 ## USDT0 adapter (Ethereum): $3.48B behind a 3-of-5 Safe of bare keys, no delay

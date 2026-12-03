@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-02T19:00:55Z",
+ "run_utc": "2026-12-03T01:00:50Z",
  "state": "degraded",
  "health": {
   "state": "ok",
@@ -8,12 +8,12 @@
  "findings": {
   "state": "degraded",
   "reasons": [
-   "3 second-opinion disagreement(s) to review"
+   "2 second-opinion disagreement(s) to review"
   ]
  },
  "reasons": [
   "1 retired target(s) listed apart, not counted stale (information, no change of state; names in latest.json `retired`)",
-  "3 second-opinion disagreement(s) to review",
+  "2 second-opinion disagreement(s) to review",
   "9 second-opinion disagreement(s) corroborated: the reader itself read and verified a second, weaker authority path on chain (listed in second_opinion.json under corroborated_disagreements with the facts read, recomputed at every run, not counted as a disagreement to review)",
   "method hash not in registry on 9 oracle(s): no version is shown for it (data/method_versions.json)"
  ],
@@ -34,20 +34,20 @@
   "signing_key": "11baca3ef6a69de4901c185f6cbbd3f93318fbb74f9961a8d39aead841adf409",
   "second_opinion": {
    "agree": 135,
-   "disagree": 3,
+   "disagree": 2,
    "corroborated": 9,
    "acknowledged": 0,
-   "unreadable": 39,
+   "unreadable": 40,
    "native": 17
   },
   "methodology_mixed": 0,
   "disputes_open": 0,
-  "review_items": 44
+  "review_items": 47
  },
  "what": "the run's health in one record: ok / degraded / alarm with the reasons; written by scripts/run_status.py after every Watch run",
  "main_last_commit_age_days": 2,
- "runs_7d": 29,
- "previous_run_utc": "2026-12-02T13:00:58Z",
+ "runs_7d": 30,
+ "previous_run_utc": "2026-12-02T19:00:55Z",
  "hours_since_previous_run": 6.0,
- "run_id": "46946202759.1"
+ "run_id": "47007889992.1"
 }

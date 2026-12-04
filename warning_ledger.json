@@ -1120,18 +1120,48 @@
    "chain": "arbitrum",
    "timelock": "arbitrum timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
    "what": "parameter change"
+  },
+  "arbitrum:0x4d6ce4f4498d59eed397bcbc687805a07f9b2346:0x637485386603161918b77c051af99314453a479b461a4738f2f8ee31d64f4a23": {
+   "outcome": "warned",
+   "first_seen_utc": "2026-12-04T01:01:19Z",
+   "due_utc": "2026-12-04T23:00:27Z",
+   "notice_hours": 22.0,
+   "state": "queued",
+   "chain": "arbitrum",
+   "timelock": "arbitrum timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
+   "what": "upgrade"
+  },
+  "ethereum:0x2386dc45added673317ef068992f19421b481f4c:0xccdecb0f94dc87b060670f7dd95b21dd791995f769d50cd9ad14738eddec2f9f": {
+   "outcome": "warned",
+   "first_seen_utc": "2026-12-04T01:01:19Z",
+   "due_utc": "2026-12-04T22:56:59Z",
+   "notice_hours": 21.9,
+   "state": "queued",
+   "chain": "ethereum",
+   "timelock": "ethereum-l1 timelock 0x2386\u20261f4c, found by the independent reader (1 tracked contract)",
+   "what": "nested timelock"
+  },
+  "plasma:0x4d6ce4f4498d59eed397bcbc687805a07f9b2346:0xa944e39db8e8fbbcf5b70a89b3ca3c1cb92755f45cd5e0cda7b69a32e7b96969": {
+   "outcome": "warned",
+   "first_seen_utc": "2026-12-04T01:01:19Z",
+   "due_utc": "2026-12-04T22:59:40Z",
+   "notice_hours": 22.0,
+   "state": "queued",
+   "chain": "plasma",
+   "timelock": "plasma timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
+   "what": "upgrade"
   }
  },
- "updated_utc": "2026-12-03T19:00:51Z",
+ "updated_utc": "2026-12-04T01:01:19Z",
  "summary": {
   "since_utc": "2026-10-12T08:35:43Z",
-  "warned": 77,
+  "warned": 80,
   "seen_without_notice": 0,
   "missed": 1,
   "baseline": 26,
-  "warned_with_a_known_notice": 77,
+  "warned_with_a_known_notice": 80,
   "shortest_notice_hours": 14.0,
-  "median_notice_hours": 21.6,
+  "median_notice_hours": 21.8,
   "note": "warned: seen while queued and not yet executable (the notice is real); seen_without_notice: still queued but already executable when first seen; missed: queued after the ledger started and already applied when first seen (faster than the 6-hour cadence); baseline: applied before the ledger started, counted as neither."
  }
 }

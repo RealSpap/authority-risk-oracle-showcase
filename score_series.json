@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-04T13:14:03Z",
+ "run_utc": "2026-12-04T19:14:02Z",
  "targets": 203,
  "moves_recorded": 60,
  "series": {
@@ -2739,14 +2739,14 @@
  },
  "calibration": {
   "window_days": 14,
-  "actions": 14,
+  "actions": 15,
   "excluded_undecoded": 0,
   "excluded_other_target": 0,
   "under_40": 4,
   "by_band": {
    "critical": 3,
    "weak": 1,
-   "moderate": 9,
+   "moderate": 10,
    "decent": 1,
    "strong": 0
   },
@@ -2875,6 +2875,15 @@
     "via": "arbitrum timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
     "tx": "0xd4a89aad2f0124302723728661ecadec62d4960fdc751504356ef8083e41ab59",
     "score_then": 59,
+    "band_then": "moderate"
+   },
+   {
+    "kind": "upgrade executed",
+    "key": "solana:ADyA8hdefvWN2dbGGWFotbzWxrAvLW83WG6QCVXvJKqw",
+    "t": "2026-12-04T19:08:05Z",
+    "via": "slot 477469907",
+    "tx": null,
+    "score_then": 43,
     "band_then": "moderate"
    }
   ],

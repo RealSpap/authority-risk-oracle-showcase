@@ -1,29 +1,31 @@
 {
- "generated_utc": "2026-12-04T13:12:25Z",
+ "generated_utc": "2026-12-04T19:12:27Z",
  "wake_days": 14,
  "safes": 42,
  "read": 42,
- "woke": [],
+ "woke": [
+  "robinhood:0x82b4\u202698a4"
+ ],
  "changes": [
   {
    "delta": 1,
-   "idle_days": 2.9,
+   "idle_days": 0.2,
    "woke": false,
    "safe": "ethereum-l1:0x3b0a\u20261862",
    "governs": [
     "ethereum-l1:0x2cc440b721d2cafd6d64908d6d8c4acc57f8afc3"
    ],
-   "previous_run": "2026-12-04T07:12:47Z"
+   "previous_run": "2026-12-04T13:12:25Z"
   },
   {
-   "delta": 1,
-   "idle_days": 0.2,
-   "woke": false,
-   "safe": "ethereum-l1:0xfa77\u20266a66",
+   "delta": 2,
+   "idle_days": 54.9,
+   "woke": true,
+   "safe": "robinhood:0x82b4\u202698a4",
    "governs": [
-    "ethereum-l1:0xc5f0f7b66764f6ec8c8dff7ba683102295e16409"
+    "robinhood:0x37788ff0c1d4e45a7fe06bc7e71e0cc00121d0a8"
    ],
-   "previous_run": "2026-12-04T07:12:47Z"
+   "previous_run": "2026-12-04T13:12:25Z"
   }
  ],
  "never_executed": [],
@@ -142,10 +144,10 @@
    "never_executed": false
   },
   "ethereum-l1:9f957a8d13d777f4": {
-   "nonce": 788,
+   "nonce": 789,
    "observed_since": "2026-10-10T21:12:49Z",
-   "idle_since": "2026-12-04T13:12:25Z",
-   "last_moved": "2026-12-04T13:12:25Z",
+   "idle_since": "2026-12-04T19:12:27Z",
+   "last_moved": "2026-12-04T19:12:27Z",
    "governs": [
     "ethereum-l1:0x2cc440b721d2cafd6d64908d6d8c4acc57f8afc3"
    ],
@@ -201,7 +203,6 @@
    "observed_since": "2026-11-28T13:20:11Z",
    "idle_since": "2026-11-28T13:20:11Z",
    "governs": [
-    "hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
     "hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec"
    ],
    "safe": "hyperliquid:0x18a8\u2026f8f1",
@@ -387,9 +388,10 @@
    "never_executed": false
   },
   "robinhood:3d6d6b8cfdd450db": {
-   "nonce": 3,
+   "nonce": 5,
    "observed_since": "2026-10-10T21:12:49Z",
-   "idle_since": "2026-10-10T21:12:49Z",
+   "idle_since": "2026-12-04T19:12:27Z",
+   "last_moved": "2026-12-04T19:12:27Z",
    "governs": [
     "robinhood:0x37788ff0c1d4e45a7fe06bc7e71e0cc00121d0a8"
    ],

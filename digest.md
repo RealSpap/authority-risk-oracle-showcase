@@ -3,19 +3,19 @@
 ## Needs a person, 2026-12-04T01:27:42Z: 42 item(s) (priority 1: 33, priority 2: 8, priority 3: 1); oldest 54.2 d
 
 ### Overdue: 29 priority-1 item(s) waiting for more than 2 day(s), back in the alarm
-- **Safe AddedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): AddedOwner 0x04bF…cCa5 (euler_pause_guardian)
-- **Safe AddedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): AddedOwner 0x297a…E8da (euler_pause_guardian)
-- **Safe AddedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): AddedOwner 0xAc0C…95C4 (euler_pause_guardian)
-- **Safe AddedOwner** robinhood 0x9DB42D3BDA1525963db3B2372C4DAABaf0491A53 (6.2 d): AddedOwner 0x197e…7F99 (orvex)
-- **Safe RemovedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): RemovedOwner 0x6dfb…E58e (euler_pause_guardian)
-- **Safe RemovedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): RemovedOwner 0x4236…eF60 (euler_pause_guardian)
-- **Safe RemovedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): RemovedOwner 0x7075…672b (euler_pause_guardian)
-- **Safe RemovedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): RemovedOwner 0x91Ef…90dE (euler_pause_guardian)
-- **Safe RemovedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): RemovedOwner 0x6901…fc9a (euler_pause_guardian)
-- **Safe RemovedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): RemovedOwner 0x48f4…b51e (euler_pause_guardian)
-- **Safe RemovedOwner** robinhood 0x9DB42D3BDA1525963db3B2372C4DAABaf0491A53 (6.2 d): RemovedOwner 0x0A26…1b1C (orvex)
-- **Safe RemovedOwner** robinhood 0x9DB42D3BDA1525963db3B2372C4DAABaf0491A53 (6.2 d): RemovedOwner 0x2EC6…331a (orvex)
-- **Safe RemovedOwner** robinhood 0x9DB42D3BDA1525963db3B2372C4DAABaf0491A53 (6.2 d): RemovedOwner 0x34D4…4faA (orvex)
+- **Safe AddedOwner** plasma 0xbe76…1013 (6.2 d): AddedOwner 0x04bF…cCa5 (euler_pause_guardian)
+- **Safe AddedOwner** plasma 0xbe76…1013 (6.2 d): AddedOwner 0x297a…E8da (euler_pause_guardian)
+- **Safe AddedOwner** plasma 0xbe76…1013 (6.2 d): AddedOwner 0xAc0C…95C4 (euler_pause_guardian)
+- **Safe AddedOwner** robinhood 0x9DB4…1A53 (6.2 d): AddedOwner 0x197e…7F99 (orvex)
+- **Safe RemovedOwner** plasma 0xbe76…1013 (6.2 d): RemovedOwner 0x6dfb…E58e (euler_pause_guardian)
+- **Safe RemovedOwner** plasma 0xbe76…1013 (6.2 d): RemovedOwner 0x4236…eF60 (euler_pause_guardian)
+- **Safe RemovedOwner** plasma 0xbe76…1013 (6.2 d): RemovedOwner 0x7075…672b (euler_pause_guardian)
+- **Safe RemovedOwner** plasma 0xbe76…1013 (6.2 d): RemovedOwner 0x91Ef…90dE (euler_pause_guardian)
+- **Safe RemovedOwner** plasma 0xbe76…1013 (6.2 d): RemovedOwner 0x6901…fc9a (euler_pause_guardian)
+- **Safe RemovedOwner** plasma 0xbe76…1013 (6.2 d): RemovedOwner 0x48f4…b51e (euler_pause_guardian)
+- **Safe RemovedOwner** robinhood 0x9DB4…1A53 (6.2 d): RemovedOwner 0x0A26…1b1C (orvex)
+- **Safe RemovedOwner** robinhood 0x9DB4…1A53 (6.2 d): RemovedOwner 0x2EC6…331a (orvex)
+- **Safe RemovedOwner** robinhood 0x9DB4…1A53 (6.2 d): RemovedOwner 0x34D4…4faA (orvex)
 - **Safe AddedOwner** plasma 0xfD30738fcB5eb5Ba418a84e672007912F991E539 (5.2 d): AddedOwner 0x3103…4256 (euler)
 - **Safe AddedOwner** plasma 0xfD30738fcB5eb5Ba418a84e672007912F991E539 (5.2 d): AddedOwner 0x754c…C802 (euler)
 - **Safe AddedOwner** plasma 0xfD30738fcB5eb5Ba418a84e672007912F991E539 (5.2 d): AddedOwner 0xE8D1…06C5 (euler)
@@ -34,19 +34,19 @@
 - **Safe RemovedOwner** robinhood 0x000000a151650b85742d8c286E09ABa7bE9BDB82 (2.3 d): RemovedOwner 0x6dcA…1E85 (beefy)
 
 ### Something happened: read before trusting the score (33)
-- **Safe AddedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): AddedOwner 0x04bF…cCa5 (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): AddedOwner 0x297a…E8da (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): AddedOwner 0xAc0C…95C4 (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** robinhood 0x9DB42D3BDA1525963db3B2372C4DAABaf0491A53 (6.2 d): AddedOwner 0x197e…7F99 (orvex). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): RemovedOwner 0x6dfb…E58e (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): RemovedOwner 0x4236…eF60 (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): RemovedOwner 0x7075…672b (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): RemovedOwner 0x91Ef…90dE (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): RemovedOwner 0x6901…fc9a (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** plasma 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (6.2 d): RemovedOwner 0x48f4…b51e (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** robinhood 0x9DB42D3BDA1525963db3B2372C4DAABaf0491A53 (6.2 d): RemovedOwner 0x0A26…1b1C (orvex). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** robinhood 0x9DB42D3BDA1525963db3B2372C4DAABaf0491A53 (6.2 d): RemovedOwner 0x2EC6…331a (orvex). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** robinhood 0x9DB42D3BDA1525963db3B2372C4DAABaf0491A53 (6.2 d): RemovedOwner 0x34D4…4faA (orvex). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** plasma 0xbe76…1013 (6.2 d): AddedOwner 0x04bF…cCa5 (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** plasma 0xbe76…1013 (6.2 d): AddedOwner 0x297a…E8da (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** plasma 0xbe76…1013 (6.2 d): AddedOwner 0xAc0C…95C4 (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** robinhood 0x9DB4…1A53 (6.2 d): AddedOwner 0x197e…7F99 (orvex). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** plasma 0xbe76…1013 (6.2 d): RemovedOwner 0x6dfb…E58e (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** plasma 0xbe76…1013 (6.2 d): RemovedOwner 0x4236…eF60 (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** plasma 0xbe76…1013 (6.2 d): RemovedOwner 0x7075…672b (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** plasma 0xbe76…1013 (6.2 d): RemovedOwner 0x91Ef…90dE (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** plasma 0xbe76…1013 (6.2 d): RemovedOwner 0x6901…fc9a (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** plasma 0xbe76…1013 (6.2 d): RemovedOwner 0x48f4…b51e (euler_pause_guardian). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** robinhood 0x9DB4…1A53 (6.2 d): RemovedOwner 0x0A26…1b1C (orvex). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** robinhood 0x9DB4…1A53 (6.2 d): RemovedOwner 0x2EC6…331a (orvex). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** robinhood 0x9DB4…1A53 (6.2 d): RemovedOwner 0x34D4…4faA (orvex). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** plasma 0xfD30738fcB5eb5Ba418a84e672007912F991E539 (5.2 d): AddedOwner 0x3103…4256 (euler). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** plasma 0xfD30738fcB5eb5Ba418a84e672007912F991E539 (5.2 d): AddedOwner 0x754c…C802 (euler). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** plasma 0xfD30738fcB5eb5Ba418a84e672007912F991E539 (5.2 d): AddedOwner 0xE8D1…06C5 (euler). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
@@ -106,21 +106,21 @@
 - plasma: RemovedOwner 0x91Ef…90dE on 0xfD30738fcB5eb5Ba418a84e672007912F991E539 (euler), tx 6be30ec99a6a07f1ab90e597b1ee88f5c4a06cb15dc80153f6f370eebeb290c0
 - plasma: RemovedOwner 0x6901…fc9a on 0xfD30738fcB5eb5Ba418a84e672007912F991E539 (euler), tx 6be30ec99a6a07f1ab90e597b1ee88f5c4a06cb15dc80153f6f370eebeb290c0
 - plasma: RemovedOwner 0x48f4…b51e on 0xfD30738fcB5eb5Ba418a84e672007912F991E539 (euler), tx 6be30ec99a6a07f1ab90e597b1ee88f5c4a06cb15dc80153f6f370eebeb290c0
-- plasma: AddedOwner 0x04bF…cCa5 on 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
-- plasma: AddedOwner 0x297a…E8da on 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
-- plasma: AddedOwner 0xAc0C…95C4 on 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
-- plasma: RemovedOwner 0x6dfb…E58e on 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
-- plasma: RemovedOwner 0x4236…eF60 on 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
-- plasma: RemovedOwner 0x7075…672b on 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
-- plasma: RemovedOwner 0x91Ef…90dE on 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
-- plasma: RemovedOwner 0x6901…fc9a on 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
-- plasma: RemovedOwner 0x48f4…b51e on 0xbe7623D35700700DdC7A92fEe1fe7B0E9E6f1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
+- plasma: AddedOwner 0x04bF…cCa5 on 0xbe76…1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
+- plasma: AddedOwner 0x297a…E8da on 0xbe76…1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
+- plasma: AddedOwner 0xAc0C…95C4 on 0xbe76…1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
+- plasma: RemovedOwner 0x6dfb…E58e on 0xbe76…1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
+- plasma: RemovedOwner 0x4236…eF60 on 0xbe76…1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
+- plasma: RemovedOwner 0x7075…672b on 0xbe76…1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
+- plasma: RemovedOwner 0x91Ef…90dE on 0xbe76…1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
+- plasma: RemovedOwner 0x6901…fc9a on 0xbe76…1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
+- plasma: RemovedOwner 0x48f4…b51e on 0xbe76…1013 (euler_pause_guardian), tx 65c9c8afa03bc11b1710d1a29310c488cdfbc2155b10cd4d01c87871589a7c07
 - robinhood: RemovedOwner 0x6dcA…1E85 on 0x000000a151650b85742d8c286E09ABa7bE9BDB82 (beefy), tx 2808e9639f8bd9914d04af723ca98dfa64ba8ee69dd354fc6207d35a8f073c9d
 - robinhood: AddedOwner 0x0009…329F on 0x000000a151650b85742d8c286E09ABa7bE9BDB82 (beefy), tx 2808e9639f8bd9914d04af723ca98dfa64ba8ee69dd354fc6207d35a8f073c9d
-- robinhood: RemovedOwner 0x0A26…1b1C on 0x9DB42D3BDA1525963db3B2372C4DAABaf0491A53 (orvex), tx bc7b7355168190315ef21a4ceec53685b20a1dd37ff2d582f239555c8a8302c5
-- robinhood: AddedOwner 0x197e…7F99 on 0x9DB42D3BDA1525963db3B2372C4DAABaf0491A53 (orvex), tx bc7b7355168190315ef21a4ceec53685b20a1dd37ff2d582f239555c8a8302c5
-- robinhood: RemovedOwner 0x2EC6…331a on 0x9DB42D3BDA1525963db3B2372C4DAABaf0491A53 (orvex), tx bc7b7355168190315ef21a4ceec53685b20a1dd37ff2d582f239555c8a8302c5
-- robinhood: RemovedOwner 0x34D4…4faA on 0x9DB42D3BDA1525963db3B2372C4DAABaf0491A53 (orvex), tx bc7b7355168190315ef21a4ceec53685b20a1dd37ff2d582f239555c8a8302c5
+- robinhood: RemovedOwner 0x0A26…1b1C on 0x9DB4…1A53 (orvex), tx bc7b7355168190315ef21a4ceec53685b20a1dd37ff2d582f239555c8a8302c5
+- robinhood: AddedOwner 0x197e…7F99 on 0x9DB4…1A53 (orvex), tx bc7b7355168190315ef21a4ceec53685b20a1dd37ff2d582f239555c8a8302c5
+- robinhood: RemovedOwner 0x2EC6…331a on 0x9DB4…1A53 (orvex), tx bc7b7355168190315ef21a4ceec53685b20a1dd37ff2d582f239555c8a8302c5
+- robinhood: RemovedOwner 0x34D4…4faA on 0x9DB4…1A53 (orvex), tx bc7b7355168190315ef21a4ceec53685b20a1dd37ff2d582f239555c8a8302c5
 - not attempted: tempo (public RPC returned no control events); monad (public RPC caps eth_getLogs near 100 blocks); hyperliquid (public RPC rate-limits the query)
 
 ## Timelock queue

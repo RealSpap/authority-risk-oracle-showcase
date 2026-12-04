@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-04T01:16:36Z",
- "run_utc": "2026-12-04T01:01:19Z",
+ "evaluated_utc": "2026-12-04T07:14:27Z",
+ "run_utc": "2026-12-04T07:00:46Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,9 +34,9 @@
    "title": "Fluid Lending",
    "score": 59,
    "delta": 0,
-   "tvl_usd": 128552916.1374688,
+   "tvl_usd": 127729748.80146582,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [
     {
      "timelock": "arbitrum timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
@@ -53,25 +53,24 @@
    ],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 334830507,
-    "oracle_read_at": 1796346089,
+    "oracle_block": 334893019,
+    "oracle_read_at": 1796367655,
     "composite": 59,
     "previous_composite": 59,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin",
-     "block_start": 529947212,
-     "block_end": 529947238,
-     "read_gap_seconds": 543,
-     "since_score_push_seconds": 187697
+     "block_start": 530028864,
+     "block_end": 530028886,
+     "read_gap_seconds": 459,
+     "since_score_push_seconds": 209179
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 334830507",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 334893019",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
-   "notified": true,
-   "delivered": []
+   "previous_run": "2026-12-04T01:01:19Z",
+   "notified": true
   },
   {
    "rule": "score pushed more than 7 days ago (the oracle marks it stale at 9)",
@@ -81,29 +80,29 @@
    "title": "Morpho Blue",
    "score": 55,
    "delta": 0,
-   "tvl_usd": 2984304865.180043,
+   "tvl_usd": 2920922926.3680425,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 67121108,
-    "oracle_read_at": 1796346096,
+    "oracle_block": 67228936,
+    "oracle_read_at": 1796367660,
     "composite": 55,
     "previous_composite": 55,
     "score_last_updated": 1795727477,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 65781300,
-     "block_end": 65781395,
-     "read_gap_seconds": 559,
-     "since_score_push_seconds": 619178
+     "block_start": 65888708,
+     "block_end": 65888795,
+     "read_gap_seconds": 475,
+     "since_score_push_seconds": 640658
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb --rpc-url https://sepolia.base.org --block 67121108",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb --rpc-url https://sepolia.base.org --block 67228936",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -114,29 +113,29 @@
    "title": "Aave V3",
    "score": 71,
    "delta": 0,
-   "tvl_usd": 408048771.58563817,
+   "tvl_usd": 397100995.5573894,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 67121108,
-    "oracle_read_at": 1796346096,
+    "oracle_block": 67228936,
+    "oracle_read_at": 1796367660,
     "composite": 71,
     "previous_composite": 71,
     "score_last_updated": 1795727477,
     "second_opinion": {
      "kind": "contract",
      "path": "owner() -> owner() of the holder (contract)",
-     "block_start": 65781300,
-     "block_end": 65781395,
-     "read_gap_seconds": 562,
-     "since_score_push_seconds": 619181
+     "block_start": 65888708,
+     "block_end": 65888795,
+     "read_gap_seconds": 477,
+     "since_score_push_seconds": 640660
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xe20fcbdbffc4dd138ce8b2e6fbb6cb49777ad64d --rpc-url https://sepolia.base.org --block 67121108",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xe20fcbdbffc4dd138ce8b2e6fbb6cb49777ad64d --rpc-url https://sepolia.base.org --block 67228936",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -147,29 +146,29 @@
    "title": "Aerodrome V1",
    "score": 46,
    "delta": 0,
-   "tvl_usd": 37754666.8397428,
+   "tvl_usd": 36724372.928368,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 67121108,
-    "oracle_read_at": 1796346096,
+    "oracle_block": 67228936,
+    "oracle_read_at": 1796367660,
     "composite": 46,
     "previous_composite": 46,
     "score_last_updated": 1795727477,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 65781300,
-     "block_end": 65781395,
-     "read_gap_seconds": 562,
-     "since_score_push_seconds": 619181
+     "block_start": 65888708,
+     "block_end": 65888795,
+     "read_gap_seconds": 477,
+     "since_score_push_seconds": 640660
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x420dd381b31aef6683db6b902084cb0ffece40da --rpc-url https://sepolia.base.org --block 67121108",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x420dd381b31aef6683db6b902084cb0ffece40da --rpc-url https://sepolia.base.org --block 67228936",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -180,29 +179,29 @@
    "title": "Uniswap V3",
    "score": 85,
    "delta": 0,
-   "tvl_usd": 279070717.1209972,
+   "tvl_usd": 275311351.0771008,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 67121108,
-    "oracle_read_at": 1796346096,
+    "oracle_block": 67228936,
+    "oracle_read_at": 1796367660,
     "composite": 85,
     "previous_composite": 85,
     "score_last_updated": 1795727477,
     "second_opinion": {
      "kind": "contract",
      "path": "owner() -> owner() of the holder (contract)",
-     "block_start": 65781300,
-     "block_end": 65781395,
-     "read_gap_seconds": 562,
-     "since_score_push_seconds": 619181
+     "block_start": 65888708,
+     "block_end": 65888795,
+     "read_gap_seconds": 477,
+     "since_score_push_seconds": 640660
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x33128a8fc17869897dce68ed026d694621f6fdfd --rpc-url https://sepolia.base.org --block 67121108",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x33128a8fc17869897dce68ed026d694621f6fdfd --rpc-url https://sepolia.base.org --block 67228936",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -213,29 +212,29 @@
    "title": "Compound V3",
    "score": 78,
    "delta": 0,
-   "tvl_usd": 15831444.204499032,
+   "tvl_usd": 15362781.750015723,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 67121108,
-    "oracle_read_at": 1796346096,
+    "oracle_block": 67228936,
+    "oracle_read_at": 1796367660,
     "composite": 78,
     "previous_composite": 78,
     "score_last_updated": 1795727477,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 65781300,
-     "block_end": 65781395,
-     "read_gap_seconds": 562,
-     "since_score_push_seconds": 619181
+     "block_start": 65888708,
+     "block_end": 65888795,
+     "read_gap_seconds": 477,
+     "since_score_push_seconds": 640660
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xb125e6687d4313864e53df431d5425969c15eb2f --rpc-url https://sepolia.base.org --block 67121108",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xb125e6687d4313864e53df431d5425969c15eb2f --rpc-url https://sepolia.base.org --block 67228936",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -246,29 +245,29 @@
    "title": "Aerodrome Slipstream",
    "score": 46,
    "delta": 0,
-   "tvl_usd": 53973624.285254054,
+   "tvl_usd": 53141097.9661097,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 67121108,
-    "oracle_read_at": 1796346096,
+    "oracle_block": 67228936,
+    "oracle_read_at": 1796367660,
     "composite": 46,
     "previous_composite": 46,
     "score_last_updated": 1795727477,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 65781300,
-     "block_end": 65781395,
-     "read_gap_seconds": 562,
-     "since_score_push_seconds": 619181
+     "block_start": 65888708,
+     "block_end": 65888795,
+     "read_gap_seconds": 477,
+     "since_score_push_seconds": 640660
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x5e7bb104d84c7cb9b682aac2f3d509f5f406809a --rpc-url https://sepolia.base.org --block 67121108",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x5e7bb104d84c7cb9b682aac2f3d509f5f406809a --rpc-url https://sepolia.base.org --block 67228936",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -279,29 +278,29 @@
    "title": "Uniswap V2",
    "score": 85,
    "delta": 0,
-   "tvl_usd": 54927573.0302819,
+   "tvl_usd": 53668926.96203221,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 67121108,
-    "oracle_read_at": 1796346096,
+    "oracle_block": 67228936,
+    "oracle_read_at": 1796367660,
     "composite": 85,
     "previous_composite": 85,
     "score_last_updated": 1795727477,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 65781300,
-     "block_end": 65781395,
-     "read_gap_seconds": 564,
-     "since_score_push_seconds": 619183
+     "block_start": 65888708,
+     "block_end": 65888795,
+     "read_gap_seconds": 478,
+     "since_score_push_seconds": 640661
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x8909dc15e40173ff4699343b6eb8132c65e18ec6 --rpc-url https://sepolia.base.org --block 67121108",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x8909dc15e40173ff4699343b6eb8132c65e18ec6 --rpc-url https://sepolia.base.org --block 67228936",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -312,29 +311,29 @@
    "title": "Uniswap V4",
    "score": 85,
    "delta": 0,
-   "tvl_usd": 76172541.1213567,
+   "tvl_usd": 76616732.3010439,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 67121108,
-    "oracle_read_at": 1796346096,
+    "oracle_block": 67228936,
+    "oracle_read_at": 1796367660,
     "composite": 85,
     "previous_composite": 85,
     "score_last_updated": 1795727477,
     "second_opinion": {
      "kind": "contract",
      "path": "owner()",
-     "block_start": 65781300,
-     "block_end": 65781395,
-     "read_gap_seconds": 564,
-     "since_score_push_seconds": 619183
+     "block_start": 65888708,
+     "block_end": 65888795,
+     "read_gap_seconds": 478,
+     "since_score_push_seconds": 640661
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x498581ff718922c3f8e6a244956af099b2652b2b --rpc-url https://sepolia.base.org --block 67121108",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x498581ff718922c3f8e6a244956af099b2652b2b --rpc-url https://sepolia.base.org --block 67228936",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -345,29 +344,29 @@
    "title": "Moonwell Lending",
    "score": 71,
    "delta": 0,
-   "tvl_usd": 4330682.9733884055,
+   "tvl_usd": 4199525.134890137,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 67121108,
-    "oracle_read_at": 1796346096,
+    "oracle_block": 67228936,
+    "oracle_read_at": 1796367660,
     "composite": 71,
     "previous_composite": 71,
     "score_last_updated": 1795727477,
     "second_opinion": {
      "kind": "contract",
      "path": "admin() -> owner() of the holder (safe 3-of-5)",
-     "block_start": 65781300,
-     "block_end": 65781395,
-     "read_gap_seconds": 564,
-     "since_score_push_seconds": 619183
+     "block_start": 65888708,
+     "block_end": 65888795,
+     "read_gap_seconds": 478,
+     "since_score_push_seconds": 640661
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xfbb21d0380bee3312b33c4353c8936a0f13ef26c --rpc-url https://sepolia.base.org --block 67121108",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xfbb21d0380bee3312b33c4353c8936a0f13ef26c --rpc-url https://sepolia.base.org --block 67228936",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -378,29 +377,29 @@
    "title": "0xee8f\u20264b61",
    "score": 60,
    "delta": 0,
-   "tvl_usd": 394829609.18772405,
+   "tvl_usd": 394829328.0465731,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 67121108,
-    "oracle_read_at": 1796346096,
+    "oracle_block": 67228936,
+    "oracle_read_at": 1796367660,
     "composite": 60,
     "previous_composite": 60,
     "score_last_updated": 1795727477,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 65781300,
-     "block_end": 65781395,
-     "read_gap_seconds": 564,
-     "since_score_push_seconds": 619183
+     "block_start": 65888708,
+     "block_end": 65888795,
+     "read_gap_seconds": 478,
+     "since_score_push_seconds": 640661
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xee8f4ec5672f09119b96ab6fb59c27e1b7e44b61 --rpc-url https://sepolia.base.org --block 67121108",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xee8f4ec5672f09119b96ab6fb59c27e1b7e44b61 --rpc-url https://sepolia.base.org --block 67228936",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -411,29 +410,29 @@
    "title": "0x7bfa\u2026f34a",
    "score": 65,
    "delta": 0,
-   "tvl_usd": 93285750.07169825,
+   "tvl_usd": 93275479.21455954,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 67121108,
-    "oracle_read_at": 1796346096,
+    "oracle_block": 67228936,
+    "oracle_read_at": 1796367660,
     "composite": 65,
     "previous_composite": 65,
     "score_last_updated": 1795727477,
     "second_opinion": {
      "kind": "timelock",
      "path": "owner()",
-     "block_start": 65781300,
-     "block_end": 65781395,
-     "read_gap_seconds": 567,
-     "since_score_push_seconds": 619186
+     "block_start": 65888708,
+     "block_end": 65888795,
+     "read_gap_seconds": 480,
+     "since_score_push_seconds": 640663
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a --rpc-url https://sepolia.base.org --block 67121108",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a --rpc-url https://sepolia.base.org --block 67228936",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -444,29 +443,29 @@
    "title": "0xbeef\u20268183",
    "score": 73,
    "delta": 0,
-   "tvl_usd": 96348979.0121373,
+   "tvl_usd": 96175495.76847659,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 67121108,
-    "oracle_read_at": 1796346096,
+    "oracle_block": 67228936,
+    "oracle_read_at": 1796367660,
     "composite": 73,
     "previous_composite": 73,
     "score_last_updated": 1795727477,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 65781300,
-     "block_end": 65781395,
-     "read_gap_seconds": 567,
-     "since_score_push_seconds": 619186
+     "block_start": 65888708,
+     "block_end": 65888795,
+     "read_gap_seconds": 480,
+     "since_score_push_seconds": 640663
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xbeef010f9cb27031ad51e3333f9af9c6b1228183 --rpc-url https://sepolia.base.org --block 67121108",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xbeef010f9cb27031ad51e3333f9af9c6b1228183 --rpc-url https://sepolia.base.org --block 67228936",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -477,29 +476,29 @@
    "title": "0xbeef\u2026461a",
    "score": 73,
    "delta": 0,
-   "tvl_usd": 45.60385822919902,
+   "tvl_usd": 45.60032134173019,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 67121108,
-    "oracle_read_at": 1796346096,
+    "oracle_block": 67228936,
+    "oracle_read_at": 1796367660,
     "composite": 73,
     "previous_composite": 73,
     "score_last_updated": 1795727477,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 65781300,
-     "block_end": 65781395,
-     "read_gap_seconds": 569,
-     "since_score_push_seconds": 619188
+     "block_start": 65888708,
+     "block_end": 65888795,
+     "read_gap_seconds": 482,
+     "since_score_push_seconds": 640665
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a --rpc-url https://sepolia.base.org --block 67121108",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a --rpc-url https://sepolia.base.org --block 67228936",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -510,29 +509,29 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 31925547.152626853,
+   "tvl_usd": 30216652.223130677,
    "first_seen": "2026-12-03T07:16:13Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71311331,
-    "oracle_read_at": 1796346193,
+    "oracle_block": 71333257,
+    "oracle_read_at": 1796367760,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1795814309,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 52957789,
-     "block_end": 52957805,
-     "read_gap_seconds": 523,
-     "since_score_push_seconds": 532407
+     "block_start": 52979622,
+     "block_end": null,
+     "read_gap_seconds": 438,
+     "since_score_push_seconds": 553889
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71311331",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71333257",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": true
   },
   {
@@ -543,29 +542,29 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 599740186.7370025,
+   "tvl_usd": 569188539.7704406,
    "first_seen": "2026-11-28T13:22:00Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71311331,
-    "oracle_read_at": 1796346193,
+    "oracle_block": 71333257,
+    "oracle_read_at": 1796367760,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1795814309,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 52957789,
-     "block_end": 52957805,
-     "read_gap_seconds": 528,
-     "since_score_push_seconds": 532412
+     "block_start": 52979622,
+     "block_end": null,
+     "read_gap_seconds": 443,
+     "since_score_push_seconds": 553894
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71311331",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71333257",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": true
   },
   {
@@ -576,29 +575,29 @@
    "title": "Plasma (whole chain)",
    "score": 41,
    "delta": 0,
-   "tvl_usd": 397804224.84128976,
+   "tvl_usd": 405705248.8451684,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 40508429,
-    "oracle_read_at": 1796346107,
+    "oracle_block": 40529991,
+    "oracle_read_at": 1796367666,
     "composite": 41,
     "previous_composite": 41,
     "score_last_updated": 1795729520,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 39371085,
-     "block_end": 39371097,
-     "read_gap_seconds": 662,
-     "since_score_push_seconds": 617249
+     "block_start": 39392562,
+     "block_end": 39392574,
+     "read_gap_seconds": 580,
+     "since_score_push_seconds": 638726
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x6c50b8ca8eeaa1c75dee5b5ea79772acabc92f48 --rpc-url https://testnet-rpc.plasma.to --block 40508429",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x6c50b8ca8eeaa1c75dee5b5ea79772acabc92f48 --rpc-url https://testnet-rpc.plasma.to --block 40529991",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -609,29 +608,29 @@
    "title": "Aave V3",
    "score": 71,
    "delta": 0,
-   "tvl_usd": 330566788.51160264,
+   "tvl_usd": 339116136.06953436,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 40508429,
-    "oracle_read_at": 1796346107,
+    "oracle_block": 40529991,
+    "oracle_read_at": 1796367666,
     "composite": 71,
     "previous_composite": 71,
     "score_last_updated": 1795729520,
     "second_opinion": {
      "kind": "contract",
      "path": "owner() -> owner() of the holder (contract)",
-     "block_start": 39371085,
-     "block_end": 39371097,
-     "read_gap_seconds": 662,
-     "since_score_push_seconds": 617249
+     "block_start": 39392562,
+     "block_end": 39392574,
+     "read_gap_seconds": 582,
+     "since_score_push_seconds": 638728
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x061d8e131f26512348ee5fa42e2df1ba9d6505e9 --rpc-url https://testnet-rpc.plasma.to --block 40508429",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x061d8e131f26512348ee5fa42e2df1ba9d6505e9 --rpc-url https://testnet-rpc.plasma.to --block 40529991",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -642,29 +641,29 @@
    "title": "Pendle V2",
    "score": 43,
    "delta": 0,
-   "tvl_usd": 1721677.4802663699,
+   "tvl_usd": 1722023.4684328928,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 40508429,
-    "oracle_read_at": 1796346107,
+    "oracle_block": 40529991,
+    "oracle_read_at": 1796367666,
     "composite": 43,
     "previous_composite": 43,
     "score_last_updated": 1795729520,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 39371085,
-     "block_end": 39371097,
-     "read_gap_seconds": 662,
-     "since_score_push_seconds": 617249
+     "block_start": 39392562,
+     "block_end": 39392574,
+     "read_gap_seconds": 582,
+     "since_score_push_seconds": 638728
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x888888888889758f76e7103c6cbf23abbf58f946 --rpc-url https://testnet-rpc.plasma.to --block 40508429",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x888888888889758f76e7103c6cbf23abbf58f946 --rpc-url https://testnet-rpc.plasma.to --block 40529991",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -675,29 +674,29 @@
    "title": "Ethena USDe",
    "score": 57,
    "delta": 0,
-   "tvl_usd": 4735301240.368872,
+   "tvl_usd": 4714816636.310677,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 40508429,
-    "oracle_read_at": 1796346107,
+    "oracle_block": 40529991,
+    "oracle_read_at": 1796367666,
     "composite": 57,
     "previous_composite": 57,
     "score_last_updated": 1795729520,
     "second_opinion": {
      "kind": "timelock",
      "path": "owner()",
-     "block_start": 39371085,
-     "block_end": 39371097,
-     "read_gap_seconds": 665,
-     "since_score_push_seconds": 617252
+     "block_start": 39392562,
+     "block_end": 39392574,
+     "read_gap_seconds": 583,
+     "since_score_push_seconds": 638729
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34 --rpc-url https://testnet-rpc.plasma.to --block 40508429",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34 --rpc-url https://testnet-rpc.plasma.to --block 40529991",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -708,29 +707,29 @@
    "title": "Euler V2",
    "score": 72,
    "delta": 0,
-   "tvl_usd": 1368084.7917199784,
+   "tvl_usd": 1369693.2027545534,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 40508429,
-    "oracle_read_at": 1796346107,
+    "oracle_block": 40529991,
+    "oracle_read_at": 1796367666,
     "composite": 72,
     "previous_composite": 72,
     "score_last_updated": 1795729520,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 39371085,
-     "block_end": 39371097,
-     "read_gap_seconds": 665,
-     "since_score_push_seconds": 617252
+     "block_start": 39392562,
+     "block_end": 39392574,
+     "read_gap_seconds": 583,
+     "since_score_push_seconds": 638729
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x42388213c6f56d7e1477632b58ae6bba9adeeea3 --rpc-url https://testnet-rpc.plasma.to --block 40508429",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x42388213c6f56d7e1477632b58ae6bba9adeeea3 --rpc-url https://testnet-rpc.plasma.to --block 40529991",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -741,29 +740,29 @@
    "title": "Euler V2",
    "score": 68,
    "delta": 0,
-   "tvl_usd": 1368084.7917199784,
+   "tvl_usd": 1369693.2027545534,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 40508429,
-    "oracle_read_at": 1796346107,
+    "oracle_block": 40529991,
+    "oracle_read_at": 1796367666,
     "composite": 68,
     "previous_composite": 68,
     "score_last_updated": 1795729520,
     "second_opinion": {
      "kind": "timelock",
      "path": "DEFAULT_ADMIN_ROLE member 1 of 1 (AccessControl)",
-     "block_start": 39371085,
-     "block_end": 39371097,
-     "read_gap_seconds": 665,
-     "since_score_push_seconds": 617252
+     "block_start": 39392562,
+     "block_end": 39392574,
+     "read_gap_seconds": 583,
+     "since_score_push_seconds": 638729
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x9b3ceb22cab2f1b9ace4cd3132c8a123552eda2c --rpc-url https://testnet-rpc.plasma.to --block 40508429",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x9b3ceb22cab2f1b9ace4cd3132c8a123552eda2c --rpc-url https://testnet-rpc.plasma.to --block 40529991",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -774,9 +773,9 @@
    "title": "Fluid Lending",
    "score": 59,
    "delta": 0,
-   "tvl_usd": 21876327.339297686,
+   "tvl_usd": 21756378.56786842,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [
     {
      "timelock": "plasma timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
@@ -793,25 +792,24 @@
    ],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 40508429,
-    "oracle_read_at": 1796346107,
+    "oracle_block": 40529991,
+    "oracle_read_at": 1796367666,
     "composite": 59,
     "previous_composite": 59,
     "score_last_updated": 1795729520,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin",
-     "block_start": 39371085,
-     "block_end": 39371097,
-     "read_gap_seconds": 665,
-     "since_score_push_seconds": 617252
+     "block_start": 39392562,
+     "block_end": 39392574,
+     "read_gap_seconds": 583,
+     "since_score_push_seconds": 638729
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 40508429",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 40529991",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
-   "notified": true,
-   "delivered": []
+   "previous_run": "2026-12-04T01:01:19Z",
+   "notified": true
   },
   {
    "rule": "score pushed more than 7 days ago (the oracle marks it stale at 9)",
@@ -821,29 +819,29 @@
    "title": "Fluid Lending",
    "score": 59,
    "delta": 0,
-   "tvl_usd": 21876327.339297686,
+   "tvl_usd": 21756378.56786842,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 40508429,
-    "oracle_read_at": 1796346107,
+    "oracle_block": 40529991,
+    "oracle_read_at": 1796367666,
     "composite": 59,
     "previous_composite": 59,
     "score_last_updated": 1795729520,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin",
-     "block_start": 39371085,
-     "block_end": 39371097,
-     "read_gap_seconds": 665,
-     "since_score_push_seconds": 617252
+     "block_start": 39392562,
+     "block_end": 39392574,
+     "read_gap_seconds": 583,
+     "since_score_push_seconds": 638729
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 40508429",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 40529991",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -854,29 +852,29 @@
    "title": "Telos Consilium",
    "score": 30,
    "delta": 0,
-   "tvl_usd": 107196.75220870835,
+   "tvl_usd": 107181.5924246672,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 40508429,
-    "oracle_read_at": 1796346107,
+    "oracle_block": 40529991,
+    "oracle_read_at": 1796367666,
     "composite": 30,
     "previous_composite": 30,
     "score_last_updated": 1795729520,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 39371085,
-     "block_end": 39371097,
-     "read_gap_seconds": 665,
-     "since_score_push_seconds": 617252
+     "block_start": 39392562,
+     "block_end": 39392574,
+     "read_gap_seconds": 583,
+     "since_score_push_seconds": 638729
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xa9c251f8304b1b3fc2b9e8fcae78d94eff82ac66 --rpc-url https://testnet-rpc.plasma.to --block 40508429",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xa9c251f8304b1b3fc2b9e8fcae78d94eff82ac66 --rpc-url https://testnet-rpc.plasma.to --block 40529991",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -887,29 +885,29 @@
    "title": "Yuzu Money",
    "score": 43,
    "delta": 0,
-   "tvl_usd": 28933783.350690596,
+   "tvl_usd": 28787057.990153052,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 40508429,
-    "oracle_read_at": 1796346107,
+    "oracle_block": 40529991,
+    "oracle_read_at": 1796367666,
     "composite": 43,
     "previous_composite": 43,
     "score_last_updated": 1795729520,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 39371085,
-     "block_end": 39371097,
-     "read_gap_seconds": 667,
-     "since_score_push_seconds": 617254
+     "block_start": 39392562,
+     "block_end": 39392574,
+     "read_gap_seconds": 583,
+     "since_score_push_seconds": 638729
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x6695c0f8706c5ace3bdf8995073179cca47926dc --rpc-url https://testnet-rpc.plasma.to --block 40508429",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x6695c0f8706c5ace3bdf8995073179cca47926dc --rpc-url https://testnet-rpc.plasma.to --block 40529991",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -922,12 +920,12 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 47,
     "previous_composite": 47,
     "score_last_updated": 1795729197,
@@ -942,7 +940,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -953,14 +951,14 @@
    "title": "Kamino Lend",
    "score": 56,
    "delta": 0,
-   "tvl_usd": 1078721382.242251,
+   "tvl_usd": 1067010576.8697026,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 56,
     "previous_composite": 56,
     "score_last_updated": 1795729198,
@@ -975,7 +973,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -986,14 +984,14 @@
    "title": "Save",
    "score": 2,
    "delta": 0,
-   "tvl_usd": 57483922.4635257,
+   "tvl_usd": 55481279.4605588,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 2,
     "previous_composite": 2,
     "score_last_updated": 1795729202,
@@ -1008,7 +1006,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1019,14 +1017,14 @@
    "title": "Drift Trade",
    "score": 48,
    "delta": 0,
-   "tvl_usd": 540268.3981062033,
+   "tvl_usd": 540210.8868795524,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 48,
     "previous_composite": 48,
     "score_last_updated": 1795729204,
@@ -1041,7 +1039,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1052,14 +1050,14 @@
    "title": "Raydium AMM",
    "score": 14,
    "delta": 0,
-   "tvl_usd": 757175554.5701696,
+   "tvl_usd": 743622107.3716872,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 14,
     "previous_composite": 14,
     "score_last_updated": 1795729206,
@@ -1074,7 +1072,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1085,14 +1083,14 @@
    "title": "marginfi Lending",
    "score": 32,
    "delta": 0,
-   "tvl_usd": 23507473.132332418,
+   "tvl_usd": 22884679.2783545,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 32,
     "previous_composite": 32,
     "score_last_updated": 1795729208,
@@ -1107,7 +1105,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1118,14 +1116,14 @@
    "title": "Kamino Liquidity",
    "score": 62,
    "delta": 0,
-   "tvl_usd": 57465792.54699337,
+   "tvl_usd": 57072059.53289559,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 62,
     "previous_composite": 62,
     "score_last_updated": 1795729210,
@@ -1140,7 +1138,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1151,14 +1149,14 @@
    "title": "Jupiter Perpetual Exchange",
    "score": 46,
    "delta": 0,
-   "tvl_usd": 562555824.250455,
+   "tvl_usd": 549673372.3481337,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 46,
     "previous_composite": 46,
     "score_last_updated": 1795729211,
@@ -1173,7 +1171,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1184,14 +1182,14 @@
    "title": "Jupiter Lend",
    "score": 55,
    "delta": 0,
-   "tvl_usd": 939481060.9308648,
+   "tvl_usd": 925648399.135511,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 55,
     "previous_composite": 55,
     "score_last_updated": 1795729213,
@@ -1206,7 +1204,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1217,14 +1215,14 @@
    "title": "PumpSwap",
    "score": 43,
    "delta": 0,
-   "tvl_usd": 232658943.50223112,
+   "tvl_usd": 233060119.56865737,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 43,
     "previous_composite": 43,
     "score_last_updated": 1795729217,
@@ -1239,7 +1237,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1250,14 +1248,14 @@
    "title": "Meteora DAMM V2",
    "score": 2,
    "delta": 0,
-   "tvl_usd": 13301424.80321786,
+   "tvl_usd": 13142373.110344699,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 2,
     "previous_composite": 2,
     "score_last_updated": 1795729218,
@@ -1272,7 +1270,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1283,14 +1281,14 @@
    "title": "Orca DEX",
    "score": 2,
    "delta": 0,
-   "tvl_usd": 223235734.58974913,
+   "tvl_usd": 220550628.72771645,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 2,
     "previous_composite": 2,
     "score_last_updated": 1795729220,
@@ -1305,7 +1303,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1316,14 +1314,14 @@
    "title": "Marinade Liquid Staking",
    "score": 45,
    "delta": 0,
-   "tvl_usd": 152810826.9539646,
+   "tvl_usd": 148954525.8697074,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 45,
     "previous_composite": 45,
     "score_last_updated": 1795729221,
@@ -1338,7 +1336,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1349,14 +1347,14 @@
    "title": "Save",
    "score": 2,
    "delta": 0,
-   "tvl_usd": 57483922.4635257,
+   "tvl_usd": 55481279.4605588,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 2,
     "previous_composite": 2,
     "score_last_updated": 1795729227,
@@ -1371,7 +1369,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1384,12 +1382,12 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 54,
     "previous_composite": 54,
     "score_last_updated": 1795729228,
@@ -1404,7 +1402,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1415,14 +1413,14 @@
    "title": "Jito Liquid Staking",
    "score": 54,
    "delta": 0,
-   "tvl_usd": 693633298.5865093,
+   "tvl_usd": 676802010.8650304,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 54,
     "previous_composite": 54,
     "score_last_updated": 1795729231,
@@ -1437,7 +1435,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1448,14 +1446,14 @@
    "title": "Sanctum Infinity",
    "score": 46,
    "delta": 0,
-   "tvl_usd": 128842532.82988293,
+   "tvl_usd": 124783837.28864473,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 46,
     "previous_composite": 46,
     "score_last_updated": 1795729234,
@@ -1470,7 +1468,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1481,14 +1479,14 @@
    "title": "Sanctum Validator LSTs",
    "score": 54,
    "delta": 0,
-   "tvl_usd": 1225634698.3101714,
+   "tvl_usd": 1140657596.3374822,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 54,
     "previous_composite": 54,
     "score_last_updated": 1795729235,
@@ -1503,7 +1501,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1516,12 +1514,12 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 35,
     "previous_composite": 35,
     "score_last_updated": 1795729237,
@@ -1536,7 +1534,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1549,12 +1547,12 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 51,
     "previous_composite": 51,
     "score_last_updated": 1795729239,
@@ -1569,7 +1567,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1582,12 +1580,12 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 70,
     "previous_composite": 70,
     "score_last_updated": 1795729240,
@@ -1601,7 +1599,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1614,12 +1612,12 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 66,
     "previous_composite": 66,
     "score_last_updated": 1795729242,
@@ -1634,7 +1632,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1647,12 +1645,12 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 41,
     "previous_composite": 41,
     "score_last_updated": 1795729244,
@@ -1667,7 +1665,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1680,12 +1678,12 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 51,
     "previous_composite": 51,
     "score_last_updated": 1795729245,
@@ -1700,7 +1698,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1713,12 +1711,12 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 39,
     "previous_composite": 39,
     "score_last_updated": 1795729247,
@@ -1733,7 +1731,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1746,12 +1744,12 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
     "oracle_block": null,
-    "oracle_read_at": 1796346197,
+    "oracle_read_at": 1796367764,
     "composite": 40,
     "previous_composite": 40,
     "score_last_updated": 1795729248,
@@ -1766,7 +1764,7 @@
     "reproduce": null,
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1777,29 +1775,29 @@
    "title": "Tempo (whole chain)",
    "score": 31,
    "delta": 0,
-   "tvl_usd": 90410651.4098722,
+   "tvl_usd": 90500832.6017428,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 47260688,
-    "oracle_read_at": 1796346100,
+    "oracle_block": 47300903,
+    "oracle_read_at": 1796367662,
     "composite": 31,
     "previous_composite": 31,
     "score_last_updated": 1795727466,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 52120504,
-     "block_end": 52120521,
-     "read_gap_seconds": 746,
-     "since_score_push_seconds": 619380
+     "block_start": 52160453,
+     "block_end": 52160464,
+     "read_gap_seconds": 653,
+     "since_score_push_seconds": 640849
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xcccccccc00000000000000000000000000000001 --rpc-url https://rpc.moderato.tempo.xyz --block 47260688",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xcccccccc00000000000000000000000000000001 --rpc-url https://rpc.moderato.tempo.xyz --block 47300903",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1812,27 +1810,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 47260688,
-    "oracle_read_at": 1796346100,
+    "oracle_block": 47300903,
+    "oracle_read_at": 1796367662,
     "composite": 55,
     "previous_composite": 55,
     "score_last_updated": 1795727466,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 52120504,
-     "block_end": 52120521,
-     "read_gap_seconds": 746,
-     "since_score_push_seconds": 619380
+     "block_start": 52160453,
+     "block_end": 52160464,
+     "read_gap_seconds": 653,
+     "since_score_push_seconds": 640849
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c000000000000000000000b9537d11c60e8b50 --rpc-url https://rpc.moderato.tempo.xyz --block 47260688",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c000000000000000000000b9537d11c60e8b50 --rpc-url https://rpc.moderato.tempo.xyz --block 47300903",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1843,29 +1841,29 @@
    "title": "USDT0",
    "score": 43,
    "delta": 0,
-   "tvl_usd": 3588167627.5293627,
+   "tvl_usd": 3531566745.2659006,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 47260688,
-    "oracle_read_at": 1796346100,
+    "oracle_block": 47300903,
+    "oracle_read_at": 1796367662,
     "composite": 43,
     "previous_composite": 43,
     "score_last_updated": 1795727466,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 52120504,
-     "block_end": 52120521,
-     "read_gap_seconds": 746,
-     "since_score_push_seconds": 619380
+     "block_start": 52160453,
+     "block_end": 52160464,
+     "read_gap_seconds": 653,
+     "since_score_push_seconds": 640849
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c00000000000000000000014f22ca97301eb73 --rpc-url https://rpc.moderato.tempo.xyz --block 47260688",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c00000000000000000000014f22ca97301eb73 --rpc-url https://rpc.moderato.tempo.xyz --block 47300903",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1878,27 +1876,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 47260688,
-    "oracle_read_at": 1796346100,
+    "oracle_block": 47300903,
+    "oracle_read_at": 1796367662,
     "composite": 9,
     "previous_composite": 9,
     "score_last_updated": 1795727466,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 52120504,
-     "block_end": 52120521,
-     "read_gap_seconds": 746,
-     "since_score_push_seconds": 619380
+     "block_start": 52160453,
+     "block_end": 52160464,
+     "read_gap_seconds": 653,
+     "since_score_push_seconds": 640849
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c0000000000000000000000000000000000000 --rpc-url https://rpc.moderato.tempo.xyz --block 47260688",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c0000000000000000000000000000000000000 --rpc-url https://rpc.moderato.tempo.xyz --block 47300903",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1911,27 +1909,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 47260688,
-    "oracle_read_at": 1796346100,
+    "oracle_block": 47300903,
+    "oracle_read_at": 1796367662,
     "composite": 9,
     "previous_composite": 9,
     "score_last_updated": 1795727466,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 52120504,
-     "block_end": 52120521,
-     "read_gap_seconds": 746,
-     "since_score_push_seconds": 619380
+     "block_start": 52160453,
+     "block_end": 52160464,
+     "read_gap_seconds": 653,
+     "since_score_push_seconds": 640849
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c0000000000000000000003158081efd85bfc2 --rpc-url https://rpc.moderato.tempo.xyz --block 47260688",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c0000000000000000000003158081efd85bfc2 --rpc-url https://rpc.moderato.tempo.xyz --block 47300903",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1944,27 +1942,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 47260688,
-    "oracle_read_at": 1796346100,
+    "oracle_block": 47300903,
+    "oracle_read_at": 1796367662,
     "composite": 39,
     "previous_composite": 39,
     "score_last_updated": 1795727466,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 52120504,
-     "block_end": 52120521,
-     "read_gap_seconds": 746,
-     "since_score_push_seconds": 619380
+     "block_start": 52160453,
+     "block_end": 52160464,
+     "read_gap_seconds": 653,
+     "since_score_push_seconds": 640849
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c000000000000000000000c412ec89d0c08be5 --rpc-url https://rpc.moderato.tempo.xyz --block 47260688",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c000000000000000000000c412ec89d0c08be5 --rpc-url https://rpc.moderato.tempo.xyz --block 47300903",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -1977,27 +1975,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 47260688,
-    "oracle_read_at": 1796346100,
+    "oracle_block": 47300903,
+    "oracle_read_at": 1796367662,
     "composite": 39,
     "previous_composite": 39,
     "score_last_updated": 1795727466,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 52120504,
-     "block_end": 52120521,
-     "read_gap_seconds": 746,
-     "since_score_push_seconds": 619380
+     "block_start": 52160453,
+     "block_end": 52160464,
+     "read_gap_seconds": 653,
+     "since_score_push_seconds": 640849
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c00000000000000000000058d0b8b2cfdb358c --rpc-url https://rpc.moderato.tempo.xyz --block 47260688",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c00000000000000000000058d0b8b2cfdb358c --rpc-url https://rpc.moderato.tempo.xyz --block 47300903",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -2010,27 +2008,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 47260688,
-    "oracle_read_at": 1796346100,
+    "oracle_block": 47300903,
+    "oracle_read_at": 1796367662,
     "composite": 9,
     "previous_composite": 9,
     "score_last_updated": 1795727466,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 52120504,
-     "block_end": 52120521,
-     "read_gap_seconds": 746,
-     "since_score_push_seconds": 619380
+     "block_start": 52160453,
+     "block_end": 52160464,
+     "read_gap_seconds": 653,
+     "since_score_push_seconds": 640849
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c0000000000000000000006fd9a167923ba194 --rpc-url https://rpc.moderato.tempo.xyz --block 47260688",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c0000000000000000000006fd9a167923ba194 --rpc-url https://rpc.moderato.tempo.xyz --block 47300903",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -2043,27 +2041,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 47260688,
-    "oracle_read_at": 1796346100,
+    "oracle_block": 47300903,
+    "oracle_read_at": 1796367662,
     "composite": 55,
     "previous_composite": 55,
     "score_last_updated": 1795727466,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 52120504,
-     "block_end": 52120521,
-     "read_gap_seconds": 746,
-     "since_score_push_seconds": 619380
+     "block_start": 52160453,
+     "block_end": 52160464,
+     "read_gap_seconds": 653,
+     "since_score_push_seconds": 640849
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c0000000000000000000001621e21f71cf12fb --rpc-url https://rpc.moderato.tempo.xyz --block 47260688",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c0000000000000000000001621e21f71cf12fb --rpc-url https://rpc.moderato.tempo.xyz --block 47300903",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -2076,27 +2074,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 47260688,
-    "oracle_read_at": 1796346100,
+    "oracle_block": 47300903,
+    "oracle_read_at": 1796367662,
     "composite": 43,
     "previous_composite": 43,
     "score_last_updated": 1795727466,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 52120504,
-     "block_end": 52120521,
-     "read_gap_seconds": 746,
-     "since_score_push_seconds": 619380
+     "block_start": 52160453,
+     "block_end": 52160464,
+     "read_gap_seconds": 653,
+     "since_score_push_seconds": 640849
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c0000000000000000000000520792dcccccccc --rpc-url https://rpc.moderato.tempo.xyz --block 47260688",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x20c0000000000000000000000520792dcccccccc --rpc-url https://rpc.moderato.tempo.xyz --block 47300903",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -2107,29 +2105,29 @@
    "title": "Sentora Curator",
    "score": 27,
    "delta": 0,
-   "tvl_usd": 75338501.91805242,
+   "tvl_usd": 75317800.90073258,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 47260688,
-    "oracle_read_at": 1796346100,
+    "oracle_block": 47300903,
+    "oracle_read_at": 1796367662,
     "composite": 27,
     "previous_composite": 27,
     "score_last_updated": 1795727466,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 52120504,
-     "block_end": 52120521,
-     "read_gap_seconds": 746,
-     "since_score_push_seconds": 619380
+     "block_start": 52160453,
+     "block_end": 52160464,
+     "read_gap_seconds": 653,
+     "since_score_push_seconds": 640849
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x9a044ae05e5e6290dcf56afd69548565e957a626 --rpc-url https://rpc.moderato.tempo.xyz --block 47260688",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x9a044ae05e5e6290dcf56afd69548565e957a626 --rpc-url https://rpc.moderato.tempo.xyz --block 47300903",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -2140,29 +2138,29 @@
    "title": "0x83a1\u20267023",
    "score": 9,
    "delta": 0,
-   "tvl_usd": 5754.767489213813,
+   "tvl_usd": 5760.257238715321,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 47260688,
-    "oracle_read_at": 1796346100,
+    "oracle_block": 47300903,
+    "oracle_read_at": 1796367662,
     "composite": 9,
     "previous_composite": 9,
     "score_last_updated": 1795727466,
     "second_opinion": {
      "kind": "eoa",
      "path": "owner()",
-     "block_start": 52120504,
-     "block_end": 52120521,
-     "read_gap_seconds": 747,
-     "since_score_push_seconds": 619381
+     "block_start": 52160453,
+     "block_end": 52160464,
+     "read_gap_seconds": 653,
+     "since_score_push_seconds": 640849
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x83a1491f3e7f8daab8f787a631334b9ca7a87023 --rpc-url https://rpc.moderato.tempo.xyz --block 47260688",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x83a1491f3e7f8daab8f787a631334b9ca7a87023 --rpc-url https://rpc.moderato.tempo.xyz --block 47300903",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -2173,29 +2171,29 @@
    "title": "Gauntlet",
    "score": 61,
    "delta": 0,
-   "tvl_usd": 61383.968239970614,
+   "tvl_usd": 61270.1111105074,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 47260688,
-    "oracle_read_at": 1796346100,
+    "oracle_block": 47300903,
+    "oracle_read_at": 1796367662,
     "composite": 61,
     "previous_composite": 61,
     "score_last_updated": 1795727466,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 52120504,
-     "block_end": 52120521,
-     "read_gap_seconds": 747,
-     "since_score_push_seconds": 619381
+     "block_start": 52160453,
+     "block_end": 52160464,
+     "read_gap_seconds": 653,
+     "since_score_push_seconds": 640849
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xc609656ed9ef219c98c8e549bf729144f211f06e --rpc-url https://rpc.moderato.tempo.xyz --block 47260688",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xc609656ed9ef219c98c8e549bf729144f211f06e --rpc-url https://rpc.moderato.tempo.xyz --block 47300903",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -2206,29 +2204,29 @@
    "title": "Morpho Blue",
    "score": 55,
    "delta": 0,
-   "tvl_usd": 75503340.41272745,
+   "tvl_usd": 75572600.09995523,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 47260688,
-    "oracle_read_at": 1796346100,
+    "oracle_block": 47300903,
+    "oracle_read_at": 1796367662,
     "composite": 55,
     "previous_composite": 55,
     "score_last_updated": 1795727466,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 52120504,
-     "block_end": 52120521,
-     "read_gap_seconds": 747,
-     "since_score_push_seconds": 619381
+     "block_start": 52160453,
+     "block_end": 52160464,
+     "read_gap_seconds": 654,
+     "since_score_push_seconds": 640850
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x10ee9aac980a180dd4dcfc96c746d60b0ea88f97 --rpc-url https://rpc.moderato.tempo.xyz --block 47260688",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x10ee9aac980a180dd4dcfc96c746d60b0ea88f97 --rpc-url https://rpc.moderato.tempo.xyz --block 47300903",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   },
   {
@@ -2241,27 +2239,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-04T01:16:36Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 47260688,
-    "oracle_read_at": 1796346100,
+    "oracle_block": 47300903,
+    "oracle_read_at": 1796367662,
     "composite": 9,
     "previous_composite": 9,
     "score_last_updated": 1795727466,
     "second_opinion": {
      "kind": "native",
      "path": null,
-     "block_start": 52120504,
-     "block_end": 52120521,
-     "read_gap_seconds": 748,
-     "since_score_push_seconds": 619382
+     "block_start": 52160453,
+     "block_end": 52160464,
+     "read_gap_seconds": 655,
+     "since_score_push_seconds": 640851
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xe80694d6fec5d676ad4b7d51478559be8cc54f3e --rpc-url https://rpc.moderato.tempo.xyz --block 47260688",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xe80694d6fec5d676ad4b7d51478559be8cc54f3e --rpc-url https://rpc.moderato.tempo.xyz --block 47300903",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-03T19:00:51Z",
+   "previous_run": "2026-12-04T01:01:19Z",
    "notified": false
   }
  ],
@@ -2274,11 +2272,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-11-28T13:22:00Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 179,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 180,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 599740186.7370025
+   "tvl_usd": 569188539.7704406
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
@@ -2288,11 +2286,11 @@
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
    "first_seen": "2026-12-03T07:16:13Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 194,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 195,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 31925547.152626853
+   "tvl_usd": 30216652.223130677
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|base:0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
@@ -2302,11 +2300,11 @@
    "target": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
    "title": "Morpho Blue",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 55,
    "delta": 0,
-   "tvl_usd": 2984304865.180043
+   "tvl_usd": 2920922926.3680425
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|base:0xe20fcbdbffc4dd138ce8b2e6fbb6cb49777ad64d",
@@ -2316,11 +2314,11 @@
    "target": "0xe20fcbdbffc4dd138ce8b2e6fbb6cb49777ad64d",
    "title": "Aave V3",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 71,
    "delta": 0,
-   "tvl_usd": 408048771.58563817
+   "tvl_usd": 397100995.5573894
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|base:0x420dd381b31aef6683db6b902084cb0ffece40da",
@@ -2330,11 +2328,11 @@
    "target": "0x420dd381b31aef6683db6b902084cb0ffece40da",
    "title": "Aerodrome V1",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 46,
    "delta": 0,
-   "tvl_usd": 37754666.8397428
+   "tvl_usd": 36724372.928368
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|base:0x33128a8fc17869897dce68ed026d694621f6fdfd",
@@ -2344,11 +2342,11 @@
    "target": "0x33128a8fc17869897dce68ed026d694621f6fdfd",
    "title": "Uniswap V3",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 85,
    "delta": 0,
-   "tvl_usd": 279070717.1209972
+   "tvl_usd": 275311351.0771008
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|base:0xb125e6687d4313864e53df431d5425969c15eb2f",
@@ -2358,11 +2356,11 @@
    "target": "0xb125e6687d4313864e53df431d5425969c15eb2f",
    "title": "Compound V3",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 78,
    "delta": 0,
-   "tvl_usd": 15831444.204499032
+   "tvl_usd": 15362781.750015723
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|base:0x5e7bb104d84c7cb9b682aac2f3d509f5f406809a",
@@ -2372,11 +2370,11 @@
    "target": "0x5e7bb104d84c7cb9b682aac2f3d509f5f406809a",
    "title": "Aerodrome Slipstream",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 46,
    "delta": 0,
-   "tvl_usd": 53973624.285254054
+   "tvl_usd": 53141097.9661097
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|base:0x8909dc15e40173ff4699343b6eb8132c65e18ec6",
@@ -2386,11 +2384,11 @@
    "target": "0x8909dc15e40173ff4699343b6eb8132c65e18ec6",
    "title": "Uniswap V2",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 85,
    "delta": 0,
-   "tvl_usd": 54927573.0302819
+   "tvl_usd": 53668926.96203221
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|base:0x498581ff718922c3f8e6a244956af099b2652b2b",
@@ -2400,11 +2398,11 @@
    "target": "0x498581ff718922c3f8e6a244956af099b2652b2b",
    "title": "Uniswap V4",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 85,
    "delta": 0,
-   "tvl_usd": 76172541.1213567
+   "tvl_usd": 76616732.3010439
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|base:0xfbb21d0380bee3312b33c4353c8936a0f13ef26c",
@@ -2414,11 +2412,11 @@
    "target": "0xfbb21d0380bee3312b33c4353c8936a0f13ef26c",
    "title": "Moonwell Lending",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 71,
    "delta": 0,
-   "tvl_usd": 4330682.9733884055
+   "tvl_usd": 4199525.134890137
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|base:0xee8f4ec5672f09119b96ab6fb59c27e1b7e44b61",
@@ -2428,11 +2426,11 @@
    "target": "0xee8f4ec5672f09119b96ab6fb59c27e1b7e44b61",
    "title": "0xee8f\u20264b61",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 60,
    "delta": 0,
-   "tvl_usd": 394829609.18772405
+   "tvl_usd": 394829328.0465731
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|base:0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
@@ -2442,11 +2440,11 @@
    "target": "0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
    "title": "0x7bfa\u2026f34a",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 65,
    "delta": 0,
-   "tvl_usd": 93285750.07169825
+   "tvl_usd": 93275479.21455954
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|base:0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
@@ -2456,11 +2454,11 @@
    "target": "0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
    "title": "0xbeef\u20268183",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 73,
    "delta": 0,
-   "tvl_usd": 96348979.0121373
+   "tvl_usd": 96175495.76847659
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|base:0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a",
@@ -2470,11 +2468,11 @@
    "target": "0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a",
    "title": "0xbeef\u2026461a",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 73,
    "delta": 0,
-   "tvl_usd": 45.60385822919902
+   "tvl_usd": 45.60032134173019
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|plasma:0x6c50b8ca8eeaa1c75dee5b5ea79772acabc92f48",
@@ -2484,11 +2482,11 @@
    "target": "0x6c50b8ca8eeaa1c75dee5b5ea79772acabc92f48",
    "title": "Plasma (whole chain)",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 41,
    "delta": 0,
-   "tvl_usd": 397804224.84128976
+   "tvl_usd": 405705248.8451684
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|plasma:0x061d8e131f26512348ee5fa42e2df1ba9d6505e9",
@@ -2498,11 +2496,11 @@
    "target": "0x061d8e131f26512348ee5fa42e2df1ba9d6505e9",
    "title": "Aave V3",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 71,
    "delta": 0,
-   "tvl_usd": 330566788.51160264
+   "tvl_usd": 339116136.06953436
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|plasma:0x888888888889758f76e7103c6cbf23abbf58f946",
@@ -2512,11 +2510,11 @@
    "target": "0x888888888889758f76e7103c6cbf23abbf58f946",
    "title": "Pendle V2",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 43,
    "delta": 0,
-   "tvl_usd": 1721677.4802663699
+   "tvl_usd": 1722023.4684328928
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|plasma:0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
@@ -2526,11 +2524,11 @@
    "target": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
    "title": "Ethena USDe",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 57,
    "delta": 0,
-   "tvl_usd": 4735301240.368872
+   "tvl_usd": 4714816636.310677
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|plasma:0x42388213c6f56d7e1477632b58ae6bba9adeeea3",
@@ -2540,11 +2538,11 @@
    "target": "0x42388213c6f56d7e1477632b58ae6bba9adeeea3",
    "title": "Euler V2",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 72,
    "delta": 0,
-   "tvl_usd": 1368084.7917199784
+   "tvl_usd": 1369693.2027545534
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|plasma:0x9b3ceb22cab2f1b9ace4cd3132c8a123552eda2c",
@@ -2554,11 +2552,11 @@
    "target": "0x9b3ceb22cab2f1b9ace4cd3132c8a123552eda2c",
    "title": "Euler V2",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 68,
    "delta": 0,
-   "tvl_usd": 1368084.7917199784
+   "tvl_usd": 1369693.2027545534
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|plasma:0x52aa899454998be5b000ad077a46bbe360f4e497",
@@ -2568,11 +2566,11 @@
    "target": "0x52aa899454998be5b000ad077a46bbe360f4e497",
    "title": "Fluid Lending",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 59,
    "delta": 0,
-   "tvl_usd": 21876327.339297686
+   "tvl_usd": 21756378.56786842
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|plasma:0xa9c251f8304b1b3fc2b9e8fcae78d94eff82ac66",
@@ -2582,11 +2580,11 @@
    "target": "0xa9c251f8304b1b3fc2b9e8fcae78d94eff82ac66",
    "title": "Telos Consilium",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 30,
    "delta": 0,
-   "tvl_usd": 107196.75220870835
+   "tvl_usd": 107181.5924246672
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|plasma:0x6695c0f8706c5ace3bdf8995073179cca47926dc",
@@ -2596,11 +2594,11 @@
    "target": "0x6695c0f8706c5ace3bdf8995073179cca47926dc",
    "title": "Yuzu Money",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 43,
    "delta": 0,
-   "tvl_usd": 28933783.350690596
+   "tvl_usd": 28787057.990153052
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|tempo:0xcccccccc00000000000000000000000000000001",
@@ -2610,11 +2608,11 @@
    "target": "0xcccccccc00000000000000000000000000000001",
    "title": "Tempo (whole chain)",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 31,
    "delta": 0,
-   "tvl_usd": 90410651.4098722
+   "tvl_usd": 90500832.6017428
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|tempo:0x20c000000000000000000000b9537d11c60e8b50",
@@ -2624,8 +2622,8 @@
    "target": "0x20c000000000000000000000b9537d11c60e8b50",
    "title": "0x20c0\u20268b50",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 55,
    "delta": 0,
    "tvl_usd": null
@@ -2638,11 +2636,11 @@
    "target": "0x20c00000000000000000000014f22ca97301eb73",
    "title": "USDT0",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 43,
    "delta": 0,
-   "tvl_usd": 3588167627.5293627
+   "tvl_usd": 3531566745.2659006
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|tempo:0x20c0000000000000000000000000000000000000",
@@ -2652,8 +2650,8 @@
    "target": "0x20c0000000000000000000000000000000000000",
    "title": "0x20c0\u20260000",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 9,
    "delta": 0,
    "tvl_usd": null
@@ -2666,8 +2664,8 @@
    "target": "0x20c0000000000000000000003158081efd85bfc2",
    "title": "0x20c0\u2026bfc2",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 9,
    "delta": 0,
    "tvl_usd": null
@@ -2680,8 +2678,8 @@
    "target": "0x20c000000000000000000000c412ec89d0c08be5",
    "title": "0x20c0\u20268be5",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 39,
    "delta": 0,
    "tvl_usd": null
@@ -2694,8 +2692,8 @@
    "target": "0x20c00000000000000000000058d0b8b2cfdb358c",
    "title": "0x20c0\u2026358c",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 39,
    "delta": 0,
    "tvl_usd": null
@@ -2708,8 +2706,8 @@
    "target": "0x20c0000000000000000000006fd9a167923ba194",
    "title": "0x20c0\u2026a194",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 9,
    "delta": 0,
    "tvl_usd": null
@@ -2722,8 +2720,8 @@
    "target": "0x20c0000000000000000000001621e21f71cf12fb",
    "title": "0x20c0\u202612fb",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 55,
    "delta": 0,
    "tvl_usd": null
@@ -2736,8 +2734,8 @@
    "target": "0x20c0000000000000000000000520792dcccccccc",
    "title": "0x20c0\u2026cccc",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 43,
    "delta": 0,
    "tvl_usd": null
@@ -2750,11 +2748,11 @@
    "target": "0x9a044ae05e5e6290dcf56afd69548565e957a626",
    "title": "Sentora Curator",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 27,
    "delta": 0,
-   "tvl_usd": 75338501.91805242
+   "tvl_usd": 75317800.90073258
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|tempo:0x83a1491f3e7f8daab8f787a631334b9ca7a87023",
@@ -2764,11 +2762,11 @@
    "target": "0x83a1491f3e7f8daab8f787a631334b9ca7a87023",
    "title": "0x83a1\u20267023",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 9,
    "delta": 0,
-   "tvl_usd": 5754.767489213813
+   "tvl_usd": 5760.257238715321
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|tempo:0xc609656ed9ef219c98c8e549bf729144f211f06e",
@@ -2778,11 +2776,11 @@
    "target": "0xc609656ed9ef219c98c8e549bf729144f211f06e",
    "title": "Gauntlet",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 61,
    "delta": 0,
-   "tvl_usd": 61383.968239970614
+   "tvl_usd": 61270.1111105074
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|tempo:0x10ee9aac980a180dd4dcfc96c746d60b0ea88f97",
@@ -2792,11 +2790,11 @@
    "target": "0x10ee9aac980a180dd4dcfc96c746d60b0ea88f97",
    "title": "Morpho Blue",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 14,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 15,
    "score": 55,
    "delta": 0,
-   "tvl_usd": 75503340.41272745
+   "tvl_usd": 75572600.09995523
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
@@ -2806,8 +2804,8 @@
    "target": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
    "title": "JUP6Lk\u2026TaV4",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 47,
    "delta": 0,
    "tvl_usd": null
@@ -2820,11 +2818,11 @@
    "target": "7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF",
    "title": "Kamino Lend",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 56,
    "delta": 0,
-   "tvl_usd": 1078721382.242251
+   "tvl_usd": 1067010576.8697026
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:7sf3tcWm58vhtkJMwuw2P3T6UBX7UE5VKxPMnXJUZ1Hn",
@@ -2834,11 +2832,11 @@
    "target": "7sf3tcWm58vhtkJMwuw2P3T6UBX7UE5VKxPMnXJUZ1Hn",
    "title": "Save",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 2,
    "delta": 0,
-   "tvl_usd": 57483922.4635257
+   "tvl_usd": 55481279.4605588
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:dRiftyHA39MWEi3m9aunc5MzRF1JYuBsbn6VPcn33UH",
@@ -2848,11 +2846,11 @@
    "target": "dRiftyHA39MWEi3m9aunc5MzRF1JYuBsbn6VPcn33UH",
    "title": "Drift Trade",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 48,
    "delta": 0,
-   "tvl_usd": 540268.3981062033
+   "tvl_usd": 540210.8868795524
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
@@ -2862,11 +2860,11 @@
    "target": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
    "title": "Raydium AMM",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 14,
    "delta": 0,
-   "tvl_usd": 757175554.5701696
+   "tvl_usd": 743622107.3716872
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:4qp6Fx6tnZkY5Wropq9wUYgtFxXKwE6viZxFHg3rdAG8",
@@ -2876,11 +2874,11 @@
    "target": "4qp6Fx6tnZkY5Wropq9wUYgtFxXKwE6viZxFHg3rdAG8",
    "title": "marginfi Lending",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 32,
    "delta": 0,
-   "tvl_usd": 23507473.132332418
+   "tvl_usd": 22884679.2783545
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:GKnHiWh3RRrE1zsNzWxRkomymHc374TvJPSTv2wPeYdB",
@@ -2890,11 +2888,11 @@
    "target": "GKnHiWh3RRrE1zsNzWxRkomymHc374TvJPSTv2wPeYdB",
    "title": "Kamino Liquidity",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 62,
    "delta": 0,
-   "tvl_usd": 57465792.54699337
+   "tvl_usd": 57072059.53289559
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:H4ND9aYttUVLFmNypZqLjZ52FYiGvdEB45GmwNoKEjTj",
@@ -2904,11 +2902,11 @@
    "target": "H4ND9aYttUVLFmNypZqLjZ52FYiGvdEB45GmwNoKEjTj",
    "title": "Jupiter Perpetual Exchange",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 46,
    "delta": 0,
-   "tvl_usd": 562555824.250455
+   "tvl_usd": 549673372.3481337
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:7s1da8DduuBFqGra5bJBjpnvL5E9mGzCuMk1Qkh4or2Z",
@@ -2918,11 +2916,11 @@
    "target": "7s1da8DduuBFqGra5bJBjpnvL5E9mGzCuMk1Qkh4or2Z",
    "title": "Jupiter Lend",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 55,
    "delta": 0,
-   "tvl_usd": 939481060.9308648
+   "tvl_usd": 925648399.135511
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:ADyA8hdefvWN2dbGGWFotbzWxrAvLW83WG6QCVXvJKqw",
@@ -2932,11 +2930,11 @@
    "target": "ADyA8hdefvWN2dbGGWFotbzWxrAvLW83WG6QCVXvJKqw",
    "title": "PumpSwap",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 43,
    "delta": 0,
-   "tvl_usd": 232658943.50223112
+   "tvl_usd": 233060119.56865737
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG",
@@ -2946,11 +2944,11 @@
    "target": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG",
    "title": "Meteora DAMM V2",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 2,
    "delta": 0,
-   "tvl_usd": 13301424.80321786
+   "tvl_usd": 13142373.110344699
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:2LecshUwdy9xi7meFgHtFJQNSKk4KdTrcpvaB56dP2NQ",
@@ -2960,11 +2958,11 @@
    "target": "2LecshUwdy9xi7meFgHtFJQNSKk4KdTrcpvaB56dP2NQ",
    "title": "Orca DEX",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 2,
    "delta": 0,
-   "tvl_usd": 223235734.58974913
+   "tvl_usd": 220550628.72771645
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:8szGkuLTAux9XMgZ2vtY39jVSowEcpBfFfD8hXSEqdGC",
@@ -2974,11 +2972,11 @@
    "target": "8szGkuLTAux9XMgZ2vtY39jVSowEcpBfFfD8hXSEqdGC",
    "title": "Marinade Liquid Staking",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 45,
    "delta": 0,
-   "tvl_usd": 152810826.9539646
+   "tvl_usd": 148954525.8697074
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:So1endDq2YkqhipRh3WViPa8hdiSpxWy6z3Z6tMCpAo",
@@ -2988,11 +2986,11 @@
    "target": "So1endDq2YkqhipRh3WViPa8hdiSpxWy6z3Z6tMCpAo",
    "title": "Save",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 2,
    "delta": 0,
-   "tvl_usd": 57483922.4635257
+   "tvl_usd": 55481279.4605588
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:SPoo1Ku8WFXoNDMHPsrGSTSG1Y47rzgn41SLUNakuHy",
@@ -3002,8 +3000,8 @@
    "target": "SPoo1Ku8WFXoNDMHPsrGSTSG1Y47rzgn41SLUNakuHy",
    "title": "SPoo1K\u2026kuHy",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 54,
    "delta": 0,
    "tvl_usd": null
@@ -3016,11 +3014,11 @@
    "target": "Jito4APyf642JPZPx3hGc6WWJ8zPKtRbRs4P815Awbb",
    "title": "Jito Liquid Staking",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 54,
    "delta": 0,
-   "tvl_usd": 693633298.5865093
+   "tvl_usd": 676802010.8650304
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:5ocnV1qiCgaQR8Jb8xWnVbApfaygJ8tNoZfgPwsgx9kx",
@@ -3030,11 +3028,11 @@
    "target": "5ocnV1qiCgaQR8Jb8xWnVbApfaygJ8tNoZfgPwsgx9kx",
    "title": "Sanctum Infinity",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 46,
    "delta": 0,
-   "tvl_usd": 128842532.82988293
+   "tvl_usd": 124783837.28864473
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:SP12tWFxD9oJsVWNavTTBZvMbA6gkAmxtVgxdqvyvhY",
@@ -3044,11 +3042,11 @@
    "target": "SP12tWFxD9oJsVWNavTTBZvMbA6gkAmxtVgxdqvyvhY",
    "title": "Sanctum Validator LSTs",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 54,
    "delta": 0,
-   "tvl_usd": 1225634698.3101714
+   "tvl_usd": 1140657596.3374822
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|solana:USXyiSTsPEWz55pSK7sZoUL79ntoVGQbaTDT57tH6bx",
@@ -3058,8 +3056,8 @@
    "target": "USXyiSTsPEWz55pSK7sZoUL79ntoVGQbaTDT57tH6bx",
    "title": "USXyiS\u2026H6bx",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 35,
    "delta": 0,
    "tvl_usd": null
@@ -3072,8 +3070,8 @@
    "target": "Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo",
    "title": "Gmso1u\u2026ucLo",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 51,
    "delta": 0,
    "tvl_usd": null
@@ -3086,8 +3084,8 @@
    "target": "1oopBoJG58DgkUVKkEzKgyG9dvRmpgeEm1AVjoHkF78",
    "title": "1oopBo\u2026kF78",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 70,
    "delta": 0,
    "tvl_usd": null
@@ -3100,8 +3098,8 @@
    "target": "HumaXepHnjaRCpjYTokxY4UtaJcmx41prQ8cxGmFC5fn",
    "title": "HumaXe\u2026C5fn",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 66,
    "delta": 0,
    "tvl_usd": null
@@ -3114,8 +3112,8 @@
    "target": "FL3X2pRsQ9zHENpZSKDRREtccwJuei8yg9fwDu9UN69Q",
    "title": "FL3X2p\u2026N69Q",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 41,
    "delta": 0,
    "tvl_usd": null
@@ -3128,8 +3126,8 @@
    "target": "ExponentnaRg3CQbW6dqQNZKXp7gtZ9DGMp1cwC4HAS7",
    "title": "Expone\u2026HAS7",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 51,
    "delta": 0,
    "tvl_usd": null
@@ -3142,8 +3140,8 @@
    "target": "FLASH6Lo6h3iasJKWDs2F8TkW2UKf3s15C8PMGuVfgBn",
    "title": "FLASH6\u2026fgBn",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 39,
    "delta": 0,
    "tvl_usd": null
@@ -3156,8 +3154,8 @@
    "target": "sSo1iU21jBrU9VaJ8PJib1MtorefUV4fzC9GURa2KNn",
    "title": "sSo1iU\u20262KNn",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 13,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 14,
    "score": 40,
    "delta": 0,
    "tvl_usd": null
@@ -3170,8 +3168,8 @@
    "target": "0xe80694d6fec5d676ad4b7d51478559be8cc54f3e",
    "title": "0xe806\u20264f3e",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 5,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 6,
    "score": 9,
    "delta": 0,
    "tvl_usd": null
@@ -3184,11 +3182,11 @@
    "target": "0x52aa899454998be5b000ad077a46bbe360f4e497",
    "title": "Fluid Lending",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 10,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 11,
    "score": 59,
    "delta": 0,
-   "tvl_usd": 21876327.339297686
+   "tvl_usd": 21756378.56786842
   },
   {
    "key": "a queued change against this contract executes within 48 h|arbitrum:0x52aa899454998be5b000ad077a46bbe360f4e497",
@@ -3198,11 +3196,11 @@
    "target": "0x52aa899454998be5b000ad077a46bbe360f4e497",
    "title": "Fluid Lending",
    "first_seen": "2026-12-04T01:16:36Z",
-   "last_seen": "2026-12-04T01:16:36Z",
-   "times": 12,
+   "last_seen": "2026-12-04T07:14:27Z",
+   "times": 13,
    "score": 59,
    "delta": 0,
-   "tvl_usd": 128552916.1374688
+   "tvl_usd": 127729748.80146582
   },
   {
    "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|robinhood:0x94bab9693ba2f6358507effcbd372b0660afff9d",

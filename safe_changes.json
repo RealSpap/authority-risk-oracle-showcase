@@ -30,8 +30,8 @@
    ],
    "control": 46,
    "status": "ok",
-   "fromBlock": 125040786,
-   "toBlock": 130677282,
+   "fromBlock": 125234247,
+   "toBlock": 130886828,
    "days_read": 7
   },
   {
@@ -40,8 +40,8 @@
    "events": [],
    "control": 20,
    "status": "ok",
-   "fromBlock": 26513970,
-   "toBlock": 26564214,
+   "fromBlock": 26515760,
+   "toBlock": 26565999,
    "days_read": 7
   },
   {
@@ -93,20 +93,65 @@
      "timestamp": 1796113681
     }
    ],
-   "control": 21,
+   "control": 19,
    "status": "ok",
-   "fromBlock": 528289224,
-   "toBlock": 530454664,
+   "fromBlock": 528357781,
+   "toBlock": 530540554,
    "days_read": 7
   },
   {
    "ecosystem": "base",
    "safes": 8,
-   "events": [],
+   "events": [
+    {
+     "name": "RemovedOwner",
+     "value": "0xa1bB\u20262b53",
+     "block": 64616440,
+     "tx": "fbc81b563a1f83670319682a58d3975e07bb121f3d5d292e8e32f1e748830eaa",
+     "safe": "0x3cb4653F3B45F448D9100b118B75a1503281d2ee",
+     "groups": [
+      "compound_v3"
+     ],
+     "timestamp": 1796113663
+    },
+    {
+     "name": "AddedOwner",
+     "value": "0x52d4\u20269888",
+     "block": 64616440,
+     "tx": "fbc81b563a1f83670319682a58d3975e07bb121f3d5d292e8e32f1e748830eaa",
+     "safe": "0x3cb4653F3B45F448D9100b118B75a1503281d2ee",
+     "groups": [
+      "compound_v3"
+     ],
+     "timestamp": 1796113663
+    },
+    {
+     "name": "AddedOwner",
+     "value": "0x4E2f\u20263799",
+     "block": 64616440,
+     "tx": "fbc81b563a1f83670319682a58d3975e07bb121f3d5d292e8e32f1e748830eaa",
+     "safe": "0x3cb4653F3B45F448D9100b118B75a1503281d2ee",
+     "groups": [
+      "compound_v3"
+     ],
+     "timestamp": 1796113663
+    },
+    {
+     "name": "AddedOwner",
+     "value": "0xbfeF\u20260ab2",
+     "block": 64616440,
+     "tx": "fbc81b563a1f83670319682a58d3975e07bb121f3d5d292e8e32f1e748830eaa",
+     "safe": "0x3cb4653F3B45F448D9100b118B75a1503281d2ee",
+     "groups": [
+      "compound_v3"
+     ],
+     "timestamp": 1796113663
+    }
+   ],
    "control": null,
    "status": "UNREAD (call budget exhausted)",
-   "fromBlock": 63407112,
-   "toBlock": 66431115,
+   "fromBlock": 63514462,
+   "toBlock": 66538464,
    "days_read": 7
   },
   {
@@ -115,118 +160,18 @@
    "events": [],
    "control": 3,
    "status": "ok",
-   "fromBlock": 51236891,
-   "toBlock": 52362051,
+   "fromBlock": 51276877,
+   "toBlock": 52401989,
    "days_read": 7
   },
   {
    "ecosystem": "plasma",
    "safes": 11,
-   "events": [
-    {
-     "name": "AddedOwner",
-     "value": "0x3103\u20264256",
-     "block": 38904607,
-     "tx": "6be30ec99a6a07f1ab90e597b1ee88f5c4a06cb15dc80153f6f370eebeb290c0",
-     "safe": "0xfD30738fcB5eb5Ba418a84e672007912F991E539",
-     "groups": [
-      "euler"
-     ],
-     "timestamp": 1795880243
-    },
-    {
-     "name": "AddedOwner",
-     "value": "0x754c\u2026C802",
-     "block": 38904607,
-     "tx": "6be30ec99a6a07f1ab90e597b1ee88f5c4a06cb15dc80153f6f370eebeb290c0",
-     "safe": "0xfD30738fcB5eb5Ba418a84e672007912F991E539",
-     "groups": [
-      "euler"
-     ],
-     "timestamp": 1795880243
-    },
-    {
-     "name": "AddedOwner",
-     "value": "0xE8D1\u202606C5",
-     "block": 38904607,
-     "tx": "6be30ec99a6a07f1ab90e597b1ee88f5c4a06cb15dc80153f6f370eebeb290c0",
-     "safe": "0xfD30738fcB5eb5Ba418a84e672007912F991E539",
-     "groups": [
-      "euler"
-     ],
-     "timestamp": 1795880243
-    },
-    {
-     "name": "AddedOwner",
-     "value": "0x296d\u2026F926",
-     "block": 38904607,
-     "tx": "6be30ec99a6a07f1ab90e597b1ee88f5c4a06cb15dc80153f6f370eebeb290c0",
-     "safe": "0xfD30738fcB5eb5Ba418a84e672007912F991E539",
-     "groups": [
-      "euler"
-     ],
-     "timestamp": 1795880243
-    },
-    {
-     "name": "RemovedOwner",
-     "value": "0x6dfb\u2026E58e",
-     "block": 38904607,
-     "tx": "6be30ec99a6a07f1ab90e597b1ee88f5c4a06cb15dc80153f6f370eebeb290c0",
-     "safe": "0xfD30738fcB5eb5Ba418a84e672007912F991E539",
-     "groups": [
-      "euler"
-     ],
-     "timestamp": 1795880243
-    },
-    {
-     "name": "RemovedOwner",
-     "value": "0x4236\u2026eF60",
-     "block": 38904607,
-     "tx": "6be30ec99a6a07f1ab90e597b1ee88f5c4a06cb15dc80153f6f370eebeb290c0",
-     "safe": "0xfD30738fcB5eb5Ba418a84e672007912F991E539",
-     "groups": [
-      "euler"
-     ],
-     "timestamp": 1795880243
-    },
-    {
-     "name": "RemovedOwner",
-     "value": "0x91Ef\u202690dE",
-     "block": 38904607,
-     "tx": "6be30ec99a6a07f1ab90e597b1ee88f5c4a06cb15dc80153f6f370eebeb290c0",
-     "safe": "0xfD30738fcB5eb5Ba418a84e672007912F991E539",
-     "groups": [
-      "euler"
-     ],
-     "timestamp": 1795880243
-    },
-    {
-     "name": "RemovedOwner",
-     "value": "0x6901\u2026fc9a",
-     "block": 38904607,
-     "tx": "6be30ec99a6a07f1ab90e597b1ee88f5c4a06cb15dc80153f6f370eebeb290c0",
-     "safe": "0xfD30738fcB5eb5Ba418a84e672007912F991E539",
-     "groups": [
-      "euler"
-     ],
-     "timestamp": 1795880243
-    },
-    {
-     "name": "RemovedOwner",
-     "value": "0x48f4\u2026b51e",
-     "block": 38904607,
-     "tx": "6be30ec99a6a07f1ab90e597b1ee88f5c4a06cb15dc80153f6f370eebeb290c0",
-     "safe": "0xfD30738fcB5eb5Ba418a84e672007912F991E539",
-     "groups": [
-      "euler"
-     ],
-     "timestamp": 1795880243
-    }
-   ],
-   "control": 7,
+   "events": [],
+   "control": 6,
    "status": "ok",
-   "fromBlock": 38896352,
-   "toBlock": 39501117,
+   "fromBlock": 38917826,
+   "toBlock": 39522591,
    "days_read": 7
   },
   {
@@ -234,22 +179,22 @@
    "safes": 13,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 7 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 128075093,
-   "toBlock": 128161005,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 1 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 128146195,
+   "toBlock": 128232113,
    "days_read": 0.3,
-   "control_witness": 7
+   "control_witness": 1
   },
   {
    "ecosystem": "hyperliquid",
    "safes": 5,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 19 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 52826775,
-   "toBlock": 53089905,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 17 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 52848546,
+   "toBlock": 53112005,
    "days_read": 3.0,
-   "control_witness": 19
+   "control_witness": 17
   }
  ]
 }

@@ -1,24 +1,22 @@
 {
- "run_utc": "2026-12-04T19:00:48Z",
- "state": "alarm",
+ "run_utc": "2026-12-05T01:00:47Z",
+ "state": "degraded",
  "health": {
   "state": "ok",
   "reasons": []
  },
  "findings": {
-  "state": "alarm",
+  "state": "degraded",
   "reasons": [
-   "1 upgrade(s) executed on tracked contracts since the previous run",
    "2 second-opinion disagreement(s) to review",
-   "1 high alert(s) from the rules firing now (an upgrade was executed: the implementation behind this contract changed since the previous run)"
+   "4 high alert(s) from the rules firing now (a queued change against this contract is ready to execute now; the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $)"
   ]
  },
  "reasons": [
   "1 retired target(s) listed apart, not counted stale (information, no change of state; names in latest.json `retired`)",
-  "1 upgrade(s) executed on tracked contracts since the previous run",
   "2 second-opinion disagreement(s) to review",
-  "8 second-opinion disagreement(s) corroborated: the reader itself read and verified a second, weaker authority path on chain (listed in second_opinion.json under corroborated_disagreements with the facts read, recomputed at every run, not counted as a disagreement to review)",
-  "1 high alert(s) from the rules firing now (an upgrade was executed: the implementation behind this contract changed since the previous run)",
+  "9 second-opinion disagreement(s) corroborated: the reader itself read and verified a second, weaker authority path on chain (listed in second_opinion.json under corroborated_disagreements with the facts read, recomputed at every run, not counted as a disagreement to review)",
+  "4 high alert(s) from the rules firing now (a queued change against this contract is ready to execute now; the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $)",
   "method hash not in registry on 9 oracle(s): no version is shown for it (data/method_versions.json)"
  ],
  "data_location": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/",
@@ -39,19 +37,19 @@
   "second_opinion": {
    "agree": 135,
    "disagree": 2,
-   "corroborated": 8,
+   "corroborated": 9,
    "acknowledged": 0,
-   "unreadable": 41,
+   "unreadable": 40,
    "native": 17
   },
   "methodology_mixed": 0,
   "disputes_open": 0,
-  "review_items": 33
+  "review_items": 30
  },
  "what": "the run's health in one record: ok / degraded / alarm with the reasons; written by scripts/run_status.py after every Watch run",
- "main_last_commit_age_days": 1,
+ "main_last_commit_age_days": 0,
  "runs_7d": 29,
- "previous_run_utc": "2026-12-04T13:00:56Z",
+ "previous_run_utc": "2026-12-04T19:00:48Z",
  "hours_since_previous_run": 6.0,
- "run_id": "47403689610.1"
+ "run_id": "47458402473.1"
 }

@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-06T13:24:36Z",
- "run_utc": "2026-12-06T13:00:55Z",
+ "evaluated_utc": "2026-12-06T19:15:05Z",
+ "run_utc": "2026-12-06T19:00:55Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,7 +34,7 @@
    "title": "Fluid Lending",
    "score": 59,
    "delta": 0,
-   "tvl_usd": 125002877.67453186,
+   "tvl_usd": 124995985.94800977,
    "first_seen": "2026-12-05T01:14:36Z",
    "new": false,
    "evidence": [
@@ -53,23 +53,23 @@
    ],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 335499264,
-    "oracle_read_at": 1796562069,
+    "oracle_block": 335564325,
+    "oracle_read_at": 1796583662,
     "composite": 59,
     "previous_composite": 59,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin",
-     "block_start": 530790951,
-     "block_end": 530790976,
-     "read_gap_seconds": 960,
-     "since_score_push_seconds": 404094
+     "block_start": 530872259,
+     "block_end": 530872279,
+     "read_gap_seconds": 530,
+     "since_score_push_seconds": 425257
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 335499264",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 335564325",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T07:00:50Z",
+   "previous_run": "2026-12-06T13:00:55Z",
    "notified": true
   },
   {
@@ -80,29 +80,29 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 30365427.51313477,
+   "tvl_usd": 30143120.90621008,
    "first_seen": "2026-12-05T19:13:49Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71530759,
-    "oracle_read_at": 1796562317,
+    "oracle_block": 71552731,
+    "oracle_read_at": 1796583913,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1796511923,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 53177740,
-     "block_end": 53177753,
-     "read_gap_seconds": 796,
-     "since_score_push_seconds": 51190
+     "block_start": 53199239,
+     "block_end": 53199246,
+     "read_gap_seconds": 342,
+     "since_score_push_seconds": 72332
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://hyperliquid-testnet.drpc.org --block 71530759",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://hyperliquid-testnet.drpc.org --block 71552731",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T07:00:50Z",
+   "previous_run": "2026-12-06T13:00:55Z",
    "notified": true
   },
   {
@@ -113,29 +113,29 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 566760337.5243343,
+   "tvl_usd": 563692157.5013309,
    "first_seen": "2026-12-06T07:15:04Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71530759,
-    "oracle_read_at": 1796562317,
+    "oracle_block": 71552731,
+    "oracle_read_at": 1796583913,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1796511923,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 53177740,
-     "block_end": 53177753,
-     "read_gap_seconds": 803,
-     "since_score_push_seconds": 51197
+     "block_start": 53199239,
+     "block_end": 53199246,
+     "read_gap_seconds": 348,
+     "since_score_push_seconds": 72338
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://hyperliquid-testnet.drpc.org --block 71530759",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://hyperliquid-testnet.drpc.org --block 71552731",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T07:00:50Z",
+   "previous_run": "2026-12-06T13:00:55Z",
    "notified": true
   },
   {
@@ -146,7 +146,7 @@
    "title": "Fluid Lending",
    "score": 59,
    "delta": 0,
-   "tvl_usd": 20876251.04795368,
+   "tvl_usd": 20751525.657947663,
    "first_seen": "2026-12-05T01:14:36Z",
    "new": false,
    "evidence": [
@@ -165,23 +165,23 @@
    ],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 40724404,
-    "oracle_read_at": 1796562086,
+    "oracle_block": 40745990,
+    "oracle_read_at": 1796583668,
     "composite": 59,
     "previous_composite": 59,
     "score_last_updated": 1796508592,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin",
-     "block_start": 39587481,
-     "block_end": 39587494,
-     "read_gap_seconds": 1082,
-     "since_score_push_seconds": 54576
+     "block_start": 39608618,
+     "block_end": 39608630,
+     "read_gap_seconds": 637,
+     "since_score_push_seconds": 75713
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 40724404",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 40745990",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T07:00:50Z",
+   "previous_run": "2026-12-06T13:00:55Z",
    "notified": true
   }
  ],
@@ -194,11 +194,11 @@
    "target": "0x52aa899454998be5b000ad077a46bbe360f4e497",
    "title": "Fluid Lending",
    "first_seen": "2026-12-05T01:14:36Z",
-   "last_seen": "2026-12-06T13:24:36Z",
-   "times": 40,
+   "last_seen": "2026-12-06T19:15:05Z",
+   "times": 41,
    "score": 59,
    "delta": 0,
-   "tvl_usd": 125002877.67453186
+   "tvl_usd": 124995985.94800977
   },
   {
    "key": "a queued change against this contract is ready to execute now|plasma:0x52aa899454998be5b000ad077a46bbe360f4e497",
@@ -208,11 +208,11 @@
    "target": "0x52aa899454998be5b000ad077a46bbe360f4e497",
    "title": "Fluid Lending",
    "first_seen": "2026-12-05T01:14:36Z",
-   "last_seen": "2026-12-06T13:24:36Z",
-   "times": 40,
+   "last_seen": "2026-12-06T19:15:05Z",
+   "times": 41,
    "score": 59,
    "delta": 0,
-   "tvl_usd": 20876251.04795368
+   "tvl_usd": 20751525.657947663
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
@@ -222,11 +222,11 @@
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
    "first_seen": "2026-12-05T19:13:49Z",
-   "last_seen": "2026-12-06T13:24:36Z",
-   "times": 202,
+   "last_seen": "2026-12-06T19:15:05Z",
+   "times": 203,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 30365427.51313477
+   "tvl_usd": 30143120.90621008
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
@@ -236,11 +236,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-12-06T07:15:04Z",
-   "last_seen": "2026-12-06T13:24:36Z",
-   "times": 186,
+   "last_seen": "2026-12-06T19:15:05Z",
+   "times": 187,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 566760337.5243343
+   "tvl_usd": 563692157.5013309
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|base:0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",

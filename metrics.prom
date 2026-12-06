@@ -1,6 +1,6 @@
 # HELP aro_run_timestamp_seconds UTC time of the last Watch run (Unix seconds)
 # TYPE aro_run_timestamp_seconds gauge
-aro_run_timestamp_seconds 1796497246
+aro_run_timestamp_seconds 1796518849
 # HELP aro_oracle_read 1 when the oracle was read at the last run, 0 when it was not (its targets are then unknown, not zero)
 # TYPE aro_oracle_read gauge
 aro_oracle_read{oracle="Robinhood Chain"} 1
@@ -54,14 +54,14 @@ aro_signed 1
 # HELP aro_alerts_active Alerts firing now, by severity
 # TYPE aro_alerts_active gauge
 aro_alerts_active{severity="high"} 2
-aro_alerts_active{severity="medium"} 2
-aro_alerts_active{severity="info"} 142
+aro_alerts_active{severity="medium"} 1
+aro_alerts_active{severity="info"} 0
 # HELP aro_second_opinion Targets by verdict of the independent reader
 # TYPE aro_second_opinion gauge
 aro_second_opinion{result="agree"} 135
-aro_second_opinion{result="disagree"} 3
+aro_second_opinion{result="disagree"} 2
 aro_second_opinion{result="corroborated"} 9
-aro_second_opinion{result="unreadable"} 39
+aro_second_opinion{result="unreadable"} 40
 aro_second_opinion{result="native"} 17
 # HELP aro_contracts_paused Tracked contracts that answer paused() true now
 # TYPE aro_contracts_paused gauge
@@ -101,8 +101,8 @@ aro_target_score{chain="base-sepolia",target="0x498581ff718922c3f8e6a244956af099
 aro_target_score{chain="base-sepolia",target="0xfbb21d0380bee3312b33c4353c8936a0f13ef26c"} 71
 aro_target_score{chain="base-sepolia",target="0xee8f4ec5672f09119b96ab6fb59c27e1b7e44b61"} 60
 aro_target_score{chain="base-sepolia",target="0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a"} 65
-aro_target_score{chain="base-sepolia",target="0xbeef010f9cb27031ad51e3333f9af9c6b1228183"} 73
-aro_target_score{chain="base-sepolia",target="0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a"} 73
+aro_target_score{chain="base-sepolia",target="0xbeef010f9cb27031ad51e3333f9af9c6b1228183"} 72
+aro_target_score{chain="base-sepolia",target="0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a"} 72
 aro_target_score{chain="ethereum-l1-sepolia",target="0x1f98431c8ad98523631ae4a59f267346ea31f984"} 85
 aro_target_score{chain="ethereum-l1-sepolia",target="0x2f39d218133afab8f2b819b1066c7e434ad94e9e"} 78
 aro_target_score{chain="ethereum-l1-sepolia",target="0xbe286431454714f511008713973d3b053a2d38f3"} 81
@@ -171,8 +171,8 @@ aro_target_score{chain="plasma",target="0x6c50b8ca8eeaa1c75dee5b5ea79772acabc92f
 aro_target_score{chain="plasma",target="0x061d8e131f26512348ee5fa42e2df1ba9d6505e9"} 71
 aro_target_score{chain="plasma",target="0x888888888889758f76e7103c6cbf23abbf58f946"} 43
 aro_target_score{chain="plasma",target="0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"} 57
-aro_target_score{chain="plasma",target="0x42388213c6f56d7e1477632b58ae6bba9adeeea3"} 72
-aro_target_score{chain="plasma",target="0x9b3ceb22cab2f1b9ace4cd3132c8a123552eda2c"} 68
+aro_target_score{chain="plasma",target="0x42388213c6f56d7e1477632b58ae6bba9adeeea3"} 71
+aro_target_score{chain="plasma",target="0x9b3ceb22cab2f1b9ace4cd3132c8a123552eda2c"} 66
 aro_target_score{chain="plasma",target="0x52aa899454998be5b000ad077a46bbe360f4e497"} 59
 aro_target_score{chain="plasma",target="0xa9c251f8304b1b3fc2b9e8fcae78d94eff82ac66"} 30
 aro_target_score{chain="plasma",target="0x6695c0f8706c5ace3bdf8995073179cca47926dc"} 43

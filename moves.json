@@ -1,9 +1,105 @@
 {
- "generated_utc": "2026-12-05T19:13:50Z",
+ "generated_utc": "2026-12-06T01:13:58Z",
  "compared": 203,
- "new_this_run": 0,
+ "new_this_run": 4,
  "first_seen_oracles": [],
  "moves": [
+  {
+   "run_utc": "2026-12-06T01:13:58Z",
+   "oracle": "base-sepolia",
+   "target": "0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
+   "composite": [
+    73,
+    72
+   ],
+   "methodology_changed": true,
+   "axes": [
+    {
+     "axis": "multisigScore",
+     "label": "multisig",
+     "from": 75,
+     "to": 70,
+     "why": "fewer signatures are now required (75 \u2192 70)"
+    }
+   ],
+   "block": 67984949,
+   "lastUpdated": [
+    1795727477,
+    1796505202
+   ]
+  },
+  {
+   "run_utc": "2026-12-06T01:13:58Z",
+   "oracle": "base-sepolia",
+   "target": "0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a",
+   "composite": [
+    73,
+    72
+   ],
+   "methodology_changed": true,
+   "axes": [
+    {
+     "axis": "multisigScore",
+     "label": "multisig",
+     "from": 75,
+     "to": 70,
+     "why": "fewer signatures are now required (75 \u2192 70)"
+    }
+   ],
+   "block": 67984949,
+   "lastUpdated": [
+    1795727477,
+    1796505202
+   ]
+  },
+  {
+   "run_utc": "2026-12-06T01:13:58Z",
+   "oracle": "plasma",
+   "target": "0x42388213c6f56d7e1477632b58ae6bba9adeeea3",
+   "composite": [
+    72,
+    71
+   ],
+   "methodology_changed": true,
+   "axes": [
+    {
+     "axis": "multisigScore",
+     "label": "multisig",
+     "from": 80,
+     "to": 75,
+     "why": "fewer signatures are now required (80 \u2192 75)"
+    }
+   ],
+   "block": 40681187,
+   "lastUpdated": [
+    1795729520,
+    1796508592
+   ]
+  },
+  {
+   "run_utc": "2026-12-06T01:13:58Z",
+   "oracle": "plasma",
+   "target": "0x9b3ceb22cab2f1b9ace4cd3132c8a123552eda2c",
+   "composite": [
+    68,
+    66
+   ],
+   "methodology_changed": true,
+   "axes": [
+    {
+     "axis": "multisigScore",
+     "label": "multisig",
+     "from": 80,
+     "to": 75,
+     "why": "fewer signatures are now required (80 \u2192 75)"
+    }
+   ],
+   "block": 40681187,
+   "lastUpdated": [
+    1795729520,
+    1796508592
+   ]
+  },
   {
    "run_utc": "2026-12-02T01:16:29Z",
    "oracle": "arbitrum-sepolia",

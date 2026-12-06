@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T19:13:49Z",
+ "generated_utc": "2026-12-06T01:13:57Z",
  "method_version": null,
  "method_version_date": null,
  "registry_read": true,
@@ -12,7 +12,7 @@
    "targets": 13
   },
   {
-   "hash": "0x29c16f8b8a50675ab0a2db33da37318501f187dfb47ecd7a234ab99325337aeb",
+   "hash": "0x492c8185179165e85f545b7d9ff1f39e2703b2c32983f676e837273e91176796",
    "oracles": [
     "base-sepolia"
    ],
@@ -26,7 +26,7 @@
    "targets": 38
   },
   {
-   "hash": "0x77dbff9bd0f8ce1667eea881c957c50cb10c1ab0c327b3c01dafdceab072d2e5",
+   "hash": "0xb8401adc8c642cb62371ebc1ad95654fbeda7ad4d1e75eaf8e7809c732c60a4c",
    "oracles": [
     "hyperliquid-hyperevm"
    ],
@@ -40,28 +40,28 @@
    "targets": 9
   },
   {
-   "hash": "0xf27a659843a050505470fa84a74a26259ba3121376374849f6ce8f0c256d4674",
+   "hash": "0xd2e98bc2588d3e49eb3c16c617bb5c1a403af32b24e02a1a0675367768e05712",
    "oracles": [
     "plasma"
    ],
    "targets": 9
   },
   {
-   "hash": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+   "hash": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef",
    "oracles": [
     "robinhood-chain"
    ],
    "targets": 63
   },
   {
-   "hash": "0x4d58f4b97b8c2af2fe9eecbe0ba35a145f8797ac9f6abf35575a91d5a068323c",
+   "hash": "0x4b7b0c3627dd7e988d07b14a18035448a428951c8e1fb4f45b2b71fc27597d1e",
    "oracles": [
     "solana-devnet"
    ],
    "targets": 26
   },
   {
-   "hash": "0x5cbccaf3907d7079d46f67530479255c3f9f13aa59d1ef6aba9420b674ffd55b",
+   "hash": "0x9eeaa66f31d55588b002608912aaaf262135dcfcea7feb494e3ceca8f31cb893",
    "oracles": [
     "tempo-moderato"
    ],
@@ -77,7 +77,7 @@
    "method_version": null,
    "method_version_date": null
   },
-  "0x29c16f8b8a50675ab0a2db33da37318501f187dfb47ecd7a234ab99325337aeb": {
+  "0x492c8185179165e85f545b7d9ff1f39e2703b2c32983f676e837273e91176796": {
    "oracles": {
     "base-sepolia": 13
    },
@@ -93,7 +93,7 @@
    "method_version": null,
    "method_version_date": null
   },
-  "0x77dbff9bd0f8ce1667eea881c957c50cb10c1ab0c327b3c01dafdceab072d2e5": {
+  "0xb8401adc8c642cb62371ebc1ad95654fbeda7ad4d1e75eaf8e7809c732c60a4c": {
    "oracles": {
     "hyperliquid-hyperevm": 16
    },
@@ -109,7 +109,7 @@
    "method_version": null,
    "method_version_date": null
   },
-  "0xf27a659843a050505470fa84a74a26259ba3121376374849f6ce8f0c256d4674": {
+  "0xd2e98bc2588d3e49eb3c16c617bb5c1a403af32b24e02a1a0675367768e05712": {
    "oracles": {
     "plasma": 9
    },
@@ -117,7 +117,7 @@
    "method_version": null,
    "method_version_date": null
   },
-  "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5": {
+  "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef": {
    "oracles": {
     "robinhood-chain": 63
    },
@@ -125,7 +125,7 @@
    "method_version": null,
    "method_version_date": null
   },
-  "0x4d58f4b97b8c2af2fe9eecbe0ba35a145f8797ac9f6abf35575a91d5a068323c": {
+  "0x4b7b0c3627dd7e988d07b14a18035448a428951c8e1fb4f45b2b71fc27597d1e": {
    "oracles": {
     "solana-devnet": 26
    },
@@ -133,7 +133,7 @@
    "method_version": null,
    "method_version_date": null
   },
-  "0x5cbccaf3907d7079d46f67530479255c3f9f13aa59d1ef6aba9420b674ffd55b": {
+  "0x9eeaa66f31d55588b002608912aaaf262135dcfcea7feb494e3ceca8f31cb893": {
    "oracles": {
     "tempo-moderato": 15
    },
@@ -143,7 +143,62 @@
   }
  },
  "mixed": [],
- "changes": [],
+ "changes": [
+  {
+   "oracle": "base-sepolia",
+   "name": "Base (Sepolia)",
+   "chain": "base",
+   "from": "0x29c16f8b8a50675ab0a2db33da37318501f187dfb47ecd7a234ab99325337aeb",
+   "to": "0x492c8185179165e85f545b7d9ff1f39e2703b2c32983f676e837273e91176796",
+   "targets": 13,
+   "run_utc": "2026-12-06T01:13:57Z"
+  },
+  {
+   "oracle": "hyperliquid-hyperevm",
+   "name": "Hyperliquid (HyperEVM)",
+   "chain": "hyperliquid",
+   "from": "0x77dbff9bd0f8ce1667eea881c957c50cb10c1ab0c327b3c01dafdceab072d2e5",
+   "to": "0xb8401adc8c642cb62371ebc1ad95654fbeda7ad4d1e75eaf8e7809c732c60a4c",
+   "targets": 16,
+   "run_utc": "2026-12-06T01:13:57Z"
+  },
+  {
+   "oracle": "plasma",
+   "name": "Plasma",
+   "chain": "plasma",
+   "from": "0xf27a659843a050505470fa84a74a26259ba3121376374849f6ce8f0c256d4674",
+   "to": "0xd2e98bc2588d3e49eb3c16c617bb5c1a403af32b24e02a1a0675367768e05712",
+   "targets": 9,
+   "run_utc": "2026-12-06T01:13:57Z"
+  },
+  {
+   "oracle": "robinhood-chain",
+   "name": "Robinhood Chain",
+   "chain": "robinhood",
+   "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+   "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef",
+   "targets": 63,
+   "run_utc": "2026-12-06T01:13:57Z"
+  },
+  {
+   "oracle": "solana-devnet",
+   "name": "Solana (Devnet)",
+   "chain": "solana",
+   "from": "0x4d58f4b97b8c2af2fe9eecbe0ba35a145f8797ac9f6abf35575a91d5a068323c",
+   "to": "0x4b7b0c3627dd7e988d07b14a18035448a428951c8e1fb4f45b2b71fc27597d1e",
+   "targets": 26,
+   "run_utc": "2026-12-06T01:13:57Z"
+  },
+  {
+   "oracle": "tempo-moderato",
+   "name": "Tempo (Moderato)",
+   "chain": "tempo",
+   "from": "0x5cbccaf3907d7079d46f67530479255c3f9f13aa59d1ef6aba9420b674ffd55b",
+   "to": "0x9eeaa66f31d55588b002608912aaaf262135dcfcea7feb494e3ceca8f31cb893",
+   "targets": 15,
+   "run_utc": "2026-12-06T01:13:57Z"
+  }
+ ],
  "retired": [
   {
    "oracle": "ethereum-l1-sepolia",

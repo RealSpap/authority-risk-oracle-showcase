@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-07T01:16:22Z",
- "run_utc": "2026-12-07T01:00:46Z",
+ "evaluated_utc": "2026-12-07T07:14:09Z",
+ "run_utc": "2026-12-07T07:00:51Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,7 +34,7 @@
    "title": "Fluid Lending",
    "score": 59,
    "delta": 0,
-   "tvl_usd": 125570770.4692433,
+   "tvl_usd": 125496066.38553473,
    "first_seen": "2026-12-05T01:14:36Z",
    "new": false,
    "evidence": [
@@ -53,23 +53,23 @@
    ],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 335625299,
-    "oracle_read_at": 1796605255,
+    "oracle_block": 335693016,
+    "oracle_read_at": 1796626861,
     "composite": 59,
     "previous_composite": 59,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin",
-     "block_start": 530949038,
-     "block_end": 530949061,
-     "read_gap_seconds": 553,
-     "since_score_push_seconds": 446873
+     "block_start": 531030052,
+     "block_end": 531030073,
+     "read_gap_seconds": 406,
+     "since_score_push_seconds": 468332
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 335625299",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 335693016",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": true
   },
   {
@@ -80,29 +80,29 @@
    "title": "Uniswap V3",
    "score": 85,
    "delta": 0,
-   "tvl_usd": 581002104.8457968,
+   "tvl_usd": 582059518.9037262,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 85,
     "previous_composite": 85,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "contract",
      "path": "owner() -> owner() of the holder (timelock 172800s)",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 613,
-     "since_score_push_seconds": 618857
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 460,
+     "since_score_push_seconds": 640312
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x1f98431c8ad98523631ae4a59f267346ea31f984 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x1f98431c8ad98523631ae4a59f267346ea31f984 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -113,29 +113,29 @@
    "title": "Aave V3",
    "score": 78,
    "delta": 0,
-   "tvl_usd": 10686396137.863981,
+   "tvl_usd": 10978105252.208984,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 78,
     "previous_composite": 78,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "contract",
      "path": "owner() -> owner() of the holder (contract)",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 613,
-     "since_score_push_seconds": 618857
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 460,
+     "since_score_push_seconds": 640312
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x2f39d218133afab8f2b819b1066c7e434ad94e9e --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x2f39d218133afab8f2b819b1066c7e434ad94e9e --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -146,29 +146,29 @@
    "title": "Sky Lending",
    "score": 81,
    "delta": 0,
-   "tvl_usd": 3819987288.3372073,
+   "tvl_usd": 3856217259.016445,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 81,
     "previous_composite": 81,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "contract",
      "path": "authority() (AccessManaged: the AccessManager holds every role)",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 613,
-     "since_score_push_seconds": 618857
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 460,
+     "since_score_push_seconds": 640312
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbe286431454714f511008713973d3b053a2d38f3 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbe286431454714f511008713973d3b053a2d38f3 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -179,29 +179,29 @@
    "title": "Ethena USDtb",
    "score": 2,
    "delta": 0,
-   "tvl_usd": 317908681.7268626,
+   "tvl_usd": 317952503.31967187,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 2,
     "previous_composite": 2,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "eoa",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 614,
-     "since_score_push_seconds": 618858
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 460,
+     "since_score_push_seconds": 640312
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xc139190f447e929f090edeb554d95abb8b18ac1c --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xc139190f447e929f090edeb554d95abb8b18ac1c --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -212,29 +212,29 @@
    "title": "Ethena USDtb",
    "score": 73,
    "delta": 0,
-   "tvl_usd": 317908681.7268626,
+   "tvl_usd": 317952503.31967187,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 73,
     "previous_composite": 73,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "timelock",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 614,
-     "since_score_push_seconds": 618858
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 460,
+     "since_score_push_seconds": 640312
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x73e35c5c35a274e34ade6eb13cc7f62aee323728 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x73e35c5c35a274e34ade6eb13cc7f62aee323728 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -245,29 +245,29 @@
    "title": "Ethena USDe",
    "score": 57,
    "delta": 0,
-   "tvl_usd": 4619764020.537674,
+   "tvl_usd": 4618883448.441526,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 57,
     "previous_composite": 57,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "timelock",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 614,
-     "since_score_push_seconds": 618858
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 460,
+     "since_score_push_seconds": 640312
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -278,29 +278,29 @@
    "title": "Ethena USDe",
    "score": 57,
    "delta": 0,
-   "tvl_usd": 4619764020.537674,
+   "tvl_usd": 4618883448.441526,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 57,
     "previous_composite": 57,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "timelock",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 614,
-     "since_score_push_seconds": 618858
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 460,
+     "since_score_push_seconds": 640312
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x211cc4dd073734da055fbf44a2b4667d5e5fe5d2 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x211cc4dd073734da055fbf44a2b4667d5e5fe5d2 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -311,29 +311,29 @@
    "title": "Ethena USDe",
    "score": 57,
    "delta": 0,
-   "tvl_usd": 4619764020.537674,
+   "tvl_usd": 4618883448.441526,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 57,
     "previous_composite": 57,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "timelock",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 614,
-     "since_score_push_seconds": 618858
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 460,
+     "since_score_push_seconds": 640312
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x58538e6a46e07434d7e7375bc268d3cb839c0133 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x58538e6a46e07434d7e7375bc268d3cb839c0133 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -344,29 +344,29 @@
    "title": "Compound V3",
    "score": 79,
    "delta": 0,
-   "tvl_usd": 877399188.3246034,
+   "tvl_usd": 895129309.1928821,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 79,
     "previous_composite": 79,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 614,
-     "since_score_push_seconds": 618858
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 460,
+     "since_score_push_seconds": 640312
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xc3d688b66703497daa19211eedff47f25384cdc3 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xc3d688b66703497daa19211eedff47f25384cdc3 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -377,29 +377,29 @@
    "title": "SparkLend",
    "score": 78,
    "delta": 0,
-   "tvl_usd": 2617486695.065214,
+   "tvl_usd": 2707219291.272391,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 78,
     "previous_composite": 78,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "contract",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 614,
-     "since_score_push_seconds": 618858
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 460,
+     "since_score_push_seconds": 640312
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x02c3ea4e34c0cbd694d2adfa2c690eecbc1793ee --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x02c3ea4e34c0cbd694d2adfa2c690eecbc1793ee --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -412,27 +412,27 @@
    "delta": 0,
    "tvl_usd": 567502205.7999115,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 85,
     "previous_composite": 85,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "timelock",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 614,
-     "since_score_push_seconds": 618858
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 460,
+     "since_score_push_seconds": 640312
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x000000000004444c5dc75cb358380d2e3de08a90 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x000000000004444c5dc75cb358380d2e3de08a90 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -443,29 +443,29 @@
    "title": "Morpho Blue",
    "score": 56,
    "delta": 0,
-   "tvl_usd": 3636984397.5199027,
+   "tvl_usd": 3689232764.9724474,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 56,
     "previous_composite": 56,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 614,
-     "since_score_push_seconds": 618858
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 460,
+     "since_score_push_seconds": 640312
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -476,29 +476,29 @@
    "title": "WBTC",
    "score": 52,
    "delta": 0,
-   "tvl_usd": 5462923355.617811,
+   "tvl_usd": 5597367614.02521,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 52,
     "previous_composite": 52,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "contract",
      "path": "owner() -> owner() of the holder (contract)",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 615,
-     "since_score_push_seconds": 618859
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 461,
+     "since_score_push_seconds": 640313
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x2260fac5e5542a773aa44fbcfedf7c193bc2c599 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x2260fac5e5542a773aa44fbcfedf7c193bc2c599 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -509,29 +509,29 @@
    "title": "Ethena USDe",
    "score": 73,
    "delta": 0,
-   "tvl_usd": 4619764020.537674,
+   "tvl_usd": 4618883448.441526,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 73,
     "previous_composite": 73,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "timelock",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 615,
-     "since_score_push_seconds": 618859
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 461,
+     "since_score_push_seconds": 640313
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xe3490297a08d6fc8da46edb7b6142e4f461b62d3 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xe3490297a08d6fc8da46edb7b6142e4f461b62d3 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -544,27 +544,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 80,
     "previous_composite": 80,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 615,
-     "since_score_push_seconds": 618859
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 461,
+     "since_score_push_seconds": 640313
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xae7ab96520de3a18e5e111b5eaab095312d7fe84 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xae7ab96520de3a18e5e111b5eaab095312d7fe84 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -575,29 +575,29 @@
    "title": "EigenCloud",
    "score": 60,
    "delta": 0,
-   "tvl_usd": 3446380588.605501,
+   "tvl_usd": 3496798656.3725104,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 60,
     "previous_composite": 60,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 615,
-     "since_score_push_seconds": 618859
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 461,
+     "since_score_push_seconds": 640313
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x858646372cc42e1a627fce94aa7a7033e7cf075a --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x858646372cc42e1a627fce94aa7a7033e7cf075a --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -608,29 +608,29 @@
    "title": "Curve DEX",
    "score": 81,
    "delta": 0,
-   "tvl_usd": 841931491.8057978,
+   "tvl_usd": 851200006.2195553,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 81,
     "previous_composite": 81,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "contract",
      "path": "admin()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 616,
-     "since_score_push_seconds": 618860
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 462,
+     "since_score_push_seconds": 640314
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x6a8cbed756804b16e05e741edabd5cb544ae21bf --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x6a8cbed756804b16e05e741edabd5cb544ae21bf --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -641,29 +641,29 @@
    "title": "Rocket Pool",
    "score": 22,
    "delta": 0,
-   "tvl_usd": 685021174.9946786,
+   "tvl_usd": 708070680.2454531,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 22,
     "previous_composite": 22,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 616,
-     "since_score_push_seconds": 618860
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 462,
+     "since_score_push_seconds": 640314
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x1d8f8f00cfa6758d7be78336684788fb0ee0fa46 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x1d8f8f00cfa6758d7be78336684788fb0ee0fa46 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -676,27 +676,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 47,
     "previous_composite": 47,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "contract",
      "path": "owner() -> owner() of the holder (contract)",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 616,
-     "since_score_push_seconds": 618860
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 462,
+     "since_score_push_seconds": 640314
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x5d39e06b825c1f2b80bf2756a73e28efaa128ba0 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x5d39e06b825c1f2b80bf2756a73e28efaa128ba0 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -707,29 +707,29 @@
    "title": "Convex Finance",
    "score": 43,
    "delta": 0,
-   "tvl_usd": 315654909.73244166,
+   "tvl_usd": 318571060.4614505,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 43,
     "previous_composite": 43,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "contract",
      "path": "owner() -> owner() of the holder (contract)",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 616,
-     "since_score_push_seconds": 618860
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 462,
+     "since_score_push_seconds": 640314
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xf403c135812408bfbe8713b5a23a04b3d48aae31 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xf403c135812408bfbe8713b5a23a04b3d48aae31 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -740,29 +740,29 @@
    "title": "0x5555\u20265555",
    "score": 19,
    "delta": 0,
-   "tvl_usd": 1743704006.5701177,
+   "tvl_usd": 1752799893.3755083,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 19,
     "previous_composite": 19,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "eoa",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 616,
-     "since_score_push_seconds": 618860
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 462,
+     "since_score_push_seconds": 640314
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x55555815a5595991c3a0ff119b59aef6c8b55555 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x55555815a5595991c3a0ff119b59aef6c8b55555 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -773,29 +773,29 @@
    "title": "0x9464\u202696c1",
    "score": 2,
    "delta": 0,
-   "tvl_usd": 929584805.720731,
+   "tvl_usd": 934433907.4816874,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 2,
     "previous_composite": 2,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "eoa",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 616,
-     "since_score_push_seconds": 618860
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 462,
+     "since_score_push_seconds": 640314
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x94643e86aa5e38ddac6c7791c1297f4e40cd96c1 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x94643e86aa5e38ddac6c7791c1297f4e40cd96c1 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -806,29 +806,29 @@
    "title": "0xbeef\u2026cfba",
    "score": 73,
    "delta": 0,
-   "tvl_usd": 67941897.81088771,
+   "tvl_usd": 67970620.52013522,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 73,
     "previous_composite": 73,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 616,
-     "since_score_push_seconds": 618860
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 462,
+     "since_score_push_seconds": 640314
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbeef047a543e45807105e51a8bbefcc5950fcfba --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbeef047a543e45807105e51a8bbefcc5950fcfba --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -839,29 +839,29 @@
    "title": "0xbeef\u202664cb",
    "score": 73,
    "delta": 0,
-   "tvl_usd": 53093814.70001648,
+   "tvl_usd": 53095680.63559613,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 73,
     "previous_composite": 73,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 616,
-     "since_score_push_seconds": 618860
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 462,
+     "since_score_push_seconds": 640314
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbeef01735c132ada46aa9aa4c54623caa92a64cb --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbeef01735c132ada46aa9aa4c54623caa92a64cb --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -872,29 +872,29 @@
    "title": "0xbeef\u20260f51",
    "score": 73,
    "delta": 0,
-   "tvl_usd": 88924491.4732218,
+   "tvl_usd": 86101217.393545,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 73,
     "previous_composite": 73,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "contract",
      "path": "owner() -> owner() of the holder (safe 5-of-10)",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 618,
-     "since_score_push_seconds": 618862
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 463,
+     "since_score_push_seconds": 640315
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbeef088055857739c12cd3765f20b7679def0f51 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbeef088055857739c12cd3765f20b7679def0f51 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -905,29 +905,29 @@
    "title": "0xbeef\u2026db2f",
    "score": 73,
    "delta": 0,
-   "tvl_usd": 159446969.08363318,
+   "tvl_usd": 159217423.63998336,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 73,
     "previous_composite": 73,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "contract",
      "path": "owner() -> owner() of the holder (safe 5-of-10)",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 618,
-     "since_score_push_seconds": 618862
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 463,
+     "since_score_push_seconds": 640315
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbeef0c075da5d01112ae5cf34d257074fb5ddb2f --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbeef0c075da5d01112ae5cf34d257074fb5ddb2f --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -940,27 +940,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 100,
     "previous_composite": 100,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 618,
-     "since_score_push_seconds": 618862
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 463,
+     "since_score_push_seconds": 640315
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -973,27 +973,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 2,
     "previous_composite": 2,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "eoa",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 618,
-     "since_score_push_seconds": 618862
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 463,
+     "since_score_push_seconds": 640315
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -1006,27 +1006,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 40,
     "previous_composite": 40,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "contract",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 618,
-     "since_score_push_seconds": 618862
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 463,
+     "since_score_push_seconds": 640315
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xdac17f958d2ee523a2206206994597c13d831ec7 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xdac17f958d2ee523a2206206994597c13d831ec7 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -1039,27 +1039,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 81,
     "previous_composite": 81,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 618,
-     "since_score_push_seconds": 618862
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 463,
+     "since_score_push_seconds": 640315
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x6b175474e89094c44da98b954eedeac495271d0f --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x6b175474e89094c44da98b954eedeac495271d0f --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -1072,27 +1072,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 81,
     "previous_composite": 81,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 618,
-     "since_score_push_seconds": 618862
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 463,
+     "since_score_push_seconds": 640315
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xdc035d45d973e3ec169d2276ddab16f1e407384f --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xdc035d45d973e3ec169d2276ddab16f1e407384f --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -1105,27 +1105,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 2,
     "previous_composite": 2,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "eoa",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 618,
-     "since_score_push_seconds": 618862
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 463,
+     "since_score_push_seconds": 640315
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x6c3ea9036406852006290770bedfcaba0e23a0e8 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x6c3ea9036406852006290770bedfcaba0e23a0e8 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -1138,27 +1138,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 47,
     "previous_composite": 47,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 618,
-     "since_score_push_seconds": 618862
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 463,
+     "since_score_push_seconds": 640315
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xc5f0f7b66764f6ec8c8dff7ba683102295e16409 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xc5f0f7b66764f6ec8c8dff7ba683102295e16409 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -1171,27 +1171,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 60,
     "previous_composite": 60,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "contract",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 618,
-     "since_score_push_seconds": 618862
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 464,
+     "since_score_push_seconds": 640316
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x8315177ab297ba92a06054ce80a67ed4dbd7ed3a --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x8315177ab297ba92a06054ce80a67ed4dbd7ed3a --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -1204,27 +1204,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 43,
     "previous_composite": 43,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 618,
-     "since_score_push_seconds": 618862
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 464,
+     "since_score_push_seconds": 640316
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x888888888889758f76e7103c6cbf23abbf58f946 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x888888888889758f76e7103c6cbf23abbf58f946 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -1237,27 +1237,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 53,
     "previous_composite": 53,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 619,
-     "since_score_push_seconds": 618863
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 464,
+     "since_score_push_seconds": 640316
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x08ae3be30958cdd1847ec58fffd4c451a87fdf01 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x08ae3be30958cdd1847ec58fffd4c451a87fdf01 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -1270,27 +1270,27 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 77,
     "previous_composite": 77,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 619,
-     "since_score_push_seconds": 618863
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 464,
+     "since_score_push_seconds": 640316
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
   },
   {
@@ -1303,28 +1303,96 @@
    "delta": 0,
    "tvl_usd": null,
    "first_seen": "2026-12-07T01:16:22Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12285634,
-    "oracle_read_at": 1796605251,
+    "oracle_block": 12287223,
+    "oracle_read_at": 1796626859,
     "composite": 56,
     "previous_composite": 56,
     "score_last_updated": 1795987007,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 26574961,
-     "block_end": 26574963,
-     "read_gap_seconds": 619,
-     "since_score_push_seconds": 618863
+     "block_start": 26576743,
+     "block_end": 26576745,
+     "read_gap_seconds": 464,
+     "since_score_push_seconds": 640316
     },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x49048044d57e1c92a77f79988d21fa8faf74e97e --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12285634",
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x49048044d57e1c92a77f79988d21fa8faf74e97e --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12287223",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": false
+  },
+  {
+   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
+   "severity": "medium",
+   "chain": "Hyperliquid",
+   "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
+   "title": "Kinetiq kmHYPE",
+   "score": 4,
+   "delta": 0,
+   "tvl_usd": 30354961.804388165,
+   "first_seen": "2026-12-07T07:14:09Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 71596419,
+    "oracle_read_at": 1796626922,
+    "composite": 4,
+    "previous_composite": 4,
+    "score_last_updated": 1796511923,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "EIP-1967 admin -> ProxyAdmin owner()",
+     "block_start": 53243040,
+     "block_end": 53243064,
+     "read_gap_seconds": 429,
+     "since_score_push_seconds": 115428
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://rpc.hyperliquid-testnet.xyz/evm --block 71596419",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-07T01:00:46Z",
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
+   "severity": "medium",
+   "chain": "Hyperliquid",
+   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
+   "title": "Kinetiq kHYPE",
+   "score": 4,
+   "delta": 0,
+   "tvl_usd": 570333287.1604997,
+   "first_seen": "2026-12-07T07:14:09Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 71596419,
+    "oracle_read_at": 1796626922,
+    "composite": 4,
+    "previous_composite": 4,
+    "score_last_updated": 1796511923,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "EIP-1967 admin -> ProxyAdmin owner()",
+     "block_start": 53243040,
+     "block_end": 53243064,
+     "read_gap_seconds": 430,
+     "since_score_push_seconds": 115429
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://rpc.hyperliquid-testnet.xyz/evm --block 71596419",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-07T01:00:46Z",
+   "notified": true,
+   "delivered": []
   },
   {
    "rule": "a queued change against this contract is ready to execute now",
@@ -1334,7 +1402,7 @@
    "title": "Fluid Lending",
    "score": 59,
    "delta": 0,
-   "tvl_usd": 20740198.886141095,
+   "tvl_usd": 20756864.602065597,
    "first_seen": "2026-12-05T01:14:36Z",
    "new": false,
    "evidence": [
@@ -1353,23 +1421,23 @@
    ],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 40767588,
-    "oracle_read_at": 1796605271,
+    "oracle_block": 40789193,
+    "oracle_read_at": 1796626873,
     "composite": 59,
     "previous_composite": 59,
     "score_last_updated": 1796508592,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin",
-     "block_start": 39630268,
-     "block_end": 39630282,
-     "read_gap_seconds": 686,
-     "since_score_push_seconds": 97365
+     "block_start": 39651711,
+     "block_end": 39651724,
+     "read_gap_seconds": 524,
+     "since_score_push_seconds": 118805
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 40767588",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 40789193",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-06T19:00:55Z",
+   "previous_run": "2026-12-07T01:00:46Z",
    "notified": true
   }
  ],
@@ -1382,11 +1450,11 @@
    "target": "0x52aa899454998be5b000ad077a46bbe360f4e497",
    "title": "Fluid Lending",
    "first_seen": "2026-12-05T01:14:36Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 42,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 43,
    "score": 59,
    "delta": 0,
-   "tvl_usd": 125570770.4692433
+   "tvl_usd": 125496066.38553473
   },
   {
    "key": "a queued change against this contract is ready to execute now|plasma:0x52aa899454998be5b000ad077a46bbe360f4e497",
@@ -1396,11 +1464,11 @@
    "target": "0x52aa899454998be5b000ad077a46bbe360f4e497",
    "title": "Fluid Lending",
    "first_seen": "2026-12-05T01:14:36Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 42,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 43,
    "score": 59,
    "delta": 0,
-   "tvl_usd": 20740198.886141095
+   "tvl_usd": 20756864.602065597
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x1f98431c8ad98523631ae4a59f267346ea31f984",
@@ -1410,11 +1478,11 @@
    "target": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
    "title": "Uniswap V3",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 85,
    "delta": 0,
-   "tvl_usd": 581002104.8457968
+   "tvl_usd": 582059518.9037262
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x2f39d218133afab8f2b819b1066c7e434ad94e9e",
@@ -1424,11 +1492,11 @@
    "target": "0x2f39d218133afab8f2b819b1066c7e434ad94e9e",
    "title": "Aave V3",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 78,
    "delta": 0,
-   "tvl_usd": 10686396137.863981
+   "tvl_usd": 10978105252.208984
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0xbe286431454714f511008713973d3b053a2d38f3",
@@ -1438,11 +1506,11 @@
    "target": "0xbe286431454714f511008713973d3b053a2d38f3",
    "title": "Sky Lending",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 81,
    "delta": 0,
-   "tvl_usd": 3819987288.3372073
+   "tvl_usd": 3856217259.016445
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0xc139190f447e929f090edeb554d95abb8b18ac1c",
@@ -1452,11 +1520,11 @@
    "target": "0xc139190f447e929f090edeb554d95abb8b18ac1c",
    "title": "Ethena USDtb",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 2,
    "delta": 0,
-   "tvl_usd": 317908681.7268626
+   "tvl_usd": 317952503.31967187
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x73e35c5c35a274e34ade6eb13cc7f62aee323728",
@@ -1466,11 +1534,11 @@
    "target": "0x73e35c5c35a274e34ade6eb13cc7f62aee323728",
    "title": "Ethena USDtb",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 73,
    "delta": 0,
-   "tvl_usd": 317908681.7268626
+   "tvl_usd": 317952503.31967187
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
@@ -1480,11 +1548,11 @@
    "target": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
    "title": "Ethena USDe",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 57,
    "delta": 0,
-   "tvl_usd": 4619764020.537674
+   "tvl_usd": 4618883448.441526
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x211cc4dd073734da055fbf44a2b4667d5e5fe5d2",
@@ -1494,11 +1562,11 @@
    "target": "0x211cc4dd073734da055fbf44a2b4667d5e5fe5d2",
    "title": "Ethena USDe",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 57,
    "delta": 0,
-   "tvl_usd": 4619764020.537674
+   "tvl_usd": 4618883448.441526
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x58538e6a46e07434d7e7375bc268d3cb839c0133",
@@ -1508,11 +1576,11 @@
    "target": "0x58538e6a46e07434d7e7375bc268d3cb839c0133",
    "title": "Ethena USDe",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 57,
    "delta": 0,
-   "tvl_usd": 4619764020.537674
+   "tvl_usd": 4618883448.441526
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0xc3d688b66703497daa19211eedff47f25384cdc3",
@@ -1522,11 +1590,11 @@
    "target": "0xc3d688b66703497daa19211eedff47f25384cdc3",
    "title": "Compound V3",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 79,
    "delta": 0,
-   "tvl_usd": 877399188.3246034
+   "tvl_usd": 895129309.1928821
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x02c3ea4e34c0cbd694d2adfa2c690eecbc1793ee",
@@ -1536,11 +1604,11 @@
    "target": "0x02c3ea4e34c0cbd694d2adfa2c690eecbc1793ee",
    "title": "SparkLend",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 78,
    "delta": 0,
-   "tvl_usd": 2617486695.065214
+   "tvl_usd": 2707219291.272391
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x000000000004444c5dc75cb358380d2e3de08a90",
@@ -1550,8 +1618,8 @@
    "target": "0x000000000004444c5dc75cb358380d2e3de08a90",
    "title": "Uniswap V4",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 85,
    "delta": 0,
    "tvl_usd": 567502205.7999115
@@ -1564,11 +1632,11 @@
    "target": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
    "title": "Morpho Blue",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 56,
    "delta": 0,
-   "tvl_usd": 3636984397.5199027
+   "tvl_usd": 3689232764.9724474
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
@@ -1578,11 +1646,11 @@
    "target": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
    "title": "WBTC",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 52,
    "delta": 0,
-   "tvl_usd": 5462923355.617811
+   "tvl_usd": 5597367614.02521
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0xe3490297a08d6fc8da46edb7b6142e4f461b62d3",
@@ -1592,11 +1660,11 @@
    "target": "0xe3490297a08d6fc8da46edb7b6142e4f461b62d3",
    "title": "Ethena USDe",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 73,
    "delta": 0,
-   "tvl_usd": 4619764020.537674
+   "tvl_usd": 4618883448.441526
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
@@ -1606,8 +1674,8 @@
    "target": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
    "title": "Lido",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 80,
    "delta": 0,
    "tvl_usd": null
@@ -1620,11 +1688,11 @@
    "target": "0x858646372cc42e1a627fce94aa7a7033e7cf075a",
    "title": "EigenCloud",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 60,
    "delta": 0,
-   "tvl_usd": 3446380588.605501
+   "tvl_usd": 3496798656.3725104
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x6a8cbed756804b16e05e741edabd5cb544ae21bf",
@@ -1634,11 +1702,11 @@
    "target": "0x6a8cbed756804b16e05e741edabd5cb544ae21bf",
    "title": "Curve DEX",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 81,
    "delta": 0,
-   "tvl_usd": 841931491.8057978
+   "tvl_usd": 851200006.2195553
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x1d8f8f00cfa6758d7be78336684788fb0ee0fa46",
@@ -1648,11 +1716,11 @@
    "target": "0x1d8f8f00cfa6758d7be78336684788fb0ee0fa46",
    "title": "Rocket Pool",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 22,
    "delta": 0,
-   "tvl_usd": 685021174.9946786
+   "tvl_usd": 708070680.2454531
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x5d39e06b825c1f2b80bf2756a73e28efaa128ba0",
@@ -1662,8 +1730,8 @@
    "target": "0x5d39e06b825c1f2b80bf2756a73e28efaa128ba0",
    "title": "0x5d39\u20268ba0",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 47,
    "delta": 0,
    "tvl_usd": null
@@ -1676,11 +1744,11 @@
    "target": "0xf403c135812408bfbe8713b5a23a04b3d48aae31",
    "title": "Convex Finance",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 43,
    "delta": 0,
-   "tvl_usd": 315654909.73244166
+   "tvl_usd": 318571060.4614505
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x55555815a5595991c3a0ff119b59aef6c8b55555",
@@ -1690,11 +1758,11 @@
    "target": "0x55555815a5595991c3a0ff119b59aef6c8b55555",
    "title": "0x5555\u20265555",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 19,
    "delta": 0,
-   "tvl_usd": 1743704006.5701177
+   "tvl_usd": 1752799893.3755083
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x94643e86aa5e38ddac6c7791c1297f4e40cd96c1",
@@ -1704,11 +1772,11 @@
    "target": "0x94643e86aa5e38ddac6c7791c1297f4e40cd96c1",
    "title": "0x9464\u202696c1",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 2,
    "delta": 0,
-   "tvl_usd": 929584805.720731
+   "tvl_usd": 934433907.4816874
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0xbeef047a543e45807105e51a8bbefcc5950fcfba",
@@ -1718,11 +1786,11 @@
    "target": "0xbeef047a543e45807105e51a8bbefcc5950fcfba",
    "title": "0xbeef\u2026cfba",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 73,
    "delta": 0,
-   "tvl_usd": 67941897.81088771
+   "tvl_usd": 67970620.52013522
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0xbeef01735c132ada46aa9aa4c54623caa92a64cb",
@@ -1732,11 +1800,11 @@
    "target": "0xbeef01735c132ada46aa9aa4c54623caa92a64cb",
    "title": "0xbeef\u202664cb",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 73,
    "delta": 0,
-   "tvl_usd": 53093814.70001648
+   "tvl_usd": 53095680.63559613
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0xbeef088055857739c12cd3765f20b7679def0f51",
@@ -1746,11 +1814,11 @@
    "target": "0xbeef088055857739c12cd3765f20b7679def0f51",
    "title": "0xbeef\u20260f51",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 73,
    "delta": 0,
-   "tvl_usd": 88924491.4732218
+   "tvl_usd": 86101217.393545
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0xbeef0c075da5d01112ae5cf34d257074fb5ddb2f",
@@ -1760,11 +1828,11 @@
    "target": "0xbeef0c075da5d01112ae5cf34d257074fb5ddb2f",
    "title": "0xbeef\u2026db2f",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 73,
    "delta": 0,
-   "tvl_usd": 159446969.08363318
+   "tvl_usd": 159217423.63998336
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
@@ -1774,8 +1842,8 @@
    "target": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
    "title": "0xc02a\u20266cc2",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 100,
    "delta": 0,
    "tvl_usd": null
@@ -1788,8 +1856,8 @@
    "target": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
    "title": "0xa0b8\u2026eb48",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 2,
    "delta": 0,
    "tvl_usd": null
@@ -1802,8 +1870,8 @@
    "target": "0xdac17f958d2ee523a2206206994597c13d831ec7",
    "title": "0xdac1\u20261ec7",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 40,
    "delta": 0,
    "tvl_usd": null
@@ -1816,8 +1884,8 @@
    "target": "0x6b175474e89094c44da98b954eedeac495271d0f",
    "title": "0x6b17\u20261d0f",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 81,
    "delta": 0,
    "tvl_usd": null
@@ -1830,8 +1898,8 @@
    "target": "0xdc035d45d973e3ec169d2276ddab16f1e407384f",
    "title": "0xdc03\u2026384f",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 81,
    "delta": 0,
    "tvl_usd": null
@@ -1844,8 +1912,8 @@
    "target": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
    "title": "0x6c3e\u2026a0e8",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 2,
    "delta": 0,
    "tvl_usd": null
@@ -1858,8 +1926,8 @@
    "target": "0xc5f0f7b66764f6ec8c8dff7ba683102295e16409",
    "title": "0xc5f0\u20266409",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 47,
    "delta": 0,
    "tvl_usd": null
@@ -1872,8 +1940,8 @@
    "target": "0x8315177ab297ba92a06054ce80a67ed4dbd7ed3a",
    "title": "0x8315\u2026ed3a",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 60,
    "delta": 0,
    "tvl_usd": null
@@ -1886,8 +1954,8 @@
    "target": "0x888888888889758f76e7103c6cbf23abbf58f946",
    "title": "0x8888\u2026f946",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 43,
    "delta": 0,
    "tvl_usd": null
@@ -1900,8 +1968,8 @@
    "target": "0x08ae3be30958cdd1847ec58fffd4c451a87fdf01",
    "title": "0x08ae\u2026df01",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 53,
    "delta": 0,
    "tvl_usd": null
@@ -1914,8 +1982,8 @@
    "target": "0x52aa899454998be5b000ad077a46bbe360f4e497",
    "title": "0x52aa\u2026e497",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 77,
    "delta": 0,
    "tvl_usd": null
@@ -1928,8 +1996,8 @@
    "target": "0x49048044d57e1c92a77f79988d21fa8faf74e97e",
    "title": "0x4904\u2026e97e",
    "first_seen": "2026-12-07T01:16:22Z",
-   "last_seen": "2026-12-07T01:16:22Z",
-   "times": 25,
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 26,
    "score": 56,
    "delta": 0,
    "tvl_usd": null
@@ -1941,12 +2009,12 @@
    "chain": "Hyperliquid",
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
-   "first_seen": "2026-12-05T19:13:49Z",
-   "last_seen": "2026-12-06T19:15:05Z",
-   "times": 203,
+   "first_seen": "2026-12-07T07:14:09Z",
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 204,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 30143120.90621008
+   "tvl_usd": 30354961.804388165
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
@@ -1955,12 +2023,12 @@
    "chain": "Hyperliquid",
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
-   "first_seen": "2026-12-06T07:15:04Z",
-   "last_seen": "2026-12-06T19:15:05Z",
-   "times": 187,
+   "first_seen": "2026-12-07T07:14:09Z",
+   "last_seen": "2026-12-07T07:14:09Z",
+   "times": 188,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 563692157.5013309
+   "tvl_usd": 570333287.1604997
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|base:0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",

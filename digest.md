@@ -69,7 +69,7 @@
 - **executable or waiting** arbitrum timelock 0x5f5e…df0f, found by the independent reader (1 tracked contract): 0xd85E038593d7A098614721EaE955EC2022B9B91B updatePnlHandler(address) ready at 2026-12-12 18:04Z (waiting)
 - **executable or waiting** ethereum-l1 timelock 0x2386…1f4c, found by the independent reader (1 tracked contract): 0x2386DC45AdDed673317eF068992F19421B481F4c fulfillBasicOrder_efficient_6GL6yc((address,uint256,uint256,address,address,address,uint256,uint256,uint8,uint256,uint256,bytes32,uint256,bytes32,bytes32,uint256,(uint256,address)[],bytes)) ready at 2026-12-04 22:56Z (ready)
 - **executable or waiting** plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract): 0x52Aa899454998Be5b000Ad077a46Bbe360F4e497 removeImplementation(address) ready at 2026-12-04 22:59Z (ready)
-- cleared, queued 2026-11-22: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x87E765B0f76F9071B7Ff8bCa2A1EB8338AcD14C3 updateAuth(address,uint256)
+- cleared, queued 2026-11-22: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x87E7…14C3 updateAuth(address,uint256)
 - cleared, queued 2026-11-23: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x52Aa899454998Be5b000Ad077a46Bbe360F4e497 collectRevenue(address[])
 - cleared, queued 2026-11-24: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x643E32D5a39C1B0a483BCF2C5c2c55C4b982ac06 upgradeTo(address)
 - cleared, queued 2026-11-26: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x51918Bd79C6E5E460783E229Ec018602dAa5Be16 updateRole(address,uint256)
@@ -88,20 +88,12 @@
 - 16 target(s) added since that snapshot are not fingerprinted yet (informational)
 
 ## Solana Squads v4 multisigs (members, threshold, time lock)
-- [CHANGED] 2yMoQqQrtbhq3nQ3wFoQQawWS65qcqUXcwHEYha4rshW (UPGRADE_MS): member added 3jmn…Qcbe (permissions 7); member added Ghsu…Z9Ak (permissions 7); member added HD9L…Kuc8 (permissions 7); member removed 5sFJ…Pwby; member removed 6W6q…VHWz; member removed 7zc8…g6iw
-- [CHANGED] 51smH7pBDKJDgmVnVks3gMWaPQFfmQ5s4Fc223yHcjuH (EXPONENT_MS): time lock (s) 14400 -> 36000
 - [CHANGED] 5JZFPx6Qkg9PAgYMn9wHWirsiEQBfeJuE667MWeRBLPN (REWARD_SUPER_MS): member added 86mC…iMLg (permissions 6); member added CjEM…LZKY (permissions 7); member added FbcW…vHW7 (permissions 7); member removed 6Li1…ueL9; member removed BWyV…1w9C
 - [CHANGED] 5Y93cxqp8rGtjDhxGkehewfhFdxLkrCfPDWookCGeASF (JL_ADMIN_MS, ADMIN_MS): member removed 4Sqa…4Jqp; threshold 5 -> 4
 - [CHANGED] 74QKjjvoSrq2cGqFzzQNN8ox3gomYS1mBwcLsbiYaH8j (ADMIN_MS): member added 6vRh…apm9 (permissions 7); member removed 3Cxn…MEMB; member removed FwZd…YJCX
-- [CHANGED] 7FCPipJWVbPbdHymVt1gJYwKciakkJz5GahdQySemvHk (UPGRADE_MS): member added 6vRh…apm9 (permissions 7); member removed 3Cxn…MEMB; member removed FwZd…YJCX
 - [CHANGED] 7VVPGwvWh37LyhL1tVm6pGUzm3S1u6p17H6ttT9ZEFex (DELEGATE_MS): member added DAk1…KiMf (permissions 7)
-- [CHANGED] 7qipzLR9j1JcvdxE1XJEFgvoyFmgBpgw5hMdHBMPcJtM (DRIFT_MS): member removed 3mpT…qAfS
 - [CHANGED] 8EujzwPFNhZ5m4Kpa2XtrumNgwCbhgWwny9YWLCKA5at (ADMIN_MS): member added 9B8q…ZuhX (permissions 7); member added 9qK8…rTH2 (permissions 7); member added Ghsu…Z9Ak (permissions 7); member removed 5sFJ…Pwby; member removed 6W6q…VHWz; member removed 7zc8…g6iw
-- [CHANGED] 8Sr4rQJL2aQT3EL97mbrk1T9VMw4pCS2mxMPp2QBzHQq (LULO_MS): member added 9uyE…Jiuy (permissions 7); member added ENbm…tNmU (permissions 7); member added Ggin…bCjh (permissions 7); member added GqRN…1qYz (permissions 7); member added HKzQ…Yhz5 (permissions 7); member removed 2dMW…AYPT; member removed 2fqV…uiBD; member removed 5c9e…A2A4; member removed 6r76…So9G; member removed 9RDE…g8RZ; member removed At3T…MWTh; member removed BQZ9…JUpk; member removed DvJu…KPZk
-- [CHANGED] AEb1u8FK8EuXLcPtprCy8s4NkqBNoP5mfbuEEop2dJGf (SOLSTICE_MS): member added 5kVC…SK1G (permissions 7); member added GG2k…Ub8E (permissions 7)
-- [CHANGED] BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF (UPGRADE_MS): member added 6M7B…99HV (permissions 2); member added CjEM…LZKY (permissions 5); member removed 2NfC…7gXb; member removed 9FtD…ZMn4
 - [CHANGED] HvYoRSJdVcj6WRWV57yLu2Vmwh1ccqJRdkCwhNsSfRu4 (ADMIN_MS): time lock (s) 0 -> 21600
-- [CHANGED] J3mJ3wz6xkVUk3T8qHnuAYNxsRH3ixHsryYNZAU2vG8P (JL_UPGRADE_MS, UPGRADE_MS): member added 5tjC…LKzv (permissions 7); member removed 8BR8…rz9H
 
 ## Signer accounts (plain EOA, EIP-7702 delegation, contract)
 - [CHANGED] base:0x8769…5838: eoa -> contract

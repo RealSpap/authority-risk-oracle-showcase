@@ -30,8 +30,8 @@
    ],
    "control": 31,
    "status": "ok",
-   "fromBlock": 126156175,
-   "toBlock": 131871429,
+   "fromBlock": 126345369,
+   "toBlock": 132075560,
    "days_read": 7
   },
   {
@@ -40,8 +40,8 @@
    "events": [],
    "control": 21,
    "status": "ok",
-   "fromBlock": 26524744,
-   "toBlock": 26574994,
+   "fromBlock": 26526528,
+   "toBlock": 26576776,
    "days_read": 7
   },
   {
@@ -95,8 +95,8 @@
    ],
    "control": 24,
    "status": "ok",
-   "fromBlock": 528706870,
-   "toBlock": 530950750,
+   "fromBlock": 528779746,
+   "toBlock": 531031717,
    "days_read": 7
   },
   {
@@ -146,12 +146,34 @@
       "compound_v3"
      ],
      "timestamp": 1796113663
+    },
+    {
+     "name": "RemovedOwner",
+     "value": "0xC50B\u20266880",
+     "block": 65340466,
+     "tx": "377f33a2af8b85b618b41227775ef582995605eb355a4df2a9d1d3f3b258368b",
+     "safe": "0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89",
+     "groups": [
+      "midas_default_admin"
+     ],
+     "timestamp": 1796258468
+    },
+    {
+     "name": "AddedOwner",
+     "value": "0x6799\u2026a17B",
+     "block": 65340466,
+     "tx": "377f33a2af8b85b618b41227775ef582995605eb355a4df2a9d1d3f3b258368b",
+     "safe": "0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89",
+     "groups": [
+      "midas_default_admin"
+     ],
+     "timestamp": 1796258468
     }
    ],
    "control": null,
    "status": "UNREAD (call budget exhausted)",
-   "fromBlock": 64055342,
-   "toBlock": 67079342,
+   "fromBlock": 64162607,
+   "toBlock": 67186609,
    "days_read": 7
   },
   {
@@ -160,8 +182,8 @@
    "events": [],
    "control": 3,
    "status": "ok",
-   "fromBlock": 51478357,
-   "toBlock": 52603147,
+   "fromBlock": 51518222,
+   "toBlock": 52642963,
    "days_read": 7
   },
   {
@@ -170,8 +192,8 @@
    "events": [],
    "control": 6,
    "status": "ok",
-   "fromBlock": 39026049,
-   "toBlock": 39630814,
+   "fromBlock": 39047464,
+   "toBlock": 39652229,
    "days_read": 7
   },
   {
@@ -179,22 +201,22 @@
    "safes": 13,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 20 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 128505033,
-   "toBlock": 128590963,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 24 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 128575979,
+   "toBlock": 128661895,
    "days_read": 0.3,
-   "control_witness": 20
+   "control_witness": 24
   },
   {
    "ecosystem": "hyperliquid",
    "safes": 5,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 19 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 52958637,
-   "toBlock": 53222103,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 2 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 52980365,
+   "toBlock": 53243831,
    "days_read": 3.0,
-   "control_witness": 19
+   "control_witness": 2
   }
  ]
 }

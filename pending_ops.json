@@ -75,24 +75,7 @@
    "queued_events": 228,
    "latest_queued": 1795531007,
    "pending": [],
-   "recent": [
-    {
-     "block": 26479323,
-     "tx": "0x680e0879008d8243f7e09e713a733987767c746173b27fe3ec19068614d8ccd3",
-     "id": "0x42693e5ce41b710f8ab22e71d3ecee50a35c7ec44a80a60a13fdc201f8c9bb31",
-     "index": 0,
-     "target": "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497",
-     "value": 0,
-     "selector": "0xce23eb3c",
-     "delay": 86400,
-     "signature": "setCooldownDuration(uint24)",
-     "calls": 1,
-     "still_queued": false,
-     "final_state": "executed",
-     "queued_at": 1795454855,
-     "decoded": "parameter change"
-    }
-   ],
+   "recent": [],
    "delay": 86400,
    "window_blocks": 745200,
    "window_days_est": 103.5,
@@ -223,7 +206,7 @@
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 86400,
    "grace": 1209600,
-   "window_blocks": 4743529,
+   "window_blocks": 4430769,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -236,7 +219,7 @@
    "address": "0x4d6ce4f4498d59eed397bcbc687805a07f9b2346",
    "family": "oz",
    "status": "ok",
-   "queued_events": 121,
+   "queued_events": 117,
    "latest_queued": 1796338827,
    "pending": [
     {
@@ -271,36 +254,6 @@
     }
    ],
    "recent": [
-    {
-     "block": 526454697,
-     "tx": "0xa4aeccf5e0a3f6bbfd749159219619ec02aa283a3870aa55febf80c077c75cdc",
-     "id": "0x13a967dc3b57148ce1cff63e202f3489128365bb6981edaa07f2fd99b7d19cb9",
-     "index": 0,
-     "target": "0x87E765B0f76F9071B7Ff8bCa2A1EB8338AcD14C3",
-     "value": 0,
-     "selector": "0x77396ce5",
-     "delay": 86400,
-     "signature": "updateAuth(address,uint256)",
-     "calls": 2,
-     "still_queued": false,
-     "queued_at": 1795332727,
-     "decoded": "parameter change"
-    },
-    {
-     "block": 526735728,
-     "tx": "0xe862de079af562f6bf38a3a8d96cacc59bcd598b8309b0cebe8be74d1daf7d88",
-     "id": "0xf89c4aa6833b4072b6c312ba9aa5bc0acc9c908a6b78b1ae0b5e3b5d3fd2ffb4",
-     "index": 0,
-     "target": "0x52Aa899454998Be5b000Ad077a46Bbe360F4e497",
-     "value": 0,
-     "selector": "0xac862bfa",
-     "delay": 86400,
-     "signature": "collectRevenue(address[])",
-     "calls": 2,
-     "still_queued": false,
-     "queued_at": 1795417467,
-     "decoded": "parameter change"
-    },
     {
      "block": 527146546,
      "tx": "0xe4e1d43f7fc617c738b9c377a1106a06f357b5aea7475359f9bd1ac51ac76f18",
@@ -365,7 +318,7 @@
    "discovered": true,
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 86400,
-   "window_blocks": 4762204,
+   "window_blocks": 4430769,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -417,7 +370,7 @@
    "discovered": true,
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 1209600,
-   "window_blocks": 4743529,
+   "window_blocks": 4414598,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -520,7 +473,7 @@
    "log_rpc": "https://gateway.tenderly.co/public/mainnet",
    "delay": 86400,
    "grace": 1209600,
-   "window_blocks": 100598,
+   "window_blocks": 100498,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -670,7 +623,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 0,
    "window_blocks": 3000000,
-   "window_days_est": 3.5,
+   "window_days_est": 3.7,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x87673a619fc4f3fc08068a0bb04f60aa2d04ca62"
@@ -710,7 +663,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 86400,
    "window_blocks": 3000000,
-   "window_days_est": 3.6,
+   "window_days_est": 3.7,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x5c98b2d892b37c9a1d3b69472bddc172a64cdc09"
@@ -751,9 +704,9 @@
    ]
   }
  ],
- "discovered_utc": "2026-12-07T13:08:58Z",
+ "discovered_utc": "2026-12-07T19:12:40Z",
  "discovered": 16,
- "squads_utc": "2026-12-07T13:14:16Z",
+ "squads_utc": "2026-12-07T19:19:05Z",
  "not_shown": [
   "squads"
  ]

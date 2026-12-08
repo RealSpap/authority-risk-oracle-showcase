@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-08T18:34:17Z",
- "run_utc": "2026-12-08T18:21:34Z",
+ "evaluated_utc": "2026-12-08T19:19:39Z",
+ "run_utc": "2026-12-08T19:07:49Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -27,40 +27,6 @@
  ],
  "active": [
   {
-   "rule": "the live admin of this contract changed since the previous run (independent read)",
-   "severity": "high",
-   "chain": "Ethereum L1",
-   "target": "0x6a8cbed756804b16e05e741edabd5cb544ae21bf",
-   "title": "Curve DEX",
-   "score": 81,
-   "delta": 0,
-   "tvl_usd": 843077207.3386931,
-   "first_seen": "2026-12-08T18:34:17Z",
-   "new": true,
-   "evidence": [],
-   "reading": {
-    "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
-    "oracle_block": 12297073,
-    "oracle_read_at": 1796754100,
-    "composite": 81,
-    "previous_composite": 81,
-    "score_last_updated": 1796678441,
-    "second_opinion": {
-     "kind": "contract",
-     "path": "admin()",
-     "block_start": 26587263,
-     "block_end": 26587264,
-     "read_gap_seconds": 455,
-     "since_score_push_seconds": 76114
-    },
-    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0x6a8cbed756804b16e05e741edabd5cb544ae21bf --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12297073",
-    "reproduce_exact": false
-   },
-   "previous_run": "2026-12-08T13:00:52Z",
-   "notified": true,
-   "delivered": []
-  },
-  {
    "rule": "the independent reader disagrees with the admin-key score, with money behind it",
    "severity": "medium",
    "chain": "Hyperliquid",
@@ -68,30 +34,64 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 28454879.40095737,
+   "tvl_usd": 28860635.755013518,
    "first_seen": "2026-12-08T13:14:12Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71725725,
-    "oracle_read_at": 1796754203,
+    "oracle_block": 71728520,
+    "oracle_read_at": 1796756922,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1796511923,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 53372394,
-     "block_end": null,
-     "read_gap_seconds": 385,
-     "since_score_push_seconds": 242665
+     "block_start": 53375155,
+     "block_end": 53375163,
+     "read_gap_seconds": 363,
+     "since_score_push_seconds": 245362
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71725725",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71728520",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-08T13:00:52Z",
+   "previous_run": "2026-12-08T18:21:34Z",
    "notified": true
+  },
+  {
+   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
+   "severity": "medium",
+   "chain": "Hyperliquid",
+   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
+   "title": "Kinetiq kHYPE",
+   "score": 4,
+   "delta": 0,
+   "tvl_usd": 534462396.6790547,
+   "first_seen": "2026-12-08T19:19:39Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 71728520,
+    "oracle_read_at": 1796756922,
+    "composite": 4,
+    "previous_composite": 4,
+    "score_last_updated": 1796511923,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "EIP-1967 admin -> ProxyAdmin owner()",
+     "block_start": 53375155,
+     "block_end": 53375163,
+     "read_gap_seconds": 367,
+     "since_score_push_seconds": 245366
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71728520",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-08T18:21:34Z",
+   "notified": true,
+   "delivered": []
   }
  ],
  "history": [
@@ -103,11 +103,25 @@
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
    "first_seen": "2026-12-08T13:14:12Z",
-   "last_seen": "2026-12-08T18:34:17Z",
-   "times": 209,
+   "last_seen": "2026-12-08T19:19:39Z",
+   "times": 210,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 28454879.40095737
+   "tvl_usd": 28860635.755013518
+  },
+  {
+   "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
+   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
+   "severity": "medium",
+   "chain": "Hyperliquid",
+   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
+   "title": "Kinetiq kHYPE",
+   "first_seen": "2026-12-08T19:19:39Z",
+   "last_seen": "2026-12-08T19:19:39Z",
+   "times": 194,
+   "score": 4,
+   "delta": 0,
+   "tvl_usd": 534462396.6790547
   },
   {
    "key": "the live admin of this contract changed since the previous run (independent read)|ethereum-l1:0x6a8cbed756804b16e05e741edabd5cb544ae21bf",
@@ -122,20 +136,6 @@
    "score": 81,
    "delta": 0,
    "tvl_usd": 843077207.3386931
-  },
-  {
-   "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
-   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
-   "severity": "medium",
-   "chain": "Hyperliquid",
-   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
-   "title": "Kinetiq kHYPE",
-   "first_seen": "2026-12-07T07:14:09Z",
-   "last_seen": "2026-12-08T13:14:12Z",
-   "times": 193,
-   "score": 4,
-   "delta": 0,
-   "tvl_usd": 545552759.4933978
   },
   {
    "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|monad:0x32841a8511d5c2c5b253f45668780b99139e476d",

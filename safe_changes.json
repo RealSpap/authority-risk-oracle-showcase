@@ -30,8 +30,8 @@
    ],
    "control": 39,
    "status": "ok",
-   "fromBlock": 126960842,
-   "toBlock": 132693478,
+   "fromBlock": 127162611,
+   "toBlock": 132892283,
    "days_read": 7
   },
   {
@@ -40,8 +40,8 @@
    "events": [],
    "control": 20,
    "status": "ok",
-   "fromBlock": 26531910,
-   "toBlock": 26582154,
+   "fromBlock": 26533710,
+   "toBlock": 26583938,
    "days_read": 7
   },
   {
@@ -95,8 +95,8 @@
    ],
    "control": 18,
    "status": "ok",
-   "fromBlock": 529004691,
-   "toBlock": 531273595,
+   "fromBlock": 529081603,
+   "toBlock": 531349074,
    "days_read": 7
   },
   {
@@ -172,16 +172,19 @@
    ],
    "control": null,
    "status": "UNREAD (call budget exhausted)",
-   "fromBlock": 64486372,
-   "toBlock": 67510372,
+   "fromBlock": 64594742,
+   "toBlock": 67618744,
    "days_read": 7
   },
   {
    "ecosystem": "tempo",
    "safes": 4,
    "events": [],
-   "control": null,
-   "status": "UNREAD (cannot locate the window start: ExtraDataLengthError: The field extraData is 3191 bytes, but should be 32. It is quite likely that you are connected to a )"
+   "control": 1,
+   "status": "ok",
+   "fromBlock": 51679214,
+   "toBlock": 52803573,
+   "days_read": 7
   },
   {
    "ecosystem": "plasma",
@@ -189,8 +192,8 @@
    "events": [],
    "control": 7,
    "status": "ok",
-   "fromBlock": 39112203,
-   "toBlock": 39716963,
+   "fromBlock": 39133948,
+   "toBlock": 39738711,
    "days_read": 7
   },
   {
@@ -198,22 +201,22 @@
    "safes": 13,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 21 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 128790489,
-   "toBlock": 128876257,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 26 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 128862492,
+   "toBlock": 128948297,
    "days_read": 0.3,
-   "control_witness": 21
+   "control_witness": 26
   },
   {
    "ecosystem": "hyperliquid",
    "safes": 5,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 22 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 53046161,
-   "toBlock": 53309627,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 17 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 53068302,
+   "toBlock": 53331768,
    "days_read": 3.0,
-   "control_witness": 22
+   "control_witness": 17
   }
  ]
 }

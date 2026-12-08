@@ -4,17 +4,8 @@ PRODID:-//Authority Risk Oracle//timelock queue//EN
 X-WR-CALNAME:Authority Risk Oracle: timelock queue
 X-WR-CALDESC:Operations queued behind the watched timelocks, at the time they become executable
 BEGIN:VEVENT
-UID:0xd74390924eb30f369a974fd44864f8c5af5c10b5f9c404cbe585a89573a30a04-0@realspap.github.io-0xa51f6f9b88ae66e1
-DTSTAMP:20261208T070820Z
-DTSTART:20261201T115123Z
-DTEND:20261201T122123Z
-SUMMARY:Arbitrum L1 Timelock: 0x1cff79cd becomes executable
-DESCRIPTION:0x1cff79cd on 0x3ffFbAdAF827559da092217e474760E2b2c3CeDd (ethereum)\nqueued in tx 0xd74390924eb30f369a974fd44864f8c5af5c10b5f9c404cbe585a89573a30a04\nhttps://realspap.github.io/oracle/
-URL:https://realspap.github.io/oracle/
-END:VEVENT
-BEGIN:VEVENT
 UID:0x53ed717008f512e6a238b59b77483c90d608af33ac76578d5b98767b472e498c-0@realspap.github.io-0x52f5cea237bcdfcb
-DTSTAMP:20261208T070820Z
+DTSTAMP:20261208T130813Z
 DTSTART:20261212T010948Z
 DTEND:20261212T013948Z
 SUMMARY:Arbitrum L2 Core Governor Timelock: 0x928c169a becomes executable
@@ -22,12 +13,30 @@ DESCRIPTION:0x928c169a on 0x0000000000000000000000000000000000000064 (arbitrum)\
 URL:https://realspap.github.io/oracle/
 END:VEVENT
 BEGIN:VEVENT
+UID:0xa6545d6dab3fa791e5823ff60a46294902c9d628ef545f8c1868cca6e2f56d3f-0@realspap.github.io-0x713052fb09cce26c
+DTSTAMP:20261208T130813Z
+DTSTART:20261209T115347Z
+DTEND:20261209T122347Z
+SUMMARY:arbitrum timelock 0x4d6c…2346\, found by the independent reader (1 tracked contract): 0x7a5058c3 becomes executable
+DESCRIPTION:0x7a5058c3 on 0x67fCE99Dd6d8d659eea2a1ac1b8881c57eb6592B (arbitrum)\nqueued in tx 0xa6545d6dab3fa791e5823ff60a46294902c9d628ef545f8c1868cca6e2f56d3f\nhttps://realspap.github.io/oracle/
+URL:https://realspap.github.io/oracle/
+END:VEVENT
+BEGIN:VEVENT
 UID:0xdc7caf1e51d87dcf9fe5b1e40c2ebe1dc443fa0546842cfc8f7a86b6b672e3e0-0@realspap.github.io-0x45df550e6be80ad0
-DTSTAMP:20261208T070820Z
+DTSTAMP:20261208T130813Z
 DTSTART:20261212T180429Z
 DTEND:20261212T183429Z
 SUMMARY:arbitrum timelock 0x5f5e…df0f\, found by the independent reader (1 tracked contract): 0xd229b2dd becomes executable
 DESCRIPTION:0xd229b2dd on 0xd85E038593d7A098614721EaE955EC2022B9B91B (arbitrum)\nqueued in tx 0xdc7caf1e51d87dcf9fe5b1e40c2ebe1dc443fa0546842cfc8f7a86b6b672e3e0\nhttps://realspap.github.io/oracle/
+URL:https://realspap.github.io/oracle/
+END:VEVENT
+BEGIN:VEVENT
+UID:0x678b18b069f6a7c1d5d2a8ea59a9b134ae0f17e563d77eea2079136f5f8dca90-0@realspap.github.io-0xb396ef2693c6e99d
+DTSTAMP:20261208T130813Z
+DTSTART:20261209T115244Z
+DTEND:20261209T122244Z
+SUMMARY:plasma timelock 0x4d6c…2346\, found by the independent reader (1 tracked contract): 0x8f2db95d becomes executable
+DESCRIPTION:0x8f2db95d on 0x90A55c584D174FD10F4f3d71B411882C0063746E (plasma)\nqueued in tx 0x678b18b069f6a7c1d5d2a8ea59a9b134ae0f17e563d77eea2079136f5f8dca90\nhttps://realspap.github.io/oracle/
 URL:https://realspap.github.io/oracle/
 END:VEVENT
 END:VCALENDAR

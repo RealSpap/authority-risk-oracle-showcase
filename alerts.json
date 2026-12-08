@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-08T07:14:42Z",
- "run_utc": "2026-12-08T07:00:46Z",
+ "evaluated_utc": "2026-12-08T13:14:12Z",
+ "run_utc": "2026-12-08T13:00:52Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -27,6 +27,376 @@
  ],
  "active": [
   {
+   "rule": "the live admin of this contract changed since the previous run (independent read)",
+   "severity": "high",
+   "chain": "Base",
+   "target": "0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
+   "title": "0xbeef\u20268183",
+   "score": 72,
+   "delta": 0,
+   "tvl_usd": 91439301.04215291,
+   "first_seen": "2026-12-08T13:14:12Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 69064969,
+    "oracle_read_at": 1796734864,
+    "composite": 72,
+    "previous_composite": 72,
+    "score_last_updated": 1796505202,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "owner()",
+     "block_start": 67724637,
+     "block_end": 67724715,
+     "read_gap_seconds": 461,
+     "since_score_push_seconds": 230123
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xbeef010f9cb27031ad51e3333f9af9c6b1228183 --rpc-url https://sepolia.base.org --block 69064969",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-08T07:00:46Z",
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Base",
+   "target": "0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
+   "title": "0xbeef\u20268183",
+   "score": 72,
+   "delta": 0,
+   "tvl_usd": 91439301.04215291,
+   "first_seen": "2026-12-08T13:14:12Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 69064969,
+    "oracle_read_at": 1796734864,
+    "composite": 72,
+    "previous_composite": 72,
+    "score_last_updated": 1796505202,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "owner()",
+     "block_start": 67724637,
+     "block_end": 67724715,
+     "read_gap_seconds": 461,
+     "since_score_push_seconds": 230123
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xbeef010f9cb27031ad51e3333f9af9c6b1228183 --rpc-url https://sepolia.base.org --block 69064969",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-08T07:00:46Z",
+   "safe_wake": {
+    "safe": "0x0a0e\u2026f8dd",
+    "delta": 1,
+    "idle_days": 14.2,
+    "previous_run": "2026-12-08T07:13:02Z"
+   },
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the live admin of this contract changed since the previous run (independent read)",
+   "severity": "high",
+   "chain": "Base",
+   "target": "0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a",
+   "title": "0xbeef\u2026461a",
+   "score": 72,
+   "delta": 0,
+   "tvl_usd": 45.63134875763919,
+   "first_seen": "2026-12-08T13:14:12Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 69064969,
+    "oracle_read_at": 1796734864,
+    "composite": 72,
+    "previous_composite": 72,
+    "score_last_updated": 1796505202,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "owner()",
+     "block_start": 67724637,
+     "block_end": 67724715,
+     "read_gap_seconds": 463,
+     "since_score_push_seconds": 230125
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a --rpc-url https://sepolia.base.org --block 69064969",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-08T07:00:46Z",
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the live admin of this contract changed since the previous run (independent read)",
+   "severity": "high",
+   "chain": "Ethereum L1",
+   "target": "0xbeef047a543e45807105e51a8bbefcc5950fcfba",
+   "title": "0xbeef\u2026cfba",
+   "score": 73,
+   "delta": 0,
+   "tvl_usd": 68196429.8253258,
+   "first_seen": "2026-12-08T13:14:12Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
+    "oracle_block": 12295570,
+    "oracle_read_at": 1796734860,
+    "composite": 73,
+    "previous_composite": 73,
+    "score_last_updated": 1796678441,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "owner()",
+     "block_start": 26585686,
+     "block_end": 26585687,
+     "read_gap_seconds": 490,
+     "since_score_push_seconds": 56909
+    },
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbeef047a543e45807105e51a8bbefcc5950fcfba --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12295570",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-08T07:00:46Z",
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Ethereum L1",
+   "target": "0xbeef047a543e45807105e51a8bbefcc5950fcfba",
+   "title": "0xbeef\u2026cfba",
+   "score": 73,
+   "delta": 0,
+   "tvl_usd": 68196429.8253258,
+   "first_seen": "2026-12-08T13:14:12Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
+    "oracle_block": 12295570,
+    "oracle_read_at": 1796734860,
+    "composite": 73,
+    "previous_composite": 73,
+    "score_last_updated": 1796678441,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "owner()",
+     "block_start": 26585686,
+     "block_end": 26585687,
+     "read_gap_seconds": 490,
+     "since_score_push_seconds": 56909
+    },
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbeef047a543e45807105e51a8bbefcc5950fcfba --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12295570",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-08T07:00:46Z",
+   "safe_wake": {
+    "safe": "0x0a0e\u2026f8dd",
+    "delta": 1,
+    "idle_days": 14.2,
+    "previous_run": "2026-12-08T07:13:02Z"
+   },
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the live admin of this contract changed since the previous run (independent read)",
+   "severity": "high",
+   "chain": "Ethereum L1",
+   "target": "0xbeef01735c132ada46aa9aa4c54623caa92a64cb",
+   "title": "0xbeef\u202664cb",
+   "score": 73,
+   "delta": 0,
+   "tvl_usd": 52976903.90101746,
+   "first_seen": "2026-12-08T13:14:12Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
+    "oracle_block": 12295570,
+    "oracle_read_at": 1796734860,
+    "composite": 73,
+    "previous_composite": 73,
+    "score_last_updated": 1796678441,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "owner()",
+     "block_start": 26585686,
+     "block_end": 26585687,
+     "read_gap_seconds": 491,
+     "since_score_push_seconds": 56910
+    },
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbeef01735c132ada46aa9aa4c54623caa92a64cb --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12295570",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-08T07:00:46Z",
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Ethereum L1",
+   "target": "0xbeef01735c132ada46aa9aa4c54623caa92a64cb",
+   "title": "0xbeef\u202664cb",
+   "score": 73,
+   "delta": 0,
+   "tvl_usd": 52976903.90101746,
+   "first_seen": "2026-12-08T13:14:12Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
+    "oracle_block": 12295570,
+    "oracle_read_at": 1796734860,
+    "composite": 73,
+    "previous_composite": 73,
+    "score_last_updated": 1796678441,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "owner()",
+     "block_start": 26585686,
+     "block_end": 26585687,
+     "read_gap_seconds": 491,
+     "since_score_push_seconds": 56910
+    },
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbeef01735c132ada46aa9aa4c54623caa92a64cb --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12295570",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-08T07:00:46Z",
+   "safe_wake": {
+    "safe": "0x0a0e\u2026f8dd",
+    "delta": 1,
+    "idle_days": 14.2,
+    "previous_run": "2026-12-08T07:13:02Z"
+   },
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Ethereum L1",
+   "target": "0xbeef088055857739c12cd3765f20b7679def0f51",
+   "title": "0xbeef\u20260f51",
+   "score": 73,
+   "delta": 0,
+   "tvl_usd": 89431566.43268985,
+   "first_seen": "2026-12-08T13:14:12Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
+    "oracle_block": 12295570,
+    "oracle_read_at": 1796734860,
+    "composite": 73,
+    "previous_composite": 73,
+    "score_last_updated": 1796678441,
+    "second_opinion": {
+     "kind": "contract",
+     "path": "owner() -> owner() of the holder (safe 5-of-9)",
+     "block_start": 26585686,
+     "block_end": 26585687,
+     "read_gap_seconds": 492,
+     "since_score_push_seconds": 56911
+    },
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbeef088055857739c12cd3765f20b7679def0f51 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12295570",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-08T07:00:46Z",
+   "safe_wake": {
+    "safe": "0x0a0e\u2026f8dd",
+    "delta": 1,
+    "idle_days": 14.2,
+    "previous_run": "2026-12-08T07:13:02Z"
+   },
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Ethereum L1",
+   "target": "0xbeef0c075da5d01112ae5cf34d257074fb5ddb2f",
+   "title": "0xbeef\u2026db2f",
+   "score": 73,
+   "delta": 0,
+   "tvl_usd": 161850362.04234114,
+   "first_seen": "2026-12-08T13:14:12Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
+    "oracle_block": 12295570,
+    "oracle_read_at": 1796734860,
+    "composite": 73,
+    "previous_composite": 73,
+    "score_last_updated": 1796678441,
+    "second_opinion": {
+     "kind": "contract",
+     "path": "owner() -> owner() of the holder (safe 5-of-9)",
+     "block_start": 26585686,
+     "block_end": 26585687,
+     "read_gap_seconds": 492,
+     "since_score_push_seconds": 56911
+    },
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xbeef0c075da5d01112ae5cf34d257074fb5ddb2f --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12295570",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-08T07:00:46Z",
+   "safe_wake": {
+    "safe": "0x0a0e\u2026f8dd",
+    "delta": 1,
+    "idle_days": 14.2,
+    "previous_run": "2026-12-08T07:13:02Z"
+   },
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
+   "severity": "medium",
+   "chain": "Hyperliquid",
+   "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
+   "title": "Kinetiq kmHYPE",
+   "score": 4,
+   "delta": 0,
+   "tvl_usd": 29208828.663105696,
+   "first_seen": "2026-12-08T13:14:12Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 71706168,
+    "oracle_read_at": 1796734975,
+    "composite": 4,
+    "previous_composite": 4,
+    "score_last_updated": 1796511923,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "EIP-1967 admin -> ProxyAdmin owner()",
+     "block_start": 53352870,
+     "block_end": 53352877,
+     "read_gap_seconds": 389,
+     "since_score_push_seconds": 223441
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71706168",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-08T07:00:46Z",
+   "notified": true,
+   "delivered": []
+  },
+  {
    "rule": "the independent reader disagrees with the admin-key score, with money behind it",
    "severity": "medium",
    "chain": "Hyperliquid",
@@ -34,30 +404,184 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 543351778.2825564,
+   "tvl_usd": 545552759.4933978,
    "first_seen": "2026-12-07T07:14:09Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71684273,
-    "oracle_read_at": 1796713368,
+    "oracle_block": 71706168,
+    "oracle_read_at": 1796734975,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1796511923,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 53330922,
-     "block_end": 53330949,
-     "read_gap_seconds": 432,
-     "since_score_push_seconds": 201877
+     "block_start": 53352870,
+     "block_end": 53352877,
+     "read_gap_seconds": 395,
+     "since_score_push_seconds": 223447
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71684273",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71706168",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-08T01:00:48Z",
+   "previous_run": "2026-12-08T07:00:46Z",
    "notified": true
+  },
+  {
+   "rule": "the live admin of this contract changed since the previous run (independent read)",
+   "severity": "high",
+   "chain": "Monad",
+   "target": "0x32841a8511d5c2c5b253f45668780b99139e476d",
+   "title": "Steakhouse Financial",
+   "score": 67,
+   "delta": 0,
+   "tvl_usd": 12638652.640943259,
+   "first_seen": "2026-12-08T13:14:12Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 86381728,
+    "oracle_read_at": 1796734913,
+    "composite": 67,
+    "previous_composite": 67,
+    "score_last_updated": 1796159848,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "owner()",
+     "block_start": 129017270,
+     "block_end": 129017285,
+     "read_gap_seconds": 475,
+     "since_score_push_seconds": 575540
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x32841a8511d5c2c5b253f45668780b99139e476d --rpc-url https://testnet-rpc.monad.xyz/ --block 86381728",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-08T07:00:46Z",
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Monad",
+   "target": "0x32841a8511d5c2c5b253f45668780b99139e476d",
+   "title": "Steakhouse Financial",
+   "score": 67,
+   "delta": 0,
+   "tvl_usd": 12638652.640943259,
+   "first_seen": "2026-12-08T13:14:12Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 86381728,
+    "oracle_read_at": 1796734913,
+    "composite": 67,
+    "previous_composite": 67,
+    "score_last_updated": 1796159848,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "owner()",
+     "block_start": 129017270,
+     "block_end": 129017285,
+     "read_gap_seconds": 475,
+     "since_score_push_seconds": 575540
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x32841a8511d5c2c5b253f45668780b99139e476d --rpc-url https://testnet-rpc.monad.xyz/ --block 86381728",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-08T07:00:46Z",
+   "safe_wake": {
+    "safe": "0x0a0e\u2026f8dd",
+    "delta": 1,
+    "idle_days": 14.7,
+    "previous_run": "2026-12-08T07:13:02Z"
+   },
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Robinhood Chain",
+   "target": "0xbeeff0fb1dc19344a87b8479dab60a2e16160737",
+   "title": "Steakhouse Financial",
+   "score": 70,
+   "delta": 0,
+   "tvl_usd": 543747897.9536157,
+   "first_seen": "2026-12-08T13:14:12Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52",
+    "oracle_block": 162583599,
+    "oracle_read_at": 1796734856,
+    "composite": 70,
+    "previous_composite": 70,
+    "score_last_updated": 1796515796,
+    "second_opinion": {
+     "kind": "contract",
+     "path": "owner() -> owner() of the holder (safe 5-of-9)",
+     "block_start": 133090663,
+     "block_end": 133091195,
+     "read_gap_seconds": 631,
+     "since_score_push_seconds": 219691
+    },
+    "reproduce": "cast call 0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52 'getScore(address)' 0xbeeff0fb1dc19344a87b8479dab60a2e16160737 --rpc-url https://rpc.testnet.chain.robinhood.com/rpc --block 162583599",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-08T07:00:46Z",
+   "safe_wake": {
+    "safe": "0xd062\u20265ef4",
+    "delta": 1,
+    "idle_days": 58.6,
+    "previous_run": "2026-12-08T07:13:02Z"
+   },
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Robinhood Chain",
+   "target": "0xbeefff136e3684273e6aa75a1669b784b373a4fd",
+   "title": "Steakhouse Financial",
+   "score": 66,
+   "delta": 0,
+   "tvl_usd": 543747897.9536157,
+   "first_seen": "2026-12-08T13:14:12Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52",
+    "oracle_block": 162583599,
+    "oracle_read_at": 1796734856,
+    "composite": 66,
+    "previous_composite": 66,
+    "score_last_updated": 1796515796,
+    "second_opinion": {
+     "kind": "contract",
+     "path": "owner() -> owner() of the holder (safe 5-of-9)",
+     "block_start": 133090663,
+     "block_end": 133091195,
+     "read_gap_seconds": 633,
+     "since_score_push_seconds": 219693
+    },
+    "reproduce": "cast call 0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52 'getScore(address)' 0xbeefff136e3684273e6aa75a1669b784b373a4fd --rpc-url https://rpc.testnet.chain.robinhood.com/rpc --block 162583599",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-08T07:00:46Z",
+   "safe_wake": {
+    "safe": "0xd062\u20265ef4",
+    "delta": 1,
+    "idle_days": 58.6,
+    "previous_run": "2026-12-08T07:13:02Z"
+   },
+   "notified": true,
+   "delivered": []
   }
  ],
  "history": [
@@ -69,11 +593,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-12-07T07:14:09Z",
-   "last_seen": "2026-12-08T07:14:42Z",
-   "times": 192,
+   "last_seen": "2026-12-08T13:14:12Z",
+   "times": 193,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 543351778.2825564
+   "tvl_usd": 545552759.4933978
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
@@ -82,12 +606,242 @@
    "chain": "Hyperliquid",
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
-   "first_seen": "2026-12-07T07:14:09Z",
-   "last_seen": "2026-12-08T01:13:28Z",
-   "times": 207,
+   "first_seen": "2026-12-08T13:14:12Z",
+   "last_seen": "2026-12-08T13:14:12Z",
+   "times": 208,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 28363336.383601982
+   "tvl_usd": 29208828.663105696
+  },
+  {
+   "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|monad:0x32841a8511d5c2c5b253f45668780b99139e476d",
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Monad",
+   "target": "0x32841a8511d5c2c5b253f45668780b99139e476d",
+   "title": "Steakhouse Financial",
+   "first_seen": "2026-12-08T13:14:12Z",
+   "last_seen": "2026-12-08T13:14:12Z",
+   "times": 2,
+   "score": 67,
+   "delta": 0,
+   "tvl_usd": 12638652.640943259,
+   "safe_wake": {
+    "safe": "0x0a0e\u2026f8dd",
+    "delta": 1,
+    "idle_days": 14.7,
+    "previous_run": "2026-12-08T07:13:02Z"
+   }
+  },
+  {
+   "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|base:0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Base",
+   "target": "0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
+   "title": "0xbeef\u20268183",
+   "first_seen": "2026-12-08T13:14:12Z",
+   "last_seen": "2026-12-08T13:14:12Z",
+   "times": 2,
+   "score": 72,
+   "delta": 0,
+   "tvl_usd": 91439301.04215291,
+   "safe_wake": {
+    "safe": "0x0a0e\u2026f8dd",
+    "delta": 1,
+    "idle_days": 14.2,
+    "previous_run": "2026-12-08T07:13:02Z"
+   }
+  },
+  {
+   "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|ethereum-l1:0xbeef047a543e45807105e51a8bbefcc5950fcfba",
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Ethereum L1",
+   "target": "0xbeef047a543e45807105e51a8bbefcc5950fcfba",
+   "title": "0xbeef\u2026cfba",
+   "first_seen": "2026-12-08T13:14:12Z",
+   "last_seen": "2026-12-08T13:14:12Z",
+   "times": 2,
+   "score": 73,
+   "delta": 0,
+   "tvl_usd": 68196429.8253258,
+   "safe_wake": {
+    "safe": "0x0a0e\u2026f8dd",
+    "delta": 1,
+    "idle_days": 14.2,
+    "previous_run": "2026-12-08T07:13:02Z"
+   }
+  },
+  {
+   "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|ethereum-l1:0xbeef01735c132ada46aa9aa4c54623caa92a64cb",
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Ethereum L1",
+   "target": "0xbeef01735c132ada46aa9aa4c54623caa92a64cb",
+   "title": "0xbeef\u202664cb",
+   "first_seen": "2026-12-08T13:14:12Z",
+   "last_seen": "2026-12-08T13:14:12Z",
+   "times": 2,
+   "score": 73,
+   "delta": 0,
+   "tvl_usd": 52976903.90101746,
+   "safe_wake": {
+    "safe": "0x0a0e\u2026f8dd",
+    "delta": 1,
+    "idle_days": 14.2,
+    "previous_run": "2026-12-08T07:13:02Z"
+   }
+  },
+  {
+   "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|ethereum-l1:0xbeef088055857739c12cd3765f20b7679def0f51",
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Ethereum L1",
+   "target": "0xbeef088055857739c12cd3765f20b7679def0f51",
+   "title": "0xbeef\u20260f51",
+   "first_seen": "2026-12-08T13:14:12Z",
+   "last_seen": "2026-12-08T13:14:12Z",
+   "times": 2,
+   "score": 73,
+   "delta": 0,
+   "tvl_usd": 89431566.43268985,
+   "safe_wake": {
+    "safe": "0x0a0e\u2026f8dd",
+    "delta": 1,
+    "idle_days": 14.2,
+    "previous_run": "2026-12-08T07:13:02Z"
+   }
+  },
+  {
+   "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|ethereum-l1:0xbeef0c075da5d01112ae5cf34d257074fb5ddb2f",
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Ethereum L1",
+   "target": "0xbeef0c075da5d01112ae5cf34d257074fb5ddb2f",
+   "title": "0xbeef\u2026db2f",
+   "first_seen": "2026-12-08T13:14:12Z",
+   "last_seen": "2026-12-08T13:14:12Z",
+   "times": 2,
+   "score": 73,
+   "delta": 0,
+   "tvl_usd": 161850362.04234114,
+   "safe_wake": {
+    "safe": "0x0a0e\u2026f8dd",
+    "delta": 1,
+    "idle_days": 14.2,
+    "previous_run": "2026-12-08T07:13:02Z"
+   }
+  },
+  {
+   "key": "the live admin of this contract changed since the previous run (independent read)|base:0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
+   "rule": "the live admin of this contract changed since the previous run (independent read)",
+   "severity": "high",
+   "chain": "Base",
+   "target": "0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
+   "title": "0xbeef\u20268183",
+   "first_seen": "2026-12-08T13:14:12Z",
+   "last_seen": "2026-12-08T13:14:12Z",
+   "times": 1,
+   "score": 72,
+   "delta": 0,
+   "tvl_usd": 91439301.04215291
+  },
+  {
+   "key": "the live admin of this contract changed since the previous run (independent read)|base:0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a",
+   "rule": "the live admin of this contract changed since the previous run (independent read)",
+   "severity": "high",
+   "chain": "Base",
+   "target": "0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a",
+   "title": "0xbeef\u2026461a",
+   "first_seen": "2026-12-08T13:14:12Z",
+   "last_seen": "2026-12-08T13:14:12Z",
+   "times": 1,
+   "score": 72,
+   "delta": 0,
+   "tvl_usd": 45.63134875763919
+  },
+  {
+   "key": "the live admin of this contract changed since the previous run (independent read)|ethereum-l1:0xbeef047a543e45807105e51a8bbefcc5950fcfba",
+   "rule": "the live admin of this contract changed since the previous run (independent read)",
+   "severity": "high",
+   "chain": "Ethereum L1",
+   "target": "0xbeef047a543e45807105e51a8bbefcc5950fcfba",
+   "title": "0xbeef\u2026cfba",
+   "first_seen": "2026-12-08T13:14:12Z",
+   "last_seen": "2026-12-08T13:14:12Z",
+   "times": 1,
+   "score": 73,
+   "delta": 0,
+   "tvl_usd": 68196429.8253258
+  },
+  {
+   "key": "the live admin of this contract changed since the previous run (independent read)|ethereum-l1:0xbeef01735c132ada46aa9aa4c54623caa92a64cb",
+   "rule": "the live admin of this contract changed since the previous run (independent read)",
+   "severity": "high",
+   "chain": "Ethereum L1",
+   "target": "0xbeef01735c132ada46aa9aa4c54623caa92a64cb",
+   "title": "0xbeef\u202664cb",
+   "first_seen": "2026-12-08T13:14:12Z",
+   "last_seen": "2026-12-08T13:14:12Z",
+   "times": 1,
+   "score": 73,
+   "delta": 0,
+   "tvl_usd": 52976903.90101746
+  },
+  {
+   "key": "the live admin of this contract changed since the previous run (independent read)|monad:0x32841a8511d5c2c5b253f45668780b99139e476d",
+   "rule": "the live admin of this contract changed since the previous run (independent read)",
+   "severity": "high",
+   "chain": "Monad",
+   "target": "0x32841a8511d5c2c5b253f45668780b99139e476d",
+   "title": "Steakhouse Financial",
+   "first_seen": "2026-12-08T13:14:12Z",
+   "last_seen": "2026-12-08T13:14:12Z",
+   "times": 1,
+   "score": 67,
+   "delta": 0,
+   "tvl_usd": 12638652.640943259
+  },
+  {
+   "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|robinhood:0xbeeff0fb1dc19344a87b8479dab60a2e16160737",
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Robinhood Chain",
+   "target": "0xbeeff0fb1dc19344a87b8479dab60a2e16160737",
+   "title": "Steakhouse Financial",
+   "first_seen": "2026-12-08T13:14:12Z",
+   "last_seen": "2026-12-08T13:14:12Z",
+   "times": 1,
+   "score": 70,
+   "delta": 0,
+   "tvl_usd": 543747897.9536157,
+   "safe_wake": {
+    "safe": "0xd062\u20265ef4",
+    "delta": 1,
+    "idle_days": 58.6,
+    "previous_run": "2026-12-08T07:13:02Z"
+   }
+  },
+  {
+   "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|robinhood:0xbeefff136e3684273e6aa75a1669b784b373a4fd",
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Robinhood Chain",
+   "target": "0xbeefff136e3684273e6aa75a1669b784b373a4fd",
+   "title": "Steakhouse Financial",
+   "first_seen": "2026-12-08T13:14:12Z",
+   "last_seen": "2026-12-08T13:14:12Z",
+   "times": 1,
+   "score": 66,
+   "delta": 0,
+   "tvl_usd": 543747897.9536157,
+   "safe_wake": {
+    "safe": "0xd062\u20265ef4",
+    "delta": 1,
+    "idle_days": 58.6,
+    "previous_run": "2026-12-08T07:13:02Z"
+   }
   },
   {
    "key": "a queued change against this contract is ready to execute now|arbitrum:0x52aa899454998be5b000ad077a46bbe360f4e497",
@@ -3383,26 +4137,6 @@
    }
   },
   {
-   "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|monad:0x32841a8511d5c2c5b253f45668780b99139e476d",
-   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
-   "severity": "medium",
-   "chain": "Monad",
-   "target": "0x32841a8511d5c2c5b253f45668780b99139e476d",
-   "title": "Steakhouse Financial",
-   "first_seen": "2026-11-23T19:16:36Z",
-   "last_seen": "2026-11-23T19:16:36Z",
-   "times": 1,
-   "score": 67,
-   "delta": 0,
-   "tvl_usd": 17694547.299305137,
-   "safe_wake": {
-    "safe": "0x0a0e\u2026f8dd",
-    "delta": 1,
-    "idle_days": 37.0,
-    "previous_run": "2026-11-23T13:17:35Z"
-   }
-  },
-  {
    "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|ethereum-l1:0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
    "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
    "severity": "medium",
@@ -3449,106 +4183,6 @@
    "score": 1,
    "delta": 0,
    "tvl_usd": null
-  },
-  {
-   "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|base:0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
-   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
-   "severity": "medium",
-   "chain": "Base",
-   "target": "0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
-   "title": "0xbeef\u20268183",
-   "first_seen": "2026-11-20T19:15:19Z",
-   "last_seen": "2026-11-20T19:15:19Z",
-   "times": 1,
-   "score": 73,
-   "delta": 0,
-   "tvl_usd": 106519434.64057481,
-   "safe_wake": {
-    "safe": "0x0a0e\u2026f8dd",
-    "delta": 1,
-    "idle_days": 34.0,
-    "previous_run": "2026-11-20T13:20:23Z"
-   }
-  },
-  {
-   "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|ethereum-l1:0xbeef047a543e45807105e51a8bbefcc5950fcfba",
-   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
-   "severity": "medium",
-   "chain": "Ethereum L1",
-   "target": "0xbeef047a543e45807105e51a8bbefcc5950fcfba",
-   "title": "0xbeef\u2026cfba",
-   "first_seen": "2026-11-20T13:22:26Z",
-   "last_seen": "2026-11-20T13:22:26Z",
-   "times": 1,
-   "score": 73,
-   "delta": 0,
-   "tvl_usd": 72528132.29084714,
-   "safe_wake": {
-    "safe": "0x0a0e\u2026f8dd",
-    "delta": 1,
-    "idle_days": 33.7,
-    "previous_run": "2026-11-20T07:14:54Z"
-   }
-  },
-  {
-   "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|ethereum-l1:0xbeef01735c132ada46aa9aa4c54623caa92a64cb",
-   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
-   "severity": "medium",
-   "chain": "Ethereum L1",
-   "target": "0xbeef01735c132ada46aa9aa4c54623caa92a64cb",
-   "title": "0xbeef\u202664cb",
-   "first_seen": "2026-11-20T13:22:26Z",
-   "last_seen": "2026-11-20T13:22:26Z",
-   "times": 1,
-   "score": 73,
-   "delta": 0,
-   "tvl_usd": 78127228.62118919,
-   "safe_wake": {
-    "safe": "0x0a0e\u2026f8dd",
-    "delta": 1,
-    "idle_days": 33.7,
-    "previous_run": "2026-11-20T07:14:54Z"
-   }
-  },
-  {
-   "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|ethereum-l1:0xbeef088055857739c12cd3765f20b7679def0f51",
-   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
-   "severity": "medium",
-   "chain": "Ethereum L1",
-   "target": "0xbeef088055857739c12cd3765f20b7679def0f51",
-   "title": "0xbeef\u20260f51",
-   "first_seen": "2026-11-20T13:22:26Z",
-   "last_seen": "2026-11-20T13:22:26Z",
-   "times": 1,
-   "score": 73,
-   "delta": 0,
-   "tvl_usd": 116944067.1738904,
-   "safe_wake": {
-    "safe": "0x0a0e\u2026f8dd",
-    "delta": 1,
-    "idle_days": 33.7,
-    "previous_run": "2026-11-20T07:14:54Z"
-   }
-  },
-  {
-   "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|ethereum-l1:0xbeef0c075da5d01112ae5cf34d257074fb5ddb2f",
-   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
-   "severity": "medium",
-   "chain": "Ethereum L1",
-   "target": "0xbeef0c075da5d01112ae5cf34d257074fb5ddb2f",
-   "title": "0xbeef\u2026db2f",
-   "first_seen": "2026-11-20T13:22:26Z",
-   "last_seen": "2026-11-20T13:22:26Z",
-   "times": 1,
-   "score": 73,
-   "delta": 0,
-   "tvl_usd": 159226671.4230677,
-   "safe_wake": {
-    "safe": "0x0a0e\u2026f8dd",
-    "delta": 1,
-    "idle_days": 33.7,
-    "previous_run": "2026-11-20T07:14:54Z"
-   }
   },
   {
    "key": "a queued change against this contract executes within 48 h|plasma:0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",

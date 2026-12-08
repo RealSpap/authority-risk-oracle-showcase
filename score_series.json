@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-08T07:14:42Z",
+ "run_utc": "2026-12-08T13:14:12Z",
  "targets": 203,
  "moves_recorded": 64,
  "series": {
@@ -2947,7 +2947,7 @@
  },
  "calibration": {
   "window_days": 14,
-  "actions": 12,
+  "actions": 17,
   "excluded_undecoded": 0,
   "excluded_other_target": 0,
   "under_40": 2,
@@ -2955,7 +2955,7 @@
    "critical": 2,
    "weak": 0,
    "moderate": 9,
-   "decent": 1,
+   "decent": 6,
    "strong": 0
   },
   "list": [
@@ -3066,6 +3066,51 @@
     "tx": null,
     "score_then": 56,
     "band_then": "moderate"
+   },
+   {
+    "kind": "admin changed (independent read)",
+    "key": "base:0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
+    "t": "2026-12-08T13:08:13Z",
+    "via": null,
+    "tx": null,
+    "score_then": 72,
+    "band_then": "decent"
+   },
+   {
+    "kind": "admin changed (independent read)",
+    "key": "base:0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a",
+    "t": "2026-12-08T13:08:13Z",
+    "via": null,
+    "tx": null,
+    "score_then": 72,
+    "band_then": "decent"
+   },
+   {
+    "kind": "admin changed (independent read)",
+    "key": "ethereum-l1:0xbeef047a543e45807105e51a8bbefcc5950fcfba",
+    "t": "2026-12-08T13:08:13Z",
+    "via": null,
+    "tx": null,
+    "score_then": 73,
+    "band_then": "decent"
+   },
+   {
+    "kind": "admin changed (independent read)",
+    "key": "ethereum-l1:0xbeef01735c132ada46aa9aa4c54623caa92a64cb",
+    "t": "2026-12-08T13:08:13Z",
+    "via": null,
+    "tx": null,
+    "score_then": 73,
+    "band_then": "decent"
+   },
+   {
+    "kind": "admin changed (independent read)",
+    "key": "monad:0x32841a8511d5c2c5b253f45668780b99139e476d",
+    "t": "2026-12-08T13:08:13Z",
+    "via": null,
+    "tx": null,
+    "score_then": 67,
+    "band_then": "decent"
    }
   ],
   "read_as": "every authority action the watch observed in the window (a timelock operation queued or executed against a tracked contract, an admin change read independently) and the composite score the contract carried at that moment. Small counts prove little; the file grows with every run and the chained log keeps every move"

@@ -1,32 +1,30 @@
 # Authority risk digest, 2026-12-08 01:23 UTC
 
-## Needs a person, 2026-12-08T01:23:01Z: 23 item(s) (priority 1: 13, priority 2: 9, priority 3: 1); oldest 58.2 d
+## Needs a person, 2026-12-08T01:23:01Z: 22 item(s) (priority 1: 12, priority 2: 9, priority 3: 1); oldest 58.2 d
 
-### Overdue: 11 priority-1 item(s) waiting for more than 2 day(s), back in the alarm
-- **Safe AddedOwner** arbitrum 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (6.5 d): AddedOwner 0x52d4…9888 (compound_v3)
-- **Safe AddedOwner** arbitrum 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (6.5 d): AddedOwner 0x4E2f…3799 (compound_v3)
-- **Safe AddedOwner** arbitrum 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (6.5 d): AddedOwner 0xbfeF…0ab2 (compound_v3)
-- **Safe RemovedOwner** arbitrum 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (6.5 d): RemovedOwner 0xa1bB…2b53 (compound_v3)
-- **queued operation executable** ethereum 0x3ffFbAdAF827559da092217e474760E2b2c3CeDd (6.5 d): nested timelock: execute(address,bytes) via Arbitrum L1 Timelock
+### Overdue: 10 priority-1 item(s) waiting for more than 2 day(s), back in the alarm
+- **Safe AddedOwner** arbitrum 0x78E6…1a9d (6.5 d): AddedOwner 0x52d4…9888 (compound_v3)
+- **Safe AddedOwner** arbitrum 0x78E6…1a9d (6.5 d): AddedOwner 0x4E2f…3799 (compound_v3)
+- **Safe AddedOwner** arbitrum 0x78E6…1a9d (6.5 d): AddedOwner 0xbfeF…0ab2 (compound_v3)
+- **Safe RemovedOwner** arbitrum 0x78E6…1a9d (6.5 d): RemovedOwner 0xa1bB…2b53 (compound_v3)
 - **Safe AddedOwner** robinhood 0x000000a151650b85742d8c286E09ABa7bE9BDB82 (6.2 d): AddedOwner 0x0009…329F (beefy)
 - **Safe RemovedOwner** robinhood 0x000000a151650b85742d8c286E09ABa7bE9BDB82 (6.2 d): RemovedOwner 0x6dcA…1E85 (beefy)
-- **Safe AddedOwner** base 0x3cb4653F3B45F448D9100b118B75a1503281d2ee (2.2 d): AddedOwner 0x52d4…9888 (compound_v3)
-- **Safe AddedOwner** base 0x3cb4653F3B45F448D9100b118B75a1503281d2ee (2.2 d): AddedOwner 0x4E2f…3799 (compound_v3)
-- **Safe AddedOwner** base 0x3cb4653F3B45F448D9100b118B75a1503281d2ee (2.2 d): AddedOwner 0xbfeF…0ab2 (compound_v3)
-- **Safe RemovedOwner** base 0x3cb4653F3B45F448D9100b118B75a1503281d2ee (2.2 d): RemovedOwner 0xa1bB…2b53 (compound_v3)
+- **Safe AddedOwner** base 0x3cb4…d2ee (2.2 d): AddedOwner 0x52d4…9888 (compound_v3)
+- **Safe AddedOwner** base 0x3cb4…d2ee (2.2 d): AddedOwner 0x4E2f…3799 (compound_v3)
+- **Safe AddedOwner** base 0x3cb4…d2ee (2.2 d): AddedOwner 0xbfeF…0ab2 (compound_v3)
+- **Safe RemovedOwner** base 0x3cb4…d2ee (2.2 d): RemovedOwner 0xa1bB…2b53 (compound_v3)
 
-### Something happened: read before trusting the score (13)
-- **Safe AddedOwner** arbitrum 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (6.5 d): AddedOwner 0x52d4…9888 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** arbitrum 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (6.5 d): AddedOwner 0x4E2f…3799 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** arbitrum 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (6.5 d): AddedOwner 0xbfeF…0ab2 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** arbitrum 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (6.5 d): RemovedOwner 0xa1bB…2b53 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **queued operation executable** ethereum 0x3ffFbAdAF827559da092217e474760E2b2c3CeDd (6.5 d): nested timelock: execute(address,bytes) via Arbitrum L1 Timelock. To do: read the call before it lands. (pending_ops.json)
+### Something happened: read before trusting the score (12)
+- **Safe AddedOwner** arbitrum 0x78E6…1a9d (6.5 d): AddedOwner 0x52d4…9888 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** arbitrum 0x78E6…1a9d (6.5 d): AddedOwner 0x4E2f…3799 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** arbitrum 0x78E6…1a9d (6.5 d): AddedOwner 0xbfeF…0ab2 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** arbitrum 0x78E6…1a9d (6.5 d): RemovedOwner 0xa1bB…2b53 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** robinhood 0x000000a151650b85742d8c286E09ABa7bE9BDB82 (6.2 d): AddedOwner 0x0009…329F (beefy). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe RemovedOwner** robinhood 0x000000a151650b85742d8c286E09ABa7bE9BDB82 (6.2 d): RemovedOwner 0x6dcA…1E85 (beefy). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** base 0x3cb4653F3B45F448D9100b118B75a1503281d2ee (2.2 d): AddedOwner 0x52d4…9888 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** base 0x3cb4653F3B45F448D9100b118B75a1503281d2ee (2.2 d): AddedOwner 0x4E2f…3799 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** base 0x3cb4653F3B45F448D9100b118B75a1503281d2ee (2.2 d): AddedOwner 0xbfeF…0ab2 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** base 0x3cb4653F3B45F448D9100b118B75a1503281d2ee (2.2 d): RemovedOwner 0xa1bB…2b53 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** base 0x3cb4…d2ee (2.2 d): AddedOwner 0x52d4…9888 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** base 0x3cb4…d2ee (2.2 d): AddedOwner 0x4E2f…3799 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** base 0x3cb4…d2ee (2.2 d): AddedOwner 0xbfeF…0ab2 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** base 0x3cb4…d2ee (2.2 d): RemovedOwner 0xa1bB…2b53 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** base 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (0.7 d): AddedOwner 0x6799…a17B (midas_default_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe RemovedOwner** base 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (0.7 d): RemovedOwner 0xC50B…6880 (midas_default_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 
@@ -56,16 +54,15 @@
 - Ethereum L1 (Sepolia): 39 targets, first entry turns stale in 212 h (2026-12-16 21:20 UTC); oldest update 2026-12-07 21:20 UTC
 
 ## Safe authority changes, last 7 days
-- arbitrum: RemovedOwner 0xa1bB…2b53 on 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (compound_v3), tx 0d5f22ba275d1c10c3816a6bc62647778004aa238a6f6248ce864014935ac433
-- arbitrum: AddedOwner 0x52d4…9888 on 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (compound_v3), tx 0d5f22ba275d1c10c3816a6bc62647778004aa238a6f6248ce864014935ac433
-- arbitrum: AddedOwner 0x4E2f…3799 on 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (compound_v3), tx 0d5f22ba275d1c10c3816a6bc62647778004aa238a6f6248ce864014935ac433
-- arbitrum: AddedOwner 0xbfeF…0ab2 on 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (compound_v3), tx 0d5f22ba275d1c10c3816a6bc62647778004aa238a6f6248ce864014935ac433
+- arbitrum: RemovedOwner 0xa1bB…2b53 on 0x78E6…1a9d (compound_v3), tx 0d5f22ba275d1c10c3816a6bc62647778004aa238a6f6248ce864014935ac433
+- arbitrum: AddedOwner 0x52d4…9888 on 0x78E6…1a9d (compound_v3), tx 0d5f22ba275d1c10c3816a6bc62647778004aa238a6f6248ce864014935ac433
+- arbitrum: AddedOwner 0x4E2f…3799 on 0x78E6…1a9d (compound_v3), tx 0d5f22ba275d1c10c3816a6bc62647778004aa238a6f6248ce864014935ac433
+- arbitrum: AddedOwner 0xbfeF…0ab2 on 0x78E6…1a9d (compound_v3), tx 0d5f22ba275d1c10c3816a6bc62647778004aa238a6f6248ce864014935ac433
 - robinhood: RemovedOwner 0x6dcA…1E85 on 0x000000a151650b85742d8c286E09ABa7bE9BDB82 (beefy), tx 2808e9639f8bd9914d04af723ca98dfa64ba8ee69dd354fc6207d35a8f073c9d
 - robinhood: AddedOwner 0x0009…329F on 0x000000a151650b85742d8c286E09ABa7bE9BDB82 (beefy), tx 2808e9639f8bd9914d04af723ca98dfa64ba8ee69dd354fc6207d35a8f073c9d
 - not attempted: tempo (public RPC returned no control events); monad (public RPC caps eth_getLogs near 100 blocks); hyperliquid (public RPC rate-limits the query)
 
 ## Timelock queue
-- **executable or waiting** Arbitrum L1 Timelock: 0x3ffFbAdAF827559da092217e474760E2b2c3CeDd execute(address,bytes) ready at 2026-12-01 11:51Z (ready)
 - **executable or waiting** Arbitrum L2 Core Governor Timelock: 0x0000000000000000000000000000000000000064 sendTxToL1(address,bytes) ready at 2026-12-12 01:09Z (waiting)
 - **executable or waiting** arbitrum timelock 0x5f5e…df0f, found by the independent reader (1 tracked contract): 0xd85E038593d7A098614721EaE955EC2022B9B91B updatePnlHandler(address) ready at 2026-12-12 18:04Z (waiting)
 - cleared, queued 2026-11-23: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x52Aa899454998Be5b000Ad077a46Bbe360F4e497 collectRevenue(address[])

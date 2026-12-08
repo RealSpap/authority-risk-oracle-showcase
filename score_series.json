@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-08T13:14:12Z",
+ "run_utc": "2026-12-08T18:34:17Z",
  "targets": 203,
  "moves_recorded": 64,
  "series": {
@@ -2947,7 +2947,7 @@
  },
  "calibration": {
   "window_days": 14,
-  "actions": 17,
+  "actions": 18,
   "excluded_undecoded": 0,
   "excluded_other_target": 0,
   "under_40": 2,
@@ -2956,7 +2956,7 @@
    "weak": 0,
    "moderate": 9,
    "decent": 6,
-   "strong": 0
+   "strong": 1
   },
   "list": [
    {
@@ -3111,6 +3111,15 @@
     "tx": null,
     "score_then": 67,
     "band_then": "decent"
+   },
+   {
+    "kind": "admin changed (independent read)",
+    "key": "ethereum-l1:0x6a8cbed756804b16e05e741edabd5cb544ae21bf",
+    "t": "2026-12-08T18:28:15Z",
+    "via": null,
+    "tx": null,
+    "score_then": 81,
+    "band_then": "strong"
    }
   ],
   "read_as": "every authority action the watch observed in the window (a timelock operation queued or executed against a tracked contract, an admin change read independently) and the composite score the contract carried at that moment. Small counts prove little; the file grows with every run and the chained log keeps every move"

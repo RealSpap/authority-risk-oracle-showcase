@@ -1,39 +1,15 @@
 {
- "generated_utc": "2026-12-08T13:27:52Z",
- "total": 34,
+ "generated_utc": "2026-12-08T18:44:08Z",
+ "total": 18,
  "by_priority": {
-  "1": 15,
-  "2": 18,
-  "3": 1
+  "1": 7,
+  "2": 8,
+  "3": 3
  },
- "overdue": 2,
+ "overdue": 0,
  "overdue_days": 2.0,
- "oldest_days": 58.7,
+ "oldest_days": 58.9,
  "items": [
-  {
-   "priority": 1,
-   "kind": "Safe AddedOwner",
-   "chain": "robinhood",
-   "target": "0x000000a151650b85742d8c286E09ABa7bE9BDB82",
-   "text": "AddedOwner 0x0009\u2026329F (beefy)",
-   "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
-   "source": "safe_changes.json",
-   "first_seen": "2026-12-01T19:26:12Z",
-   "age_days": 6.8,
-   "overdue": true
-  },
-  {
-   "priority": 1,
-   "kind": "Safe RemovedOwner",
-   "chain": "robinhood",
-   "target": "0x000000a151650b85742d8c286E09ABa7bE9BDB82",
-   "text": "RemovedOwner 0x6dcA\u20261E85 (beefy)",
-   "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
-   "source": "safe_changes.json",
-   "first_seen": "2026-12-01T19:26:12Z",
-   "age_days": 6.8,
-   "overdue": true
-  },
   {
    "priority": 1,
    "kind": "Safe AddedOwner",
@@ -43,7 +19,7 @@
    "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
    "source": "safe_changes.json",
    "first_seen": "2026-12-07T07:24:18Z",
-   "age_days": 1.3,
+   "age_days": 1.5,
    "overdue": false
   },
   {
@@ -55,31 +31,7 @@
    "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
    "source": "safe_changes.json",
    "first_seen": "2026-12-07T07:24:18Z",
-   "age_days": 1.3,
-   "overdue": false
-  },
-  {
-   "priority": 1,
-   "kind": "Safe RemovedOwner",
-   "chain": "monad",
-   "target": "0x0A0e559bc3b0950a7e448F0d4894db195b9cf8DD",
-   "text": "RemovedOwner 0xBC27\u20268968 (morpho_vault_owner)",
-   "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
-   "source": "safe_changes.json",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
-   "overdue": false
-  },
-  {
-   "priority": 1,
-   "kind": "Safe RemovedOwner",
-   "chain": "monad",
-   "target": "0x827e86072B06674a077f592A531dcE4590aDeCdB",
-   "text": "RemovedOwner 0x1Dc4\u202635A3 (morpho_vault_curator)",
-   "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
-   "source": "safe_changes.json",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
+   "age_days": 1.5,
    "overdue": false
   },
   {
@@ -91,7 +43,7 @@
    "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
    "source": "safe_changes.json",
    "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
+   "age_days": 0.2,
    "overdue": false
   },
   {
@@ -103,67 +55,7 @@
    "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
    "source": "safe_changes.json",
    "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
-   "overdue": false
-  },
-  {
-   "priority": 1,
-   "kind": "admin read changed",
-   "chain": "base",
-   "target": "0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
-   "text": "admin read changed since the previous run: safe 0x0a0e\u2026f8dd 5-of-10 [contract timelock 604800s] [signers: 10 eoa] -> safe 0x0a0e559bc3b0950a7e448f0d4894db195b9cf8dd 5-of-9 [contract timelock 604800s] (via owner()); signer composition changed since the previous run: 10 eoa -> 9 eoa (this holder gover",
-   "todo": "confirm the new admin path and whether the score should move before the next push",
-   "source": "second_opinion.json changed",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
-   "overdue": false
-  },
-  {
-   "priority": 1,
-   "kind": "admin read changed",
-   "chain": "base",
-   "target": "0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a",
-   "text": "admin read changed since the previous run: safe 0x0a0e\u2026f8dd 5-of-10 [contract timelock 1209600s] [signers: 10 eoa] -> safe 0x0a0e559bc3b0950a7e448f0d4894db195b9cf8dd 5-of-9 [contract timelock 1209600s] (via owner()); signer composition changed since the previous run: 10 eoa -> 9 eoa (this holder gov",
-   "todo": "confirm the new admin path and whether the score should move before the next push",
-   "source": "second_opinion.json changed",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
-   "overdue": false
-  },
-  {
-   "priority": 1,
-   "kind": "admin read changed",
-   "chain": "ethereum-l1",
-   "target": "0xbeef01735c132ada46aa9aa4c54623caa92a64cb",
-   "text": "admin read changed since the previous run: safe 0x0a0e\u2026f8dd 5-of-10 [contract timelock 604800s] [signers: 10 eoa] -> safe 0x0a0e559bc3b0950a7e448f0d4894db195b9cf8dd 5-of-9 [contract timelock 604800s] (via owner()); signer composition changed since the previous run: 10 eoa -> 9 eoa (this holder gover",
-   "todo": "confirm the new admin path and whether the score should move before the next push",
-   "source": "second_opinion.json changed",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
-   "overdue": false
-  },
-  {
-   "priority": 1,
-   "kind": "admin read changed",
-   "chain": "ethereum-l1",
-   "target": "0xbeef047a543e45807105e51a8bbefcc5950fcfba",
-   "text": "admin read changed since the previous run: safe 0x0a0e\u2026f8dd 5-of-10 [contract timelock 604800s] [signers: 10 eoa] -> safe 0x0a0e559bc3b0950a7e448f0d4894db195b9cf8dd 5-of-9 [contract timelock 604800s] (via owner()); signer composition changed since the previous run: 10 eoa -> 9 eoa (this holder gover",
-   "todo": "confirm the new admin path and whether the score should move before the next push",
-   "source": "second_opinion.json changed",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
-   "overdue": false
-  },
-  {
-   "priority": 1,
-   "kind": "admin read changed",
-   "chain": "monad",
-   "target": "0x32841a8511d5c2c5b253f45668780b99139e476d",
-   "text": "admin read changed since the previous run: safe 0x0a0e\u2026f8dd 5-of-10 [contract timelock 1209600s] [signers: 10 eoa] -> safe 0x0a0e559bc3b0950a7e448f0d4894db195b9cf8dd 5-of-9 [contract timelock 1209600s] (via owner()); signer composition changed since the previous run: 10 eoa -> 9 eoa (this holder gov",
-   "todo": "confirm the new admin path and whether the score should move before the next push",
-   "source": "second_opinion.json changed",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
+   "age_days": 0.2,
    "overdue": false
   },
   {
@@ -175,7 +67,7 @@
    "todo": "read the call before it lands",
    "source": "pending_ops.json",
    "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
+   "age_days": 0.2,
    "overdue": false
   },
   {
@@ -187,6 +79,18 @@
    "todo": "read the call before it lands",
    "source": "pending_ops.json",
    "first_seen": "2026-12-08T13:27:52Z",
+   "age_days": 0.2,
+   "overdue": false
+  },
+  {
+   "priority": 1,
+   "kind": "admin read changed",
+   "chain": "ethereum-l1",
+   "target": "0x6a8cbed756804b16e05e741edabd5cb544ae21bf",
+   "text": "admin read changed since the previous run: contract 0xeda0108d5bb8cde2ba4a59e22f3ed5d211c77187 -> contract 0xeda010c47aef0574fe98d02b0de3648f81daf149 (via admin())",
+   "todo": "confirm the new admin path and whether the score should move before the next push",
+   "source": "second_opinion.json changed",
+   "first_seen": "2026-12-08T18:44:08Z",
    "age_days": 0.0,
    "overdue": false
   },
@@ -199,7 +103,7 @@
    "todo": "say what this guard checks and who can change it",
    "source": "second_opinion.json guard_detail",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 58.7,
+   "age_days": 58.9,
    "overdue": false
   },
   {
@@ -211,7 +115,7 @@
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 58.7,
+   "age_days": 58.9,
    "overdue": false
   },
   {
@@ -223,7 +127,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 58.7,
+   "age_days": 58.9,
    "overdue": false
   },
   {
@@ -235,7 +139,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 58.7,
+   "age_days": 58.9,
    "overdue": false
   },
   {
@@ -247,7 +151,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 58.7,
+   "age_days": 58.9,
    "overdue": false
   },
   {
@@ -259,7 +163,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-10-17T19:07:19Z",
-   "age_days": 51.8,
+   "age_days": 52.0,
    "overdue": false
   },
   {
@@ -267,131 +171,11 @@
    "kind": "timelock queue unread",
    "chain": "hyperliquid",
    "target": "0xc5ded4f7f53919c714059a17d31371ae847e23d2",
-   "text": "hyperliquid timelock 0xc5de\u202623d2, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32000, 'message': 'execution aborted (timeout = 5s)'})",
+   "text": "hyperliquid timelock 0xc5de\u202623d2, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32005, 'message': 'rate limited'})",
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-07T01:29:19Z",
-   "age_days": 1.5,
-   "overdue": false
-  },
-  {
-   "priority": 2,
-   "kind": "second opinion disagrees",
-   "chain": "hyperliquid",
-   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
-   "text": "the score says one key does everything (10), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(); the multisig score says no real multisig (0), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner()",
-   "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
-   "source": "second_opinion.json disagreements",
-   "first_seen": "2026-12-07T07:24:18Z",
-   "age_days": 1.3,
-   "overdue": false
-  },
-  {
-   "priority": 2,
-   "kind": "admin Safe woke up",
-   "chain": "base",
-   "target": "0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
-   "text": "base:0x0a0e\u2026f8dd executed after a long idle stretch",
-   "todo": "find what it executed; an upgrade or a parameter change often follows",
-   "source": "safe_activity.json",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
-   "overdue": false
-  },
-  {
-   "priority": 2,
-   "kind": "admin Safe woke up",
-   "chain": "base",
-   "target": "0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a",
-   "text": "base:0x0a0e\u2026f8dd executed after a long idle stretch",
-   "todo": "find what it executed; an upgrade or a parameter change often follows",
-   "source": "safe_activity.json",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
-   "overdue": false
-  },
-  {
-   "priority": 2,
-   "kind": "admin Safe woke up",
-   "chain": "ethereum-l1",
-   "target": "0xbeef01735c132ada46aa9aa4c54623caa92a64cb",
-   "text": "ethereum-l1:0x0a0e\u2026f8dd executed after a long idle stretch",
-   "todo": "find what it executed; an upgrade or a parameter change often follows",
-   "source": "safe_activity.json",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
-   "overdue": false
-  },
-  {
-   "priority": 2,
-   "kind": "admin Safe woke up",
-   "chain": "ethereum-l1",
-   "target": "0xbeef047a543e45807105e51a8bbefcc5950fcfba",
-   "text": "ethereum-l1:0x0a0e\u2026f8dd executed after a long idle stretch",
-   "todo": "find what it executed; an upgrade or a parameter change often follows",
-   "source": "safe_activity.json",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
-   "overdue": false
-  },
-  {
-   "priority": 2,
-   "kind": "admin Safe woke up",
-   "chain": "ethereum-l1",
-   "target": "0xbeef088055857739c12cd3765f20b7679def0f51",
-   "text": "ethereum-l1:0x0a0e\u2026f8dd executed after a long idle stretch",
-   "todo": "find what it executed; an upgrade or a parameter change often follows",
-   "source": "safe_activity.json",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
-   "overdue": false
-  },
-  {
-   "priority": 2,
-   "kind": "admin Safe woke up",
-   "chain": "ethereum-l1",
-   "target": "0xbeef0c075da5d01112ae5cf34d257074fb5ddb2f",
-   "text": "ethereum-l1:0x0a0e\u2026f8dd executed after a long idle stretch",
-   "todo": "find what it executed; an upgrade or a parameter change often follows",
-   "source": "safe_activity.json",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
-   "overdue": false
-  },
-  {
-   "priority": 2,
-   "kind": "admin Safe woke up",
-   "chain": "monad",
-   "target": "0x32841a8511d5c2c5b253f45668780b99139e476d",
-   "text": "monad:0x0a0e\u2026f8dd executed after a long idle stretch",
-   "todo": "find what it executed; an upgrade or a parameter change often follows",
-   "source": "safe_activity.json",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
-   "overdue": false
-  },
-  {
-   "priority": 2,
-   "kind": "admin Safe woke up",
-   "chain": "robinhood",
-   "target": "0xbeeff0fb1dc19344a87b8479dab60a2e16160737",
-   "text": "robinhood:0xd062\u20265ef4 executed after a long idle stretch",
-   "todo": "find what it executed; an upgrade or a parameter change often follows",
-   "source": "safe_activity.json",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
-   "overdue": false
-  },
-  {
-   "priority": 2,
-   "kind": "admin Safe woke up",
-   "chain": "robinhood",
-   "target": "0xbeefff136e3684273e6aa75a1669b784b373a4fd",
-   "text": "robinhood:0xd062\u20265ef4 executed after a long idle stretch",
-   "todo": "find what it executed; an upgrade or a parameter change often follows",
-   "source": "safe_activity.json",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
+   "age_days": 1.7,
    "overdue": false
   },
   {
@@ -403,7 +187,7 @@
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
    "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.0,
+   "age_days": 0.2,
    "overdue": false
   },
   {
@@ -415,7 +199,31 @@
    "todo": "compare with the published admin-key score; holders cannot be listed on this contract",
    "source": "admin_probe.json",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 58.7,
+   "age_days": 58.9,
+   "overdue": false
+  },
+  {
+   "priority": 3,
+   "kind": "Safe modules not read this run",
+   "chain": "hyperliquid",
+   "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
+   "text": "RPC did not answer getModulesPaginated",
+   "todo": "nothing to do unless it repeats",
+   "source": "second_opinion.json",
+   "first_seen": "2026-12-08T18:44:08Z",
+   "age_days": 0.0,
+   "overdue": false
+  },
+  {
+   "priority": 3,
+   "kind": "admin role holder seen",
+   "chain": "hyperliquid",
+   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
+   "text": "1 known contract(s) hold DEFAULT_ADMIN_ROLE; the list is not complete",
+   "todo": "compare with the published admin-key score; holders cannot be listed on this contract",
+   "source": "admin_probe.json",
+   "first_seen": "2026-12-08T18:44:08Z",
+   "age_days": 0.0,
    "overdue": false
   }
  ],

@@ -30,54 +30,32 @@
       "grove_steakhouse"
      ],
      "timestamp": 1796724028
-    },
-    {
-     "name": "RemovedOwner",
-     "value": "0x6dcA\u20261E85",
-     "block": 127549906,
-     "tx": "2808e9639f8bd9914d04af723ca98dfa64ba8ee69dd354fc6207d35a8f073c9d",
-     "safe": "0x000000a151650b85742d8c286E09ABa7bE9BDB82",
-     "groups": [
-      "beefy"
-     ],
-     "timestamp": 1796149775
-    },
-    {
-     "name": "AddedOwner",
-     "value": "0x0009\u2026329F",
-     "block": 127549906,
-     "tx": "2808e9639f8bd9914d04af723ca98dfa64ba8ee69dd354fc6207d35a8f073c9d",
-     "safe": "0x000000a151650b85742d8c286E09ABa7bE9BDB82",
-     "groups": [
-      "beefy"
-     ],
-     "timestamp": 1796149775
     }
    ],
-   "control": 42,
+   "control": 41,
    "status": "ok",
-   "fromBlock": 127364200,
-   "toBlock": 133093052,
+   "fromBlock": 127552984,
+   "toBlock": 133281333,
    "days_read": 7
   },
   {
    "ecosystem": "ethereum-l1",
    "safes": 15,
    "events": [],
-   "control": 19,
+   "control": 18,
    "status": "ok",
-   "fromBlock": 26535496,
-   "toBlock": 26585715,
+   "fromBlock": 26537088,
+   "toBlock": 26587293,
    "days_read": 7
   },
   {
    "ecosystem": "arbitrum",
    "safes": 14,
    "events": [],
-   "control": 21,
+   "control": 25,
    "status": "ok",
-   "fromBlock": 529159190,
-   "toBlock": 531427172,
+   "fromBlock": 529231137,
+   "toBlock": 531499879,
    "days_read": 7
   },
   {
@@ -109,8 +87,8 @@
    ],
    "control": null,
    "status": "UNREAD (call budget exhausted)",
-   "fromBlock": 64702602,
-   "toBlock": 67726606,
+   "fromBlock": 64798632,
+   "toBlock": 67822633,
    "days_read": 7
   },
   {
@@ -119,8 +97,8 @@
    "events": [],
    "control": 1,
    "status": "ok",
-   "fromBlock": 51719300,
-   "toBlock": 52843572,
+   "fromBlock": 51754968,
+   "toBlock": 52879149,
    "days_read": 7
   },
   {
@@ -129,53 +107,31 @@
    "events": [],
    "control": 9,
    "status": "ok",
-   "fromBlock": 39155486,
-   "toBlock": 39760249,
+   "fromBlock": 39174660,
+   "toBlock": 39779423,
    "days_read": 7
   },
   {
    "ecosystem": "monad",
    "safes": 13,
-   "events": [
-    {
-     "name": "RemovedOwner",
-     "value": "0xBC27\u20268968",
-     "block": 128968879,
-     "tx": "8c2db4edd79e06b8fef8365a44e2863f2fddb892b0de15a7c6fc82c3e346d3b1",
-     "safe": "0x0A0e559bc3b0950a7e448F0d4894db195b9cf8DD",
-     "groups": [
-      "morpho_vault_owner"
-     ],
-     "timestamp": 1796720730
-    },
-    {
-     "name": "RemovedOwner",
-     "value": "0x1Dc4\u202635A3",
-     "block": 128968927,
-     "tx": "59a099395833280790ddd6d14c61b490374b9aa4f75acf1791b4ced5216c45c9",
-     "safe": "0x827e86072B06674a077f592A531dcE4590aDeCdB",
-     "groups": [
-      "morpho_vault_curator"
-     ],
-     "timestamp": 1796720744
-    }
-   ],
-   "control": 2,
-   "status": "ok",
-   "fromBlock": 128933804,
-   "toBlock": 129019495,
-   "days_read": 0.3
+   "events": [],
+   "control": 0,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 18 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 128997286,
+   "toBlock": 129083011,
+   "days_read": 0.3,
+   "control_witness": 18
   },
   {
    "ecosystem": "hyperliquid",
    "safes": 5,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 7 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 53090113,
-   "toBlock": 53353621,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 4 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 53109618,
+   "toBlock": 53373138,
    "days_read": 3.0,
-   "control_witness": 7
+   "control_witness": 4
   }
  ]
 }

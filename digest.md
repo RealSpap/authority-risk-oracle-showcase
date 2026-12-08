@@ -1,8 +1,8 @@
 # Authority risk digest, 2026-12-07 01:29 UTC
 
-## Needs a person, 2026-12-07T01:29:19Z: 23 item(s) (priority 1: 15, priority 2: 7, priority 3: 1); oldest 57.2 d
+## Needs a person, 2026-12-07T01:29:19Z: 19 item(s) (priority 1: 11, priority 2: 7, priority 3: 1); oldest 57.2 d
 
-### Overdue: 8 priority-1 item(s) waiting for more than 2 day(s), back in the alarm
+### Overdue: 7 priority-1 item(s) waiting for more than 2 day(s), back in the alarm
 - **Safe AddedOwner** arbitrum 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (5.5 d): AddedOwner 0x52d4…9888 (compound_v3)
 - **Safe AddedOwner** arbitrum 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (5.5 d): AddedOwner 0x4E2f…3799 (compound_v3)
 - **Safe AddedOwner** arbitrum 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (5.5 d): AddedOwner 0xbfeF…0ab2 (compound_v3)
@@ -10,9 +10,8 @@
 - **queued operation executable** ethereum 0x3ffFbAdAF827559da092217e474760E2b2c3CeDd (5.5 d): nested timelock: execute(address,bytes) via Arbitrum L1 Timelock
 - **Safe AddedOwner** robinhood 0x000000a151650b85742d8c286E09ABa7bE9BDB82 (5.3 d): AddedOwner 0x0009…329F (beefy)
 - **Safe RemovedOwner** robinhood 0x000000a151650b85742d8c286E09ABa7bE9BDB82 (5.3 d): RemovedOwner 0x6dcA…1E85 (beefy)
-- **queued operation executable** arbitrum 0x0B1a513ee24972DAEf112bC777a5610d4325C9e7 (3.3 d): parameter change: updateMaxSupplyShares(uint256) via arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract)
 
-### Something happened: read before trusting the score (15)
+### Something happened: read before trusting the score (11)
 - **Safe AddedOwner** arbitrum 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (5.5 d): AddedOwner 0x52d4…9888 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** arbitrum 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (5.5 d): AddedOwner 0x4E2f…3799 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** arbitrum 0x78E6317DD6D43DdbDa00Dce32C2CbaFc99361a9d (5.5 d): AddedOwner 0xbfeF…0ab2 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
@@ -20,10 +19,6 @@
 - **queued operation executable** ethereum 0x3ffFbAdAF827559da092217e474760E2b2c3CeDd (5.5 d): nested timelock: execute(address,bytes) via Arbitrum L1 Timelock. To do: read the call before it lands. (pending_ops.json)
 - **Safe AddedOwner** robinhood 0x000000a151650b85742d8c286E09ABa7bE9BDB82 (5.3 d): AddedOwner 0x0009…329F (beefy). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe RemovedOwner** robinhood 0x000000a151650b85742d8c286E09ABa7bE9BDB82 (5.3 d): RemovedOwner 0x6dcA…1E85 (beefy). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **queued operation executable** arbitrum 0x0B1a513ee24972DAEf112bC777a5610d4325C9e7 (3.3 d): parameter change: updateMaxSupplyShares(uint256) via arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
-- **queued operation executable** arbitrum 0x52Aa899454998Be5b000Ad077a46Bbe360F4e497 (2.0 d): upgrade: removeImplementation(address) via arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
-- **queued operation executable** ethereum 0x2386DC45AdDed673317eF068992F19421B481F4c (2.0 d): nested timelock: executePayload(address,string,bytes) via ethereum-l1 timelock 0x2386…1f4c, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
-- **queued operation executable** plasma 0x52Aa899454998Be5b000Ad077a46Bbe360F4e497 (2.0 d): upgrade: removeImplementation(address) via plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
 - **Safe AddedOwner** base 0x3cb4653F3B45F448D9100b118B75a1503281d2ee (1.3 d): AddedOwner 0x52d4…9888 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** base 0x3cb4653F3B45F448D9100b118B75a1503281d2ee (1.3 d): AddedOwner 0x4E2f…3799 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** base 0x3cb4653F3B45F448D9100b118B75a1503281d2ee (1.3 d): AddedOwner 0xbfeF…0ab2 (compound_v3). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)

@@ -1116,40 +1116,48 @@
    "first_seen_utc": "2026-12-02T19:00:55Z",
    "due_utc": "2026-12-03T14:12:04Z",
    "notice_hours": 19.2,
-   "state": "queued",
+   "state": "resolved",
    "chain": "arbitrum",
    "timelock": "arbitrum timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
-   "what": "parameter change"
+   "what": "parameter change",
+   "resolved_seen_utc": "2026-12-08T01:00:48Z",
+   "final_state": "unknown"
   },
   "arbitrum:0x4d6ce4f4498d59eed397bcbc687805a07f9b2346:0x637485386603161918b77c051af99314453a479b461a4738f2f8ee31d64f4a23": {
    "outcome": "warned",
    "first_seen_utc": "2026-12-04T01:01:19Z",
    "due_utc": "2026-12-04T23:00:27Z",
    "notice_hours": 22.0,
-   "state": "queued",
+   "state": "resolved",
    "chain": "arbitrum",
    "timelock": "arbitrum timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
-   "what": "upgrade"
+   "what": "upgrade",
+   "resolved_seen_utc": "2026-12-08T01:00:48Z",
+   "final_state": "unknown"
   },
   "ethereum:0x2386dc45added673317ef068992f19421b481f4c:0xccdecb0f94dc87b060670f7dd95b21dd791995f769d50cd9ad14738eddec2f9f": {
    "outcome": "warned",
    "first_seen_utc": "2026-12-04T01:01:19Z",
    "due_utc": "2026-12-04T22:56:59Z",
    "notice_hours": 21.9,
-   "state": "queued",
+   "state": "resolved",
    "chain": "ethereum",
    "timelock": "ethereum-l1 timelock 0x2386\u20261f4c, found by the independent reader (1 tracked contract)",
-   "what": "nested timelock"
+   "what": "nested timelock",
+   "resolved_seen_utc": "2026-12-08T01:00:48Z",
+   "final_state": "unknown"
   },
   "plasma:0x4d6ce4f4498d59eed397bcbc687805a07f9b2346:0xa944e39db8e8fbbcf5b70a89b3ca3c1cb92755f45cd5e0cda7b69a32e7b96969": {
    "outcome": "warned",
    "first_seen_utc": "2026-12-04T01:01:19Z",
    "due_utc": "2026-12-04T22:59:40Z",
    "notice_hours": 22.0,
-   "state": "queued",
+   "state": "resolved",
    "chain": "plasma",
    "timelock": "plasma timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
-   "what": "upgrade"
+   "what": "upgrade",
+   "resolved_seen_utc": "2026-12-08T01:00:48Z",
+   "final_state": "unknown"
   },
   "arbitrum:0x34d45e99f7d8c45ed05b5ca72d54bbd1fb3f98f0:0x52f5cea237bcdfcbf8146fe30fe1bdf07bf7a6bd11e0218196bbd2a00d819af4": {
    "outcome": "warned",
@@ -1162,7 +1170,7 @@
    "what": "parameter change"
   }
  },
- "updated_utc": "2026-12-07T19:00:53Z",
+ "updated_utc": "2026-12-08T01:00:48Z",
  "summary": {
   "since_utc": "2026-10-12T08:35:43Z",
   "warned": 81,

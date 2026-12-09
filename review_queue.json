@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-09T07:23:13Z",
- "total": 22,
+ "generated_utc": "2026-12-09T13:24:19Z",
+ "total": 20,
  "by_priority": {
-  "1": 11,
-  "2": 9,
-  "3": 2
+  "1": 9,
+  "2": 10,
+  "3": 1
  },
- "overdue": 0,
+ "overdue": 2,
  "overdue_days": 2.0,
- "oldest_days": 59.4,
+ "oldest_days": 59.7,
  "items": [
   {
    "priority": 1,
@@ -19,8 +19,8 @@
    "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
    "source": "safe_changes.json",
    "first_seen": "2026-12-07T07:24:18Z",
-   "age_days": 2.0,
-   "overdue": false
+   "age_days": 2.3,
+   "overdue": true
   },
   {
    "priority": 1,
@@ -31,8 +31,8 @@
    "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
    "source": "safe_changes.json",
    "first_seen": "2026-12-07T07:24:18Z",
-   "age_days": 2.0,
-   "overdue": false
+   "age_days": 2.3,
+   "overdue": true
   },
   {
    "priority": 1,
@@ -43,7 +43,7 @@
    "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
    "source": "safe_changes.json",
    "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.7,
+   "age_days": 1.0,
    "overdue": false
   },
   {
@@ -55,31 +55,7 @@
    "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
    "source": "safe_changes.json",
    "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.7,
-   "overdue": false
-  },
-  {
-   "priority": 1,
-   "kind": "queued operation executable within 48 h",
-   "chain": "arbitrum",
-   "target": "0x67fCE99Dd6d8d659eea2a1ac1b8881c57eb6592B",
-   "text": "parameter change: removeConnectors(string[]) via arbitrum timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
-   "todo": "read the call before it lands",
-   "source": "pending_ops.json",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.7,
-   "overdue": false
-  },
-  {
-   "priority": 1,
-   "kind": "queued operation executable within 48 h",
-   "chain": "plasma",
-   "target": "0x90A55c584D174FD10F4f3d71B411882C0063746E",
-   "text": "parameter change: setGlobalAuth(address,bool) via plasma timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
-   "todo": "read the call before it lands",
-   "source": "pending_ops.json",
-   "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 0.7,
+   "age_days": 1.0,
    "overdue": false
   },
   {
@@ -91,7 +67,7 @@
    "todo": "read the call before it lands",
    "source": "pending_ops.json",
    "first_seen": "2026-12-09T01:22:51Z",
-   "age_days": 0.3,
+   "age_days": 0.5,
    "overdue": false
   },
   {
@@ -103,7 +79,7 @@
    "todo": "read the call before it lands",
    "source": "pending_ops.json",
    "first_seen": "2026-12-09T01:22:51Z",
-   "age_days": 0.3,
+   "age_days": 0.5,
    "overdue": false
   },
   {
@@ -115,7 +91,7 @@
    "todo": "read the call before it lands",
    "source": "pending_ops.json",
    "first_seen": "2026-12-09T01:22:51Z",
-   "age_days": 0.3,
+   "age_days": 0.5,
    "overdue": false
   },
   {
@@ -127,7 +103,7 @@
    "todo": "read the call before it lands",
    "source": "pending_ops.json",
    "first_seen": "2026-12-09T01:22:51Z",
-   "age_days": 0.3,
+   "age_days": 0.5,
    "overdue": false
   },
   {
@@ -139,7 +115,7 @@
    "todo": "read the call before it lands",
    "source": "pending_ops.json",
    "first_seen": "2026-12-09T01:22:51Z",
-   "age_days": 0.3,
+   "age_days": 0.5,
    "overdue": false
   },
   {
@@ -151,7 +127,7 @@
    "todo": "say what this guard checks and who can change it",
    "source": "second_opinion.json guard_detail",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 59.4,
+   "age_days": 59.7,
    "overdue": false
   },
   {
@@ -163,7 +139,7 @@
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 59.4,
+   "age_days": 59.7,
    "overdue": false
   },
   {
@@ -175,7 +151,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 59.4,
+   "age_days": 59.7,
    "overdue": false
   },
   {
@@ -187,7 +163,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 59.4,
+   "age_days": 59.7,
    "overdue": false
   },
   {
@@ -199,7 +175,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 59.4,
+   "age_days": 59.7,
    "overdue": false
   },
   {
@@ -211,7 +187,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-10-17T19:07:19Z",
-   "age_days": 52.5,
+   "age_days": 52.8,
    "overdue": false
   },
   {
@@ -223,7 +199,7 @@
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
    "first_seen": "2026-12-08T19:29:12Z",
-   "age_days": 0.5,
+   "age_days": 0.7,
    "overdue": false
   },
   {
@@ -235,7 +211,7 @@
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
    "first_seen": "2026-12-08T19:29:12Z",
-   "age_days": 0.5,
+   "age_days": 0.7,
    "overdue": false
   },
   {
@@ -247,7 +223,19 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-09T01:22:51Z",
-   "age_days": 0.3,
+   "age_days": 0.5,
+   "overdue": false
+  },
+  {
+   "priority": 2,
+   "kind": "second opinion disagrees",
+   "chain": "hyperliquid",
+   "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
+   "text": "the score says one key does everything (10), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(); the multisig score says no real multisig (0), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner()",
+   "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
+   "source": "second_opinion.json disagreements",
+   "first_seen": "2026-12-09T13:24:19Z",
+   "age_days": 0.0,
    "overdue": false
   },
   {
@@ -259,19 +247,7 @@
    "todo": "compare with the published admin-key score; holders cannot be listed on this contract",
    "source": "admin_probe.json",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 59.4,
-   "overdue": false
-  },
-  {
-   "priority": 3,
-   "kind": "admin role holder seen",
-   "chain": "hyperliquid",
-   "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
-   "text": "1 known contract(s) hold DEFAULT_ADMIN_ROLE; the list is not complete",
-   "todo": "compare with the published admin-key score; holders cannot be listed on this contract",
-   "source": "admin_probe.json",
-   "first_seen": "2026-12-09T07:23:13Z",
-   "age_days": 0.0,
+   "age_days": 59.7,
    "overdue": false
   }
  ],

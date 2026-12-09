@@ -1,14 +1,13 @@
 # Authority risk digest, 2026-12-09 01:23 UTC
 
-## Needs a person, 2026-12-09T01:22:51Z: 23 item(s) (priority 1: 12, priority 2: 10, priority 3: 1); oldest 59.2 d
+## Needs a person, 2026-12-09T01:22:51Z: 22 item(s) (priority 1: 11, priority 2: 10, priority 3: 1); oldest 59.2 d
 
-### Something happened: read before trusting the score (12)
+### Something happened: read before trusting the score (11)
 - **Safe AddedOwner** base 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (1.7 d): AddedOwner 0x6799…a17B (midas_default_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe RemovedOwner** base 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (1.7 d): RemovedOwner 0xC50B…6880 (midas_default_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe RemovedOwner** robinhood 0x9023FBD6A08C666491A2d1648737E400cF42D2Fb (0.5 d): RemovedOwner 0xE3fC…5120 (steakhouse, ethena_steakhouse, steakhouse_turbo). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe RemovedOwner** robinhood 0xD062020d07FACF39b5a06C34B07d81c43F615ef4 (0.5 d): RemovedOwner 0xE3fC…5120 (ethena_steakhouse, steakhouse_turbo, grove_steakhouse). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **queued operation executable within 48 h** arbitrum 0x67fCE99Dd6d8d659eea2a1ac1b8881c57eb6592B (0.5 d): parameter change: removeConnectors(string[]) via arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
-- **queued operation executable within 48 h** plasma 0x90A55c584D174FD10F4f3d71B411882C0063746E (0.5 d): parameter change: setGlobalAuth(address,bool) via plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
 - **contract paused** plasma 0x6695c0f8706c5ace3bdf8995073179cca47926dc (0.0 d): paused() answers true. To do: find out why: an incident being contained, or the admin holding users' funds; do not rely on an exit until it is running again. (pause_state.json)
 - **queued operation executable within 48 h** arbitrum 0x51918Bd79C6E5E460783E229Ec018602dAa5Be16 (0.0 d): parameter change: addFluidVaultProtocol(uint256,address,uint256,int256,uint64) via arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
 - **queued operation executable within 48 h** arbitrum 0x51918Bd79C6E5E460783E229Ec018602dAa5Be16 (0.0 d): authority change: updateRole(address,uint256) via arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)

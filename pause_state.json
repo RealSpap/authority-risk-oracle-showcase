@@ -1,9 +1,17 @@
 {
- "generated_utc": "2026-12-08T19:10:41Z",
+ "generated_utc": "2026-12-09T01:04:51Z",
  "asked": 177,
  "count": 33,
- "paused": [],
- "changes": [],
+ "paused": [
+  "plasma:0x6695c0f8706c5ace3bdf8995073179cca47926dc"
+ ],
+ "changes": [
+  {
+   "target": "plasma:0x6695c0f8706c5ace3bdf8995073179cca47926dc",
+   "change": "paused",
+   "since": "2026-12-08T19:10:41Z"
+  }
+ ],
  "stale": 0,
  "unread_chains": [],
  "by_target": {
@@ -68,9 +76,12 @@
    "since": null
   },
   "plasma:0x6695c0f8706c5ace3bdf8995073179cca47926dc": {
-   "paused": false,
+   "paused": true,
    "via": "paused()",
-   "since": null
+   "since": "2026-12-09T01:04:51Z",
+   "change": "paused",
+   "from": false,
+   "previous_run": "2026-12-08T19:10:41Z"
   },
   "robinhood:0x322f0929c4625ed5bad873c95208d54e1c003b2d": {
    "paused": false,

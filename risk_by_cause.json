@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-10T01:12:46Z",
- "tracked_tvl_usd": 69678082641,
+ "generated_utc": "2026-12-10T07:12:44Z",
+ "tracked_tvl_usd": 69683336940,
  "contracts": 203,
  "causes": {
   "side_role_plain_key": {
@@ -8,7 +8,7 @@
    "contracts": 4,
    "with_tvl": 3,
    "out_of_scope": 0,
-   "tvl_usd": 1950677331,
+   "tvl_usd": 1960996697,
    "share_of_tracked": 0.028,
    "targets": [
     "base:0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
@@ -28,7 +28,7 @@
    "contracts": 15,
    "with_tvl": 12,
    "out_of_scope": 0,
-   "tvl_usd": 3781970289,
+   "tvl_usd": 3797663259,
    "share_of_tracked": 0.054,
    "targets": [
     "ethereum-l1:0x55555815a5595991c3a0ff119b59aef6c8b55555",
@@ -70,7 +70,7 @@
    "contracts": 57,
    "with_tvl": 39,
    "out_of_scope": 1,
-   "tvl_usd": 8169097257,
+   "tvl_usd": 8169359677,
    "share_of_tracked": 0.117,
    "targets": [
     "arbitrum:0x1a3c9b1d2f0529d97f2afc5136cc23e58f1fd35b",
@@ -288,7 +288,7 @@
    "contracts": 4,
    "with_tvl": 2,
    "out_of_scope": 0,
-   "tvl_usd": 53965762,
+   "tvl_usd": 53965961,
    "share_of_tracked": 0.001,
    "targets": [
     "arbitrum:0xffa10065ce1d1c42fabc46e06b84ed8ffeb4bae5",
@@ -373,11 +373,11 @@
   "pairs": {
    "side_role_plain_key + plain_key_admin": {
     "contracts": 3,
-    "tvl_usd": 1857946712
+    "tvl_usd": 1868182754
    },
    "side_role_plain_key + keys_only_multisig": {
     "contracts": 1,
-    "tvl_usd": 92730619
+    "tvl_usd": 92813943
    },
    "plain_key_admin + unverified_code": {
     "contracts": 3,
@@ -389,7 +389,7 @@
    },
    "keys_only_multisig + one_key_freezes": {
     "contracts": 3,
-    "tvl_usd": 53965762
+    "tvl_usd": 53965961
    },
    "keys_only_multisig + module_on_safe": {
     "contracts": 1,
@@ -402,7 +402,7 @@
   },
   "any_cause": {
    "contracts": 90,
-   "tvl_usd": 13918438486
+   "tvl_usd": 13934393877
   }
  },
  "what": "money at risk by cause, from the independent reads of the run (second_opinion.json, impl_sources.json, pending_ops.json) and DefiLlama (tvl.json, one figure per protocol and chain; a contract with no protocol match counts what it holds by its own account, held_assets.json); a contract can sit under several causes; read a cause as the money a single failure of that kind would expose, not as a sum across causes; written by scripts/risk_by_cause.py after every run",

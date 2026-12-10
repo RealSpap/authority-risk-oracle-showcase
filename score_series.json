@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-10T13:13:45Z",
+ "run_utc": "2026-12-10T19:15:27Z",
  "targets": 203,
  "moves_recorded": 64,
  "series": {
@@ -2947,14 +2947,14 @@
  },
  "calibration": {
   "window_days": 14,
-  "actions": 18,
+  "actions": 20,
   "excluded_undecoded": 0,
   "excluded_other_target": 0,
-  "under_40": 2,
+  "under_40": 3,
   "by_band": {
-   "critical": 2,
+   "critical": 3,
    "weak": 0,
-   "moderate": 9,
+   "moderate": 10,
    "decent": 6,
    "strong": 1
   },
@@ -3120,6 +3120,24 @@
     "tx": null,
     "score_then": 81,
     "band_then": "strong"
+   },
+   {
+    "kind": "admin changed (independent read)",
+    "key": "solana:2LecshUwdy9xi7meFgHtFJQNSKk4KdTrcpvaB56dP2NQ",
+    "t": "2026-12-10T19:09:02Z",
+    "via": null,
+    "tx": null,
+    "score_then": 2,
+    "band_then": "critical"
+   },
+   {
+    "kind": "upgrade executed",
+    "key": "solana:JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+    "t": "2026-12-10T19:09:02Z",
+    "via": "slot 479821452",
+    "tx": null,
+    "score_then": 47,
+    "band_then": "moderate"
    }
   ],
   "read_as": "every authority action the watch observed in the window (a timelock operation queued or executed against a tracked contract, an admin change read independently) and the composite score the contract carried at that moment. Small counts prove little; the file grows with every run and the chained log keeps every move"

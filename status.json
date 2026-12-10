@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-09T19:00:47Z",
+ "run_utc": "2026-12-10T01:00:48Z",
  "state": "degraded",
  "health": {
   "state": "ok",
@@ -14,7 +14,7 @@
  "reasons": [
   "1 retired target(s) listed apart, not counted stale (information, no change of state; names in latest.json `retired`)",
   "4 second-opinion disagreement(s) to review",
-  "7 second-opinion disagreement(s) corroborated: the reader itself read and verified a second, weaker authority path on chain (listed in second_opinion.json under corroborated_disagreements with the facts read, recomputed at every run, not counted as a disagreement to review)",
+  "8 second-opinion disagreement(s) corroborated: the reader itself read and verified a second, weaker authority path on chain (listed in second_opinion.json under corroborated_disagreements with the facts read, recomputed at every run, not counted as a disagreement to review)",
   "method hash not in registry on 9 oracle(s): no version is shown for it (data/method_versions.json)"
  ],
  "data_location": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/",
@@ -33,21 +33,21 @@
   "signature_status": "signed",
   "signing_key": "11baca3ef6a69de4901c185f6cbbd3f93318fbb74f9961a8d39aead841adf409",
   "second_opinion": {
-   "agree": 134,
+   "agree": 135,
    "disagree": 4,
-   "corroborated": 7,
+   "corroborated": 8,
    "acknowledged": 0,
-   "unreadable": 41,
+   "unreadable": 39,
    "native": 17
   },
   "methodology_mixed": 0,
   "disputes_open": 0,
-  "review_items": 21
+  "review_items": 15
  },
  "what": "the run's health in one record: ok / degraded / alarm with the reasons; written by scripts/run_status.py after every Watch run",
  "main_last_commit_age_days": 4,
  "runs_7d": 30,
- "previous_run_utc": "2026-12-09T13:00:58Z",
+ "previous_run_utc": "2026-12-09T19:00:47Z",
  "hours_since_previous_run": 6.0,
- "run_id": "48380641256.1"
+ "run_id": "48444676362.1"
 }

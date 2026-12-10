@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-10T07:13:04Z",
- "run_utc": "2026-12-10T07:00:45Z",
+ "evaluated_utc": "2026-12-10T13:13:45Z",
+ "run_utc": "2026-12-10T13:00:50Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,29 +34,29 @@
    "title": "GMX EVM",
    "score": 65,
    "delta": 0,
-   "tvl_usd": 139542262.01589406,
+   "tvl_usd": 137834844.96651453,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 336519116,
-    "oracle_read_at": 1796886052,
+    "oracle_block": 336589602,
+    "oracle_read_at": 1796907659,
     "composite": 65,
     "previous_composite": 65,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 531972116,
-     "block_end": 531972133,
-     "read_gap_seconds": 395,
-     "since_score_push_seconds": 727512
+     "block_start": 532053293,
+     "block_end": 532053314,
+     "read_gap_seconds": 429,
+     "since_score_push_seconds": 749153
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x3c3d99fd298f679dbc2cecd132b4ec4d0f5e6e72 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336519116",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x3c3d99fd298f679dbc2cecd132b4ec4d0f5e6e72 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336589602",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -67,29 +67,29 @@
    "title": "Camelot V3",
    "score": 31,
    "delta": 0,
-   "tvl_usd": 1861614.9140352074,
+   "tvl_usd": 1882974.6805255618,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 336519116,
-    "oracle_read_at": 1796886052,
+    "oracle_block": 336589602,
+    "oracle_read_at": 1796907659,
     "composite": 31,
     "previous_composite": 31,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 531972116,
-     "block_end": 531972133,
-     "read_gap_seconds": 395,
-     "since_score_push_seconds": 727512
+     "block_start": 532053293,
+     "block_end": 532053314,
+     "read_gap_seconds": 429,
+     "since_score_push_seconds": 749153
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x1a3c9b1d2f0529d97f2afc5136cc23e58f1fd35b --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336519116",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x1a3c9b1d2f0529d97f2afc5136cc23e58f1fd35b --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336589602",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -100,29 +100,29 @@
    "title": "Radiant V2",
    "score": 55,
    "delta": 0,
-   "tvl_usd": 145155.03838257105,
+   "tvl_usd": 144323.08753767973,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 336519116,
-    "oracle_read_at": 1796886052,
+    "oracle_block": 336589602,
+    "oracle_read_at": 1796907659,
     "composite": 55,
     "previous_composite": 55,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "contract",
      "path": "admin fixed in the proxy's bytecode (transparent proxy) -> owner() of the holder (timelock 259200s)",
-     "block_start": 531972116,
-     "block_end": 531972133,
-     "read_gap_seconds": 395,
-     "since_score_push_seconds": 727512
+     "block_start": 532053293,
+     "block_end": 532053314,
+     "read_gap_seconds": 430,
+     "since_score_push_seconds": 749154
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xe23b4ae3624fb6f7cdef29bc8ead912f1ede6886 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336519116",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xe23b4ae3624fb6f7cdef29bc8ead912f1ede6886 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336589602",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -133,29 +133,29 @@
    "title": "Arbitrum (whole chain)",
    "score": 64,
    "delta": 0,
-   "tvl_usd": 1084532902.3115256,
+   "tvl_usd": 1071639344.1310612,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 336519116,
-    "oracle_read_at": 1796886052,
+    "oracle_block": 336589602,
+    "oracle_read_at": 1796907659,
     "composite": 64,
     "previous_composite": 64,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 531972116,
-     "block_end": 531972133,
-     "read_gap_seconds": 395,
-     "since_score_push_seconds": 727512
+     "block_start": 532053293,
+     "block_end": 532053314,
+     "read_gap_seconds": 430,
+     "since_score_push_seconds": 749154
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x423552c0f05baccac5bfa91c6dcf1dc53a0a1641 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336519116",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x423552c0f05baccac5bfa91c6dcf1dc53a0a1641 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336589602",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -166,29 +166,29 @@
    "title": "Aave V3",
    "score": 71,
    "delta": 0,
-   "tvl_usd": 363654096.4982735,
+   "tvl_usd": 355065832.3647256,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 336519116,
-    "oracle_read_at": 1796886052,
+    "oracle_block": 336589602,
+    "oracle_read_at": 1796907659,
     "composite": 71,
     "previous_composite": 71,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "contract",
      "path": "owner() -> owner() of the holder (contract)",
-     "block_start": 531972116,
-     "block_end": 531972133,
-     "read_gap_seconds": 395,
-     "since_score_push_seconds": 727512
+     "block_start": 532053293,
+     "block_end": 532053314,
+     "read_gap_seconds": 430,
+     "since_score_push_seconds": 749154
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xa97684ead0e402dc232d5a977953df7ecbab3cdb --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336519116",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xa97684ead0e402dc232d5a977953df7ecbab3cdb --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336589602",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -199,29 +199,29 @@
    "title": "Compound V3",
    "score": 78,
    "delta": 0,
-   "tvl_usd": 43765330.5782976,
+   "tvl_usd": 42730703.05797546,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 336519116,
-    "oracle_read_at": 1796886052,
+    "oracle_block": 336589602,
+    "oracle_read_at": 1796907659,
     "composite": 78,
     "previous_composite": 78,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 531972116,
-     "block_end": 531972133,
-     "read_gap_seconds": 395,
-     "since_score_push_seconds": 727512
+     "block_start": 532053293,
+     "block_end": 532053314,
+     "read_gap_seconds": 430,
+     "since_score_push_seconds": 749154
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x9c4ec768c28520b50860ea7a15bd7213a9ff58bf --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336519116",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x9c4ec768c28520b50860ea7a15bd7213a9ff58bf --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336589602",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -232,29 +232,29 @@
    "title": "Pendle V2",
    "score": 43,
    "delta": 0,
-   "tvl_usd": 32936925.54250248,
+   "tvl_usd": 32851996.795474377,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 336519116,
-    "oracle_read_at": 1796886052,
+    "oracle_block": 336589602,
+    "oracle_read_at": 1796907659,
     "composite": 43,
     "previous_composite": 43,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 531972116,
-     "block_end": 531972133,
-     "read_gap_seconds": 395,
-     "since_score_push_seconds": 727512
+     "block_start": 532053293,
+     "block_end": 532053314,
+     "read_gap_seconds": 430,
+     "since_score_push_seconds": 749154
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x888888888889758f76e7103c6cbf23abbf58f946 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336519116",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x888888888889758f76e7103c6cbf23abbf58f946 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336589602",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -265,29 +265,29 @@
    "title": "Fluid Lending",
    "score": 59,
    "delta": 0,
-   "tvl_usd": 127561258.59959826,
+   "tvl_usd": 127838922.5316264,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 336519116,
-    "oracle_read_at": 1796886052,
+    "oracle_block": 336589602,
+    "oracle_read_at": 1796907659,
     "composite": 59,
     "previous_composite": 59,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin",
-     "block_start": 531972116,
-     "block_end": 531972133,
-     "read_gap_seconds": 396,
-     "since_score_push_seconds": 727513
+     "block_start": 532053293,
+     "block_end": 532053314,
+     "read_gap_seconds": 430,
+     "since_score_push_seconds": 749154
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336519116",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336589602",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -298,29 +298,29 @@
    "title": "Uniswap V3",
    "score": 85,
    "delta": 0,
-   "tvl_usd": 71705789.34273788,
+   "tvl_usd": 70426571.5777877,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 336519116,
-    "oracle_read_at": 1796886052,
+    "oracle_block": 336589602,
+    "oracle_read_at": 1796907659,
     "composite": 85,
     "previous_composite": 85,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "contract",
      "path": "owner() -> owner() of the holder (timelock 172800s)",
-     "block_start": 531972116,
-     "block_end": 531972133,
-     "read_gap_seconds": 396,
-     "since_score_push_seconds": 727513
+     "block_start": 532053293,
+     "block_end": 532053314,
+     "read_gap_seconds": 430,
+     "since_score_push_seconds": 749154
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x1f98431c8ad98523631ae4a59f267346ea31f984 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336519116",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x1f98431c8ad98523631ae4a59f267346ea31f984 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336589602",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -331,29 +331,29 @@
    "title": "GMX V1 EVM",
    "score": 57,
    "delta": 0,
-   "tvl_usd": 1060226.909327404,
+   "tvl_usd": 1048273.153061755,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 336519116,
-    "oracle_read_at": 1796886052,
+    "oracle_block": 336589602,
+    "oracle_read_at": 1796907659,
     "composite": 57,
     "previous_composite": 57,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 531972116,
-     "block_end": 531972133,
-     "read_gap_seconds": 396,
-     "since_score_push_seconds": 727513
+     "block_start": 532053293,
+     "block_end": 532053314,
+     "read_gap_seconds": 430,
+     "since_score_push_seconds": 749154
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x489ee077994b6658eafa855c308275ead8097c4a --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336519116",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x489ee077994b6658eafa855c308275ead8097c4a --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336589602",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -370,23 +370,23 @@
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 336519116,
-    "oracle_read_at": 1796886052,
+    "oracle_block": 336589602,
+    "oracle_read_at": 1796907659,
     "composite": 40,
     "previous_composite": 40,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "contract",
      "path": "owner()",
-     "block_start": 531972116,
-     "block_end": 531972133,
-     "read_gap_seconds": 396,
-     "since_score_push_seconds": 727513
+     "block_start": 532053293,
+     "block_end": 532053314,
+     "read_gap_seconds": 430,
+     "since_score_push_seconds": 749154
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x6bd780e7fdf01d77e4d475c821f1e7ae05409072 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336519116",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x6bd780e7fdf01d77e4d475c821f1e7ae05409072 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336589602",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -403,23 +403,23 @@
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 336519116,
-    "oracle_read_at": 1796886052,
+    "oracle_block": 336589602,
+    "oracle_read_at": 1796907659,
     "composite": 40,
     "previous_composite": 40,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 531972116,
-     "block_end": 531972133,
-     "read_gap_seconds": 396,
-     "since_score_push_seconds": 727513
+     "block_start": 532053293,
+     "block_end": 532053314,
+     "read_gap_seconds": 430,
+     "since_score_push_seconds": 749154
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xffa10065ce1d1c42fabc46e06b84ed8ffeb4bae5 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336519116",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xffa10065ce1d1c42fabc46e06b84ed8ffeb4bae5 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336589602",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -436,65 +436,67 @@
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 336519116,
-    "oracle_read_at": 1796886052,
+    "oracle_block": 336589602,
+    "oracle_read_at": 1796907659,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1796158935,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 531972116,
-     "block_end": 531972133,
-     "read_gap_seconds": 396,
-     "since_score_push_seconds": 727513
+     "block_start": 532053293,
+     "block_end": 532053314,
+     "read_gap_seconds": 430,
+     "since_score_push_seconds": 749154
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xff162c694eaa571f685030649814282ea457f169 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336519116",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xff162c694eaa571f685030649814282ea457f169 --rpc-url https://sepolia-rollup.arbitrum.io/rpc --block 336589602",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
-   "rule": "the contract's own balance fell by 30% to 70% since the previous run (totalAssets(), token units, $1M or more gone)",
-   "severity": "medium",
+   "rule": "the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $1M or more gone)",
+   "severity": "high",
    "chain": "Base",
    "target": "0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
    "title": "0x7bfa\u2026f34a",
    "score": 65,
    "delta": 0,
-   "tvl_usd": 11343351.963159475,
-   "first_seen": "2026-12-10T07:13:04Z",
+   "tvl_usd": 3273561.306952753,
+   "first_seen": "2026-12-10T13:13:45Z",
    "new": true,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 69820920,
-    "oracle_read_at": 1796886053,
+    "oracle_block": 69928954,
+    "oracle_read_at": 1796907665,
     "composite": 65,
     "previous_composite": 65,
     "score_last_updated": 1796505202,
     "second_opinion": {
      "kind": "timelock",
      "path": "owner()",
-     "block_start": 68480375,
-     "block_end": 68480448,
-     "read_gap_seconds": 417,
-     "since_score_push_seconds": 381268
+     "block_start": 68588586,
+     "block_end": 68588661,
+     "read_gap_seconds": 449,
+     "since_score_push_seconds": 402912
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a --rpc-url https://sepolia.base.org --block 69820920",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a --rpc-url https://sepolia.base.org --block 69928954",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "balance": {
     "symbol": "USDC",
-    "from": 19462585.645594,
-    "to": 11344375.827111,
-    "change_pct": -41.71,
-    "since": "2026-12-10T01:04:37Z"
+    "from": 11344375.827111,
+    "to": 3274118.420466,
+    "change_pct": -71.14,
+    "since": "2026-12-10T07:04:33Z"
    },
    "notified": true,
-   "delivered": []
+   "delivered": [
+    "telegram"
+   ]
   },
   {
    "rule": "the independent reader disagrees with the admin-key score, with money behind it",
@@ -504,29 +506,29 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 31087521.704219118,
+   "tvl_usd": 31066825.38262526,
    "first_seen": "2026-12-09T13:14:57Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71859874,
-    "oracle_read_at": 1796886160,
+    "oracle_block": 71881799,
+    "oracle_read_at": 1796907791,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1796511923,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 53506530,
-     "block_end": 53506539,
-     "read_gap_seconds": 347,
-     "since_score_push_seconds": 374584
+     "block_start": 53528537,
+     "block_end": null,
+     "read_gap_seconds": 368,
+     "since_score_push_seconds": 396236
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71859874",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71881799",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": true
   },
   {
@@ -537,29 +539,29 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 559325850.2124023,
+   "tvl_usd": 561509746.7537049,
    "first_seen": "2026-12-08T19:19:39Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71859874,
-    "oracle_read_at": 1796886160,
+    "oracle_block": 71881799,
+    "oracle_read_at": 1796907791,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1796511923,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 53506530,
-     "block_end": 53506539,
-     "read_gap_seconds": 354,
-     "since_score_push_seconds": 374591
+     "block_start": 53528537,
+     "block_end": null,
+     "read_gap_seconds": 374,
+     "since_score_push_seconds": 396242
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71859874",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71881799",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": true
   },
   {
@@ -576,23 +578,23 @@
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 86878029,
-    "oracle_read_at": 1796886106,
+    "oracle_block": 86948762,
+    "oracle_read_at": 1796907731,
     "composite": 37,
     "previous_composite": 37,
     "score_last_updated": 1796159848,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 129517627,
-     "block_end": 129517642,
-     "read_gap_seconds": 427,
-     "since_score_push_seconds": 726685
+     "block_start": 129589375,
+     "block_end": 129589391,
+     "read_gap_seconds": 451,
+     "since_score_push_seconds": 748334
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xd691b0afed67f96cec28ab6308cbe5b2c103b7e9 --rpc-url https://testnet-rpc.monad.xyz/ --block 86878029",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xd691b0afed67f96cec28ab6308cbe5b2c103b7e9 --rpc-url https://testnet-rpc.monad.xyz/ --block 86948762",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -609,23 +611,23 @@
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 86878029,
-    "oracle_read_at": 1796886106,
+    "oracle_block": 86948762,
+    "oracle_read_at": 1796907731,
     "composite": 80,
     "previous_composite": 80,
     "score_last_updated": 1796159848,
     "second_opinion": {
      "kind": "contract",
      "path": "owner()",
-     "block_start": 129517627,
-     "block_end": 129517642,
-     "read_gap_seconds": 427,
-     "since_score_push_seconds": 726685
+     "block_start": 129589375,
+     "block_end": 129589391,
+     "read_gap_seconds": 451,
+     "since_score_push_seconds": 748334
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x188d586ddcf52439676ca21a244753fa19f9ea8e --rpc-url https://testnet-rpc.monad.xyz/ --block 86878029",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x188d586ddcf52439676ca21a244753fa19f9ea8e --rpc-url https://testnet-rpc.monad.xyz/ --block 86948762",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -636,29 +638,29 @@
    "title": "Monad (whole chain)",
    "score": 60,
    "delta": 0,
-   "tvl_usd": 641726651.2591703,
+   "tvl_usd": 645225997.532222,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 86878029,
-    "oracle_read_at": 1796886106,
+    "oracle_block": 86948762,
+    "oracle_read_at": 1796907731,
     "composite": 60,
     "previous_composite": 60,
     "score_last_updated": 1796159848,
     "second_opinion": {
      "kind": "contract",
      "path": "owner()",
-     "block_start": 129517627,
-     "block_end": 129517642,
-     "read_gap_seconds": 427,
-     "since_score_push_seconds": 726685
+     "block_start": 129589375,
+     "block_end": 129589391,
+     "read_gap_seconds": 451,
+     "since_score_push_seconds": 748334
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x36878c6fca7e0e8a88f90dc410cfbbca5b695c95 --rpc-url https://testnet-rpc.monad.xyz/ --block 86878029",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x36878c6fca7e0e8a88f90dc410cfbbca5b695c95 --rpc-url https://testnet-rpc.monad.xyz/ --block 86948762",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -669,29 +671,29 @@
    "title": "Kuru CLOB",
    "score": 43,
    "delta": 0,
-   "tvl_usd": 1408592.454771484,
+   "tvl_usd": 1397169.0526292028,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 86878029,
-    "oracle_read_at": 1796886106,
+    "oracle_block": 86948762,
+    "oracle_read_at": 1796907731,
     "composite": 43,
     "previous_composite": 43,
     "score_last_updated": 1796159848,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 129517627,
-     "block_end": 129517642,
-     "read_gap_seconds": 427,
-     "since_score_push_seconds": 726685
+     "block_start": 129589375,
+     "block_end": 129589391,
+     "read_gap_seconds": 451,
+     "since_score_push_seconds": 748334
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xd651346d7c789536ebf06dc72ae3c8502cd695cc --rpc-url https://testnet-rpc.monad.xyz/ --block 86878029",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xd651346d7c789536ebf06dc72ae3c8502cd695cc --rpc-url https://testnet-rpc.monad.xyz/ --block 86948762",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -702,29 +704,29 @@
    "title": "Steakhouse Financial",
    "score": 67,
    "delta": 0,
-   "tvl_usd": 14879316.584821854,
+   "tvl_usd": 17047344.44678832,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 86878029,
-    "oracle_read_at": 1796886106,
+    "oracle_block": 86948762,
+    "oracle_read_at": 1796907731,
     "composite": 67,
     "previous_composite": 67,
     "score_last_updated": 1796159848,
     "second_opinion": {
      "kind": "safe",
      "path": "owner()",
-     "block_start": 129517627,
-     "block_end": 129517642,
-     "read_gap_seconds": 427,
-     "since_score_push_seconds": 726685
+     "block_start": 129589375,
+     "block_end": 129589391,
+     "read_gap_seconds": 451,
+     "since_score_push_seconds": 748334
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x32841a8511d5c2c5b253f45668780b99139e476d --rpc-url https://testnet-rpc.monad.xyz/ --block 86878029",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x32841a8511d5c2c5b253f45668780b99139e476d --rpc-url https://testnet-rpc.monad.xyz/ --block 86948762",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -735,29 +737,29 @@
    "title": "Curve DEX",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 5035464.456150525,
+   "tvl_usd": 4874226.213452867,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 86878029,
-    "oracle_read_at": 1796886106,
+    "oracle_block": 86948762,
+    "oracle_read_at": 1796907731,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1796159848,
     "second_opinion": {
      "kind": "eoa",
      "path": "admin()",
-     "block_start": 129517627,
-     "block_end": 129517642,
-     "read_gap_seconds": 428,
-     "since_score_push_seconds": 726686
+     "block_start": 129589375,
+     "block_end": 129589391,
+     "read_gap_seconds": 452,
+     "since_score_push_seconds": 748335
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x8271e06e5887fe5ba05234f5315c19f3ec90e8ad --rpc-url https://testnet-rpc.monad.xyz/ --block 86878029",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x8271e06e5887fe5ba05234f5315c19f3ec90e8ad --rpc-url https://testnet-rpc.monad.xyz/ --block 86948762",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -768,29 +770,29 @@
    "title": "Curvance",
    "score": 44,
    "delta": 0,
-   "tvl_usd": 128252271.36033638,
+   "tvl_usd": 128528358.65347168,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 86878029,
-    "oracle_read_at": 1796886106,
+    "oracle_block": 86948762,
+    "oracle_read_at": 1796907731,
     "composite": 44,
     "previous_composite": 44,
     "score_last_updated": 1796159848,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 129517627,
-     "block_end": 129517642,
-     "read_gap_seconds": 428,
-     "since_score_push_seconds": 726686
+     "block_start": 129589375,
+     "block_end": 129589391,
+     "read_gap_seconds": 452,
+     "since_score_push_seconds": 748335
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xad663ac84052b52be4ed1b27ba416505e84a00bf --rpc-url https://testnet-rpc.monad.xyz/ --block 86878029",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xad663ac84052b52be4ed1b27ba416505e84a00bf --rpc-url https://testnet-rpc.monad.xyz/ --block 86948762",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -801,29 +803,29 @@
    "title": "Aave V3",
    "score": 49,
    "delta": 0,
-   "tvl_usd": 206228423.76641104,
+   "tvl_usd": 207298444.615143,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 86878029,
-    "oracle_read_at": 1796886106,
+    "oracle_block": 86948762,
+    "oracle_read_at": 1796907731,
     "composite": 49,
     "previous_composite": 49,
     "score_last_updated": 1796159848,
     "second_opinion": {
      "kind": "contract",
      "path": "owner() -> owner() of the holder (contract)",
-     "block_start": 129517627,
-     "block_end": 129517642,
-     "read_gap_seconds": 428,
-     "since_score_push_seconds": 726686
+     "block_start": 129589375,
+     "block_end": 129589391,
+     "read_gap_seconds": 452,
+     "since_score_push_seconds": 748335
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x34793fb9935f7bb5e5ae920fb963f39063e7a615 --rpc-url https://testnet-rpc.monad.xyz/ --block 86878029",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x34793fb9935f7bb5e5ae920fb963f39063e7a615 --rpc-url https://testnet-rpc.monad.xyz/ --block 86948762",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   },
   {
@@ -834,29 +836,29 @@
    "title": "Euler V2",
    "score": 63,
    "delta": 0,
-   "tvl_usd": 126697943.62877853,
+   "tvl_usd": 125832088.88244867,
    "first_seen": "2026-12-09T01:13:34Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 86878029,
-    "oracle_read_at": 1796886106,
+    "oracle_block": 86948762,
+    "oracle_read_at": 1796907731,
     "composite": 63,
     "previous_composite": 63,
     "score_last_updated": 1796159848,
     "second_opinion": {
      "kind": "unreadable",
      "path": null,
-     "block_start": 129517627,
-     "block_end": 129517642,
-     "read_gap_seconds": 428,
-     "since_score_push_seconds": 726686
+     "block_start": 129589375,
+     "block_end": 129589391,
+     "read_gap_seconds": 452,
+     "since_score_push_seconds": 748335
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xba4dd672062de8feedb665dd4410658864483f1e --rpc-url https://testnet-rpc.monad.xyz/ --block 86878029",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xba4dd672062de8feedb665dd4410658864483f1e --rpc-url https://testnet-rpc.monad.xyz/ --block 86948762",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-10T01:00:48Z",
+   "previous_run": "2026-12-10T07:00:45Z",
    "notified": false
   }
  ],
@@ -869,11 +871,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-12-08T19:19:39Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 200,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 201,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 559325850.2124023
+   "tvl_usd": 561509746.7537049
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|monad:0xd691b0afed67f96cec28ab6308cbe5b2c103b7e9",
@@ -883,8 +885,8 @@
    "target": "0xd691b0afed67f96cec28ab6308cbe5b2c103b7e9",
    "title": "0xd691\u2026b7e9",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 37,
    "delta": 0,
    "tvl_usd": null
@@ -897,8 +899,8 @@
    "target": "0x188d586ddcf52439676ca21a244753fa19f9ea8e",
    "title": "Uniswap V4",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 80,
    "delta": 0,
    "tvl_usd": 32036345.04286455
@@ -911,11 +913,11 @@
    "target": "0x36878c6fca7e0e8a88f90dc410cfbbca5b695c95",
    "title": "Monad (whole chain)",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 60,
    "delta": 0,
-   "tvl_usd": 641726651.2591703
+   "tvl_usd": 645225997.532222
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|monad:0xd651346d7c789536ebf06dc72ae3c8502cd695cc",
@@ -925,11 +927,11 @@
    "target": "0xd651346d7c789536ebf06dc72ae3c8502cd695cc",
    "title": "Kuru CLOB",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 43,
    "delta": 0,
-   "tvl_usd": 1408592.454771484
+   "tvl_usd": 1397169.0526292028
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|monad:0x32841a8511d5c2c5b253f45668780b99139e476d",
@@ -939,11 +941,11 @@
    "target": "0x32841a8511d5c2c5b253f45668780b99139e476d",
    "title": "Steakhouse Financial",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 67,
    "delta": 0,
-   "tvl_usd": 14879316.584821854
+   "tvl_usd": 17047344.44678832
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|monad:0x8271e06e5887fe5ba05234f5315c19f3ec90e8ad",
@@ -953,11 +955,11 @@
    "target": "0x8271e06e5887fe5ba05234f5315c19f3ec90e8ad",
    "title": "Curve DEX",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 5035464.456150525
+   "tvl_usd": 4874226.213452867
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|monad:0xad663ac84052b52be4ed1b27ba416505e84a00bf",
@@ -967,11 +969,11 @@
    "target": "0xad663ac84052b52be4ed1b27ba416505e84a00bf",
    "title": "Curvance",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 44,
    "delta": 0,
-   "tvl_usd": 128252271.36033638
+   "tvl_usd": 128528358.65347168
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|monad:0x34793fb9935f7bb5e5ae920fb963f39063e7a615",
@@ -981,11 +983,11 @@
    "target": "0x34793fb9935f7bb5e5ae920fb963f39063e7a615",
    "title": "Aave V3",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 49,
    "delta": 0,
-   "tvl_usd": 206228423.76641104
+   "tvl_usd": 207298444.615143
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|monad:0xba4dd672062de8feedb665dd4410658864483f1e",
@@ -995,11 +997,11 @@
    "target": "0xba4dd672062de8feedb665dd4410658864483f1e",
    "title": "Euler V2",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 63,
    "delta": 0,
-   "tvl_usd": 126697943.62877853
+   "tvl_usd": 125832088.88244867
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|arbitrum:0x3c3d99fd298f679dbc2cecd132b4ec4d0f5e6e72",
@@ -1009,11 +1011,11 @@
    "target": "0x3c3d99fd298f679dbc2cecd132b4ec4d0f5e6e72",
    "title": "0x3c3d\u20266e72",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 65,
    "delta": 0,
-   "tvl_usd": 139542262.01589406
+   "tvl_usd": 137834844.96651453
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|arbitrum:0x1a3c9b1d2f0529d97f2afc5136cc23e58f1fd35b",
@@ -1023,11 +1025,11 @@
    "target": "0x1a3c9b1d2f0529d97f2afc5136cc23e58f1fd35b",
    "title": "Camelot V3",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 31,
    "delta": 0,
-   "tvl_usd": 1861614.9140352074
+   "tvl_usd": 1882974.6805255618
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|arbitrum:0xe23b4ae3624fb6f7cdef29bc8ead912f1ede6886",
@@ -1037,11 +1039,11 @@
    "target": "0xe23b4ae3624fb6f7cdef29bc8ead912f1ede6886",
    "title": "Radiant V2",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 55,
    "delta": 0,
-   "tvl_usd": 145155.03838257105
+   "tvl_usd": 144323.08753767973
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|arbitrum:0x423552c0f05baccac5bfa91c6dcf1dc53a0a1641",
@@ -1051,11 +1053,11 @@
    "target": "0x423552c0f05baccac5bfa91c6dcf1dc53a0a1641",
    "title": "Arbitrum (whole chain)",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 64,
    "delta": 0,
-   "tvl_usd": 1084532902.3115256
+   "tvl_usd": 1071639344.1310612
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|arbitrum:0xa97684ead0e402dc232d5a977953df7ecbab3cdb",
@@ -1065,11 +1067,11 @@
    "target": "0xa97684ead0e402dc232d5a977953df7ecbab3cdb",
    "title": "Aave V3",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 71,
    "delta": 0,
-   "tvl_usd": 363654096.4982735
+   "tvl_usd": 355065832.3647256
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|arbitrum:0x9c4ec768c28520b50860ea7a15bd7213a9ff58bf",
@@ -1079,11 +1081,11 @@
    "target": "0x9c4ec768c28520b50860ea7a15bd7213a9ff58bf",
    "title": "Compound V3",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 78,
    "delta": 0,
-   "tvl_usd": 43765330.5782976
+   "tvl_usd": 42730703.05797546
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|arbitrum:0x888888888889758f76e7103c6cbf23abbf58f946",
@@ -1093,11 +1095,11 @@
    "target": "0x888888888889758f76e7103c6cbf23abbf58f946",
    "title": "Pendle V2",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 43,
    "delta": 0,
-   "tvl_usd": 32936925.54250248
+   "tvl_usd": 32851996.795474377
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|arbitrum:0x52aa899454998be5b000ad077a46bbe360f4e497",
@@ -1107,11 +1109,11 @@
    "target": "0x52aa899454998be5b000ad077a46bbe360f4e497",
    "title": "Fluid Lending",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 59,
    "delta": 0,
-   "tvl_usd": 127561258.59959826
+   "tvl_usd": 127838922.5316264
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|arbitrum:0x1f98431c8ad98523631ae4a59f267346ea31f984",
@@ -1121,11 +1123,11 @@
    "target": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
    "title": "Uniswap V3",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 85,
    "delta": 0,
-   "tvl_usd": 71705789.34273788
+   "tvl_usd": 70426571.5777877
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|arbitrum:0x489ee077994b6658eafa855c308275ead8097c4a",
@@ -1135,11 +1137,11 @@
    "target": "0x489ee077994b6658eafa855c308275ead8097c4a",
    "title": "0x489e\u20267c4a",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 57,
    "delta": 0,
-   "tvl_usd": 1060226.909327404
+   "tvl_usd": 1048273.153061755
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|arbitrum:0x6bd780e7fdf01d77e4d475c821f1e7ae05409072",
@@ -1149,8 +1151,8 @@
    "target": "0x6bd780e7fdf01d77e4d475c821f1e7ae05409072",
    "title": "0x6bd7\u20269072",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 40,
    "delta": 0,
    "tvl_usd": null
@@ -1163,8 +1165,8 @@
    "target": "0xffa10065ce1d1c42fabc46e06b84ed8ffeb4bae5",
    "title": "0xffa1\u2026bae5",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 40,
    "delta": 0,
    "tvl_usd": null
@@ -1177,8 +1179,8 @@
    "target": "0xff162c694eaa571f685030649814282ea457f169",
    "title": "0xff16\u2026f169",
    "first_seen": "2026-12-09T01:13:34Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 28,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 29,
    "score": 4,
    "delta": 0,
    "tvl_usd": null
@@ -1191,11 +1193,32 @@
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
    "first_seen": "2026-12-09T13:14:57Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 215,
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 216,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 31087521.704219118
+   "tvl_usd": 31066825.38262526
+  },
+  {
+   "key": "the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $1M or more gone)|base:0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
+   "rule": "the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $1M or more gone)",
+   "severity": "high",
+   "chain": "Base",
+   "target": "0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
+   "title": "0x7bfa\u2026f34a",
+   "first_seen": "2026-12-10T13:13:45Z",
+   "last_seen": "2026-12-10T13:13:45Z",
+   "times": 3,
+   "score": 65,
+   "delta": 0,
+   "tvl_usd": 3273561.306952753,
+   "balance": {
+    "symbol": "USDC",
+    "from": 11344375.827111,
+    "to": 3274118.420466,
+    "change_pct": -71.14,
+    "since": "2026-12-10T07:04:33Z"
+   }
   },
   {
    "key": "the contract's own balance fell by 30% to 70% since the previous run (totalAssets(), token units, $1M or more gone)|base:0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
@@ -4095,27 +4118,6 @@
    "score": 46,
    "delta": 0,
    "tvl_usd": 496089623.7884806
-  },
-  {
-   "key": "the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $1M or more gone)|base:0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
-   "rule": "the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $1M or more gone)",
-   "severity": "high",
-   "chain": "Base",
-   "target": "0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
-   "title": "0x7bfa\u2026f34a",
-   "first_seen": "2026-12-05T01:14:36Z",
-   "last_seen": "2026-12-05T01:14:36Z",
-   "times": 2,
-   "score": 65,
-   "delta": 0,
-   "tvl_usd": 5422386.2121402025,
-   "balance": {
-    "symbol": "USDC",
-    "from": 93299509.785472,
-    "to": 5422694.302517,
-    "change_pct": -94.19,
-    "since": "2026-12-04T19:05:08Z"
-   }
   },
   {
    "key": "the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $1M or more gone)|tempo:0x9a044ae05e5e6290dcf56afd69548565e957a626",

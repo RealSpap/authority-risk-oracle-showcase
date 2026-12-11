@@ -39,10 +39,43 @@
    "address": "0xE8Dc0Fab349EA169283C48Ccfd09d797E6DB7c94",
    "family": "oz",
    "status": "ok",
-   "queued_events": 225,
-   "latest_queued": 1795531007,
-   "pending": [],
-   "recent": [],
+   "queued_events": 229,
+   "latest_queued": 1797003323,
+   "pending": [
+    {
+     "block": 26607906,
+     "tx": "0x548c8b407aa84c23fca6651cef25c0105715226d7946e632082667ee5badc0df",
+     "id": "0xea41999dec4b7f4e9fd2816dacf15a69cc968efda21f572a1cfa28f81b157682",
+     "index": 0,
+     "target": "0x1a44076050125825900e736c501f859c50fE728c",
+     "value": 0,
+     "selector": "0x6dbd9f90",
+     "delay": 86400,
+     "signature": "setConfig(address,address,(uint32,uint32,bytes)[])",
+     "calls": 4,
+     "ready_at": 1797089723,
+     "state": "waiting",
+     "decoded": "parameter change"
+    }
+   ],
+   "recent": [
+    {
+     "block": 26607906,
+     "tx": "0x548c8b407aa84c23fca6651cef25c0105715226d7946e632082667ee5badc0df",
+     "id": "0xea41999dec4b7f4e9fd2816dacf15a69cc968efda21f572a1cfa28f81b157682",
+     "index": 0,
+     "target": "0x1a44076050125825900e736c501f859c50fE728c",
+     "value": 0,
+     "selector": "0x6dbd9f90",
+     "delay": 86400,
+     "signature": "setConfig(address,address,(uint32,uint32,bytes)[])",
+     "calls": 4,
+     "still_queued": true,
+     "final_state": null,
+     "queued_at": 1797003323,
+     "decoded": "parameter change"
+    }
+   ],
    "delay": 86400,
    "window_blocks": 745200,
    "window_days_est": 103.5,
@@ -140,7 +173,7 @@
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 86400,
    "grace": 1209600,
-   "window_blocks": 4366787,
+   "window_blocks": 4351079,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -282,7 +315,7 @@
    "discovered": true,
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 86400,
-   "window_blocks": 4366787,
+   "window_blocks": 4351079,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -406,7 +439,7 @@
    "log_rpc": "https://gateway.tenderly.co/public/mainnet",
    "delay": 86400,
    "grace": 1209600,
-   "window_blocks": 100598,
+   "window_blocks": 100498,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -418,7 +451,7 @@
    "chain": "hyperliquid",
    "address": "0xc5ded4f7f53919c714059a17d31371ae847e23d2",
    "family": "oz",
-   "status": "UNREAD (Web3RPCError: {'code': -32000, 'message': 'execution aborted (timeout = 5s)'})",
+   "status": "UNREAD (Web3RPCError: {'code': -32005, 'message': 'rate limited'})",
    "queued_events": null,
    "latest_queued": null,
    "pending": [],
@@ -601,7 +634,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 0,
    "window_blocks": 3000000,
-   "window_days_est": 3.5,
+   "window_days_est": 3.7,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x87673a619fc4f3fc08068a0bb04f60aa2d04ca62"
@@ -621,7 +654,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 86400,
    "window_blocks": 3000000,
-   "window_days_est": 3.5,
+   "window_days_est": 3.7,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x14b107cf534239c59571b066cb6497a321da897c"
@@ -641,7 +674,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 86400,
    "window_blocks": 3000000,
-   "window_days_est": 3.5,
+   "window_days_est": 3.6,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x5c98b2d892b37c9a1d3b69472bddc172a64cdc09"
@@ -682,9 +715,9 @@
    ]
   }
  ],
- "discovered_utc": "2026-12-11T13:09:34Z",
+ "discovered_utc": "2026-12-11T19:10:02Z",
  "discovered": 16,
- "squads_utc": "2026-12-11T13:14:55Z",
+ "squads_utc": "2026-12-11T19:16:25Z",
  "not_shown": [
   "squads"
  ]

@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-11T13:15:09Z",
+ "run_utc": "2026-12-11T19:16:37Z",
  "targets": 203,
  "moves_recorded": 64,
  "series": {
@@ -2947,54 +2947,18 @@
  },
  "calibration": {
   "window_days": 14,
-  "actions": 19,
+  "actions": 15,
   "excluded_undecoded": 0,
   "excluded_other_target": 0,
-  "under_40": 3,
+  "under_40": 1,
   "by_band": {
-   "critical": 3,
+   "critical": 1,
    "weak": 0,
-   "moderate": 9,
+   "moderate": 7,
    "decent": 6,
    "strong": 1
   },
   "list": [
-   {
-    "kind": "admin changed (independent read)",
-    "key": "robinhood:0x5c98b2d892b37c9a1d3b69472bddc172a64cdc09",
-    "t": "2026-11-27T19:10:57Z",
-    "via": null,
-    "tx": null,
-    "score_then": 2,
-    "band_then": "critical"
-   },
-   {
-    "kind": "admin changed (independent read)",
-    "key": "robinhood:0xd01c774d4a66408326bc65728ac5ae5aaf004032",
-    "t": "2026-11-27T19:10:57Z",
-    "via": null,
-    "tx": null,
-    "score_then": 46,
-    "band_then": "moderate"
-   },
-   {
-    "kind": "admin changed (independent read)",
-    "key": "robinhood:0xfe7e25de55e5cbbecccb661f3679f873f72b9b0d",
-    "t": "2026-11-27T19:10:57Z",
-    "via": null,
-    "tx": null,
-    "score_then": 1,
-    "band_then": "critical"
-   },
-   {
-    "kind": "upgrade executed",
-    "key": "plasma:0x52aa899454998be5b000ad077a46bbe360f4e497",
-    "t": "2026-11-27T19:10:57Z",
-    "via": "0x8bdd171da967345a23af927051e8860e6b9fafe7",
-    "tx": null,
-    "score_then": 59,
-    "band_then": "moderate"
-   },
    {
     "kind": "upgrade executed",
     "key": "ethereum-l1:0x52aa899454998be5b000ad077a46bbe360f4e497",

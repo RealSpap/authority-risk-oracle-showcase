@@ -1262,16 +1262,26 @@
    "chain": "plasma",
    "timelock": "plasma timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
    "what": "parameter change"
+  },
+  "ethereum:0xe8dc0fab349ea169283c48ccfd09d797e6db7c94:0xea41999dec4b7f4e9fd2816dacf15a69cc968efda21f572a1cfa28f81b157682": {
+   "outcome": "warned",
+   "first_seen_utc": "2026-12-11T19:00:45Z",
+   "due_utc": "2026-12-12T15:35:23Z",
+   "notice_hours": 20.6,
+   "state": "queued",
+   "chain": "ethereum",
+   "timelock": "Ethena Timelock",
+   "what": "parameter change"
   }
  },
- "updated_utc": "2026-12-11T13:00:56Z",
+ "updated_utc": "2026-12-11T19:00:45Z",
  "summary": {
   "since_utc": "2026-10-12T08:35:43Z",
-  "warned": 89,
+  "warned": 90,
   "seen_without_notice": 0,
   "missed": 1,
   "baseline": 26,
-  "warned_with_a_known_notice": 89,
+  "warned_with_a_known_notice": 90,
   "shortest_notice_hours": 14.0,
   "median_notice_hours": 21.2,
   "note": "warned: seen while queued and not yet executable (the notice is real); seen_without_notice: still queued but already executable when first seen; missed: queued after the ledger started and already applied when first seen (faster than the 6-hour cadence); baseline: applied before the ledger started, counted as neither."

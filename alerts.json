@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-11T07:14:24Z",
- "run_utc": "2026-12-11T07:00:44Z",
+ "evaluated_utc": "2026-12-11T13:15:10Z",
+ "run_utc": "2026-12-11T13:00:56Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,29 +34,29 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 28864536.69397714,
+   "tvl_usd": 28855474.171767112,
    "first_seen": "2026-12-09T13:14:57Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71947643,
-    "oracle_read_at": 1796972557,
+    "oracle_block": 71969669,
+    "oracle_read_at": 1796994286,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1796511923,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 53594422,
-     "block_end": null,
-     "read_gap_seconds": 408,
-     "since_score_push_seconds": 461042
+     "block_start": 53616467,
+     "block_end": 53616480,
+     "read_gap_seconds": 360,
+     "since_score_push_seconds": 482723
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71947643",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://hyperliquid-testnet.drpc.org --block 71969669",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-11T01:00:47Z",
+   "previous_run": "2026-12-11T07:00:44Z",
    "notified": true
   },
   {
@@ -67,29 +67,29 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 524533759.32533646,
+   "tvl_usd": 523027940.4617895,
    "first_seen": "2026-12-08T19:19:39Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71947643,
-    "oracle_read_at": 1796972557,
+    "oracle_block": 71969669,
+    "oracle_read_at": 1796994286,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1796511923,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 53594422,
-     "block_end": null,
-     "read_gap_seconds": 413,
-     "since_score_push_seconds": 461047
+     "block_start": 53616467,
+     "block_end": 53616480,
+     "read_gap_seconds": 365,
+     "since_score_push_seconds": 482728
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71947643",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://hyperliquid-testnet.drpc.org --block 71969669",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-11T01:00:47Z",
+   "previous_run": "2026-12-11T07:00:44Z",
    "notified": true
   }
  ],
@@ -102,11 +102,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-12-08T19:19:39Z",
-   "last_seen": "2026-12-11T07:14:24Z",
-   "times": 204,
+   "last_seen": "2026-12-11T13:15:10Z",
+   "times": 205,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 524533759.32533646
+   "tvl_usd": 523027940.4617895
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
@@ -116,11 +116,11 @@
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
    "first_seen": "2026-12-09T13:14:57Z",
-   "last_seen": "2026-12-11T07:14:24Z",
-   "times": 219,
+   "last_seen": "2026-12-11T13:15:10Z",
+   "times": 220,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 28864536.69397714
+   "tvl_usd": 28855474.171767112
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|monad:0xd691b0afed67f96cec28ab6308cbe5b2c103b7e9",

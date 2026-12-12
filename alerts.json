@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-11T19:16:37Z",
- "run_utc": "2026-12-11T19:00:45Z",
+ "evaluated_utc": "2026-12-12T01:18:22Z",
+ "run_utc": "2026-12-12T01:00:56Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,66 +34,97 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 28751033.15386106,
+   "tvl_usd": 29244123.50397372,
    "first_seen": "2026-12-09T13:14:57Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71991499,
-    "oracle_read_at": 1797015786,
+    "oracle_block": 72013580,
+    "oracle_read_at": 1797037494,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1796511923,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 53638474,
-     "block_end": 53638481,
-     "read_gap_seconds": 500,
-     "since_score_push_seconds": 504363
+     "block_start": 53660539,
+     "block_end": 53660558,
+     "read_gap_seconds": 509,
+     "since_score_push_seconds": 526080
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 71991499",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://hyperliquid-testnet.drpc.org --block 72013580",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-11T13:00:56Z",
+   "previous_run": "2026-12-11T19:00:45Z",
    "notified": true
   },
   {
-   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
-   "severity": "medium",
-   "chain": "Hyperliquid",
-   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
-   "title": "Kinetiq kHYPE",
-   "score": 4,
+   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
+   "severity": "high",
+   "chain": "Robinhood Chain",
+   "target": "0x0dc846db6a4ec7b5a3e542f7db88049e9add2541",
+   "title": "0x0dc8\u20262541",
+   "score": 44,
    "delta": 0,
-   "tvl_usd": 519635025.57264936,
-   "first_seen": "2026-12-08T19:19:39Z",
-   "new": false,
+   "tvl_usd": null,
+   "first_seen": "2026-12-12T01:18:22Z",
+   "new": true,
    "evidence": [],
    "reading": {
-    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 71991499,
-    "oracle_read_at": 1797015786,
-    "composite": 4,
-    "previous_composite": 4,
-    "score_last_updated": 1796511923,
+    "oracle": "0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52",
+    "oracle_block": 164006908,
+    "oracle_read_at": 1797037258,
+    "composite": 44,
+    "previous_composite": 44,
+    "score_last_updated": 1796515796,
     "second_opinion": {
      "kind": "safe",
-     "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 53638474,
-     "block_end": 53638481,
-     "read_gap_seconds": 505,
-     "since_score_push_seconds": 504368
+     "path": "owner()",
+     "block_start": 135961990,
+     "block_end": 135962438,
+     "read_gap_seconds": 870,
+     "since_score_push_seconds": 522332
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 71991499",
+    "reproduce": "cast call 0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52 'getScore(address)' 0x0dc846db6a4ec7b5a3e542f7db88049e9add2541 --rpc-url https://rpc.testnet.chain.robinhood.com/rpc --block 164006908",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-11T13:00:56Z",
-   "notified": true
+   "previous_run": "2026-12-11T19:00:45Z",
+   "notified": true,
+   "delivered": [
+    "telegram"
+   ]
   }
  ],
  "history": [
+  {
+   "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
+   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
+   "severity": "medium",
+   "chain": "Hyperliquid",
+   "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
+   "title": "Kinetiq kmHYPE",
+   "first_seen": "2026-12-09T13:14:57Z",
+   "last_seen": "2026-12-12T01:18:22Z",
+   "times": 222,
+   "score": 4,
+   "delta": 0,
+   "tvl_usd": 29244123.50397372
+  },
+  {
+   "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|robinhood:0x0dc846db6a4ec7b5a3e542f7db88049e9add2541",
+   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
+   "severity": "high",
+   "chain": "Robinhood Chain",
+   "target": "0x0dc846db6a4ec7b5a3e542f7db88049e9add2541",
+   "title": "0x0dc8\u20262541",
+   "first_seen": "2026-12-12T01:18:22Z",
+   "last_seen": "2026-12-12T01:18:22Z",
+   "times": 1,
+   "score": 44,
+   "delta": 0,
+   "tvl_usd": null
+  },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "rule": "the independent reader disagrees with the admin-key score, with money behind it",
@@ -107,20 +138,6 @@
    "score": 4,
    "delta": 0,
    "tvl_usd": 519635025.57264936
-  },
-  {
-   "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
-   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
-   "severity": "medium",
-   "chain": "Hyperliquid",
-   "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
-   "title": "Kinetiq kmHYPE",
-   "first_seen": "2026-12-09T13:14:57Z",
-   "last_seen": "2026-12-11T19:16:37Z",
-   "times": 221,
-   "score": 4,
-   "delta": 0,
-   "tvl_usd": 28751033.15386106
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|monad:0xd691b0afed67f96cec28ab6308cbe5b2c103b7e9",

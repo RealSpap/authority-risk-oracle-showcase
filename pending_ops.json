@@ -104,23 +104,7 @@
    "status": "ok",
    "queued_events": 3,
    "latest_queued": 1796346588,
-   "pending": [
-    {
-     "block": 529947079,
-     "tx": "0x53ed717008f512e6a238b59b77483c90d608af33ac76578d5b98767b472e498c",
-     "id": "0x52f5cea237bcdfcbf8146fe30fe1bdf07bf7a6bd11e0218196bbd2a00d819af4",
-     "index": 0,
-     "target": "0x0000000000000000000000000000000000000064",
-     "value": 0,
-     "selector": "0x928c169a",
-     "delay": 691200,
-     "signature": "sendTxToL1(address,bytes)",
-     "calls": 1,
-     "ready_at": 1797037788,
-     "state": "waiting",
-     "decoded": "parameter change"
-    }
-   ],
+   "pending": [],
    "recent": [
     {
      "block": 529947079,
@@ -133,8 +117,8 @@
      "delay": 691200,
      "signature": "sendTxToL1(address,bytes)",
      "calls": 1,
-     "still_queued": true,
-     "final_state": null,
+     "still_queued": false,
+     "final_state": "executed",
      "queued_at": 1796346588,
      "decoded": "parameter change"
     }
@@ -173,7 +157,7 @@
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 86400,
    "grace": 1209600,
-   "window_blocks": 4530337,
+   "window_blocks": 4304626,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -315,7 +299,7 @@
    "discovered": true,
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 86400,
-   "window_blocks": 4513432,
+   "window_blocks": 4289361,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -367,7 +351,7 @@
    "discovered": true,
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 1209600,
-   "window_blocks": 4496654,
+   "window_blocks": 4274204,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -439,7 +423,7 @@
    "log_rpc": "https://gateway.tenderly.co/public/mainnet",
    "delay": 86400,
    "grace": 1209600,
-   "window_blocks": 100298,
+   "window_blocks": 100699,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -715,9 +699,9 @@
    ]
   }
  ],
- "discovered_utc": "2026-12-12T01:11:46Z",
+ "discovered_utc": "2026-12-12T07:11:58Z",
  "discovered": 16,
- "squads_utc": "2026-12-12T01:18:08Z",
+ "squads_utc": "2026-12-12T07:17:49Z",
  "not_shown": [
   "squads"
  ]

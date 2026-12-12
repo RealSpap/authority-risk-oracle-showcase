@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-12T07:18:03Z",
- "run_utc": "2026-12-12T07:00:56Z",
+ "evaluated_utc": "2026-12-12T13:15:20Z",
+ "run_utc": "2026-12-12T13:00:47Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,30 +34,64 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 29290862.223611698,
+   "tvl_usd": 29343986.200790767,
    "first_seen": "2026-12-09T13:14:57Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 72035485,
-    "oracle_read_at": 1797059107,
+    "oracle_block": 72057324,
+    "oracle_read_at": 1797080612,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1796511923,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 53682511,
-     "block_end": 53682523,
-     "read_gap_seconds": 498,
-     "since_score_push_seconds": 547682
+     "block_start": 53704225,
+     "block_end": 53704238,
+     "read_gap_seconds": 405,
+     "since_score_push_seconds": 569094
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://hyperliquid-testnet.drpc.org --block 72035485",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 72057324",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-12T01:00:56Z",
+   "previous_run": "2026-12-12T07:00:56Z",
    "notified": true
+  },
+  {
+   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
+   "severity": "medium",
+   "chain": "Hyperliquid",
+   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
+   "title": "Kinetiq kHYPE",
+   "score": 4,
+   "delta": 0,
+   "tvl_usd": 531896132.7508334,
+   "first_seen": "2026-12-12T13:15:20Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 72057324,
+    "oracle_read_at": 1797080612,
+    "composite": 4,
+    "previous_composite": 4,
+    "score_last_updated": 1796511923,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "EIP-1967 admin -> ProxyAdmin owner()",
+     "block_start": 53704225,
+     "block_end": 53704238,
+     "read_gap_seconds": 411,
+     "since_score_push_seconds": 569100
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 72057324",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-12T07:00:56Z",
+   "notified": true,
+   "delivered": []
   }
  ],
  "history": [
@@ -69,11 +103,25 @@
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
    "first_seen": "2026-12-09T13:14:57Z",
-   "last_seen": "2026-12-12T07:18:03Z",
-   "times": 223,
+   "last_seen": "2026-12-12T13:15:20Z",
+   "times": 224,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 29290862.223611698
+   "tvl_usd": 29343986.200790767
+  },
+  {
+   "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
+   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
+   "severity": "medium",
+   "chain": "Hyperliquid",
+   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
+   "title": "Kinetiq kHYPE",
+   "first_seen": "2026-12-12T13:15:20Z",
+   "last_seen": "2026-12-12T13:15:20Z",
+   "times": 207,
+   "score": 4,
+   "delta": 0,
+   "tvl_usd": 531896132.7508334
   },
   {
    "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|robinhood:0x0dc846db6a4ec7b5a3e542f7db88049e9add2541",
@@ -88,20 +136,6 @@
    "score": 44,
    "delta": 0,
    "tvl_usd": null
-  },
-  {
-   "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
-   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
-   "severity": "medium",
-   "chain": "Hyperliquid",
-   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
-   "title": "Kinetiq kHYPE",
-   "first_seen": "2026-12-08T19:19:39Z",
-   "last_seen": "2026-12-11T19:16:37Z",
-   "times": 206,
-   "score": 4,
-   "delta": 0,
-   "tvl_usd": 519635025.57264936
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|monad:0xd691b0afed67f96cec28ab6308cbe5b2c103b7e9",

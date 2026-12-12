@@ -1,15 +1,14 @@
 # Authority risk digest, 2026-12-12 01:29 UTC
 
-## Needs a person, 2026-12-12T01:29:40Z: 19 item(s) (priority 1: 7, priority 2: 10, priority 3: 2); oldest 62.2 d
+## Needs a person, 2026-12-12T01:29:40Z: 18 item(s) (priority 1: 6, priority 2: 10, priority 3: 2); oldest 62.2 d
 
 ### Overdue: 2 priority-1 item(s) waiting for more than 2 day(s), back in the alarm
 - **Safe RemovedOwner** robinhood 0x9023FBD6A08C666491A2d1648737E400cF42D2Fb (3.5 d): RemovedOwner 0xE3fC…5120 (steakhouse, ethena_steakhouse, steakhouse_turbo)
 - **Safe RemovedOwner** robinhood 0xD062020d07FACF39b5a06C34B07d81c43F615ef4 (3.5 d): RemovedOwner 0xE3fC…5120 (ethena_steakhouse, steakhouse_turbo, grove_steakhouse)
 
-### Something happened: read before trusting the score (7)
+### Something happened: read before trusting the score (6)
 - **Safe RemovedOwner** robinhood 0x9023FBD6A08C666491A2d1648737E400cF42D2Fb (3.5 d): RemovedOwner 0xE3fC…5120 (steakhouse, ethena_steakhouse, steakhouse_turbo). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe RemovedOwner** robinhood 0xD062020d07FACF39b5a06C34B07d81c43F615ef4 (3.5 d): RemovedOwner 0xE3fC…5120 (ethena_steakhouse, steakhouse_turbo, grove_steakhouse). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **queued operation executable within 48 h** arbitrum 0xd85E038593d7A098614721EaE955EC2022B9B91B (1.3 d): parameter change: updatePnlHandler(address) via arbitrum timelock 0x5f5e…df0f, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
 - **queued operation executable** arbitrum 0x51918Bd79C6E5E460783E229Ec018602dAa5Be16 (1.0 d): parameter change: updateSupportedToken(address,bool) via arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
 - **queued operation executable** plasma 0x4b8E388710BCeAdBa1C97C8954587BDFB17A6B2f (1.0 d): parameter change: updateSupportedToken(address,bool) via plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
 - **queued operation executable within 48 h** ethereum 0x1a44076050125825900e736c501f859c50fE728c (0.3 d): parameter change: setConfig(address,address,(uint32,uint32,bytes)[]) via Ethena Timelock. To do: read the call before it lands. (pending_ops.json)
@@ -50,7 +49,7 @@
 ## Timelock queue
 - **executable or waiting** Ethena Timelock: 0x1a44076050125825900e736c501f859c50fE728c setConfig(address,address,(uint32,uint32,bytes)[]) ready at 2026-12-12 15:35Z (waiting)
 - **executable or waiting** arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract): 0x51918Bd79C6E5E460783E229Ec018602dAa5Be16 updateSupportedToken(address,bool) ready at 2026-12-10 22:12Z (ready)
-- **executable or waiting** arbitrum timelock 0x5f5e…df0f, found by the independent reader (1 tracked contract): 0xd85E038593d7A098614721EaE955EC2022B9B91B updatePnlHandler(address) ready at 2026-12-12 18:04Z (waiting)
+- **executable or waiting** arbitrum timelock 0x5f5e…df0f, found by the independent reader (1 tracked contract): 0xd85E…B91B updatePnlHandler(address) ready at 2026-12-12 18:04Z (waiting)
 - **executable or waiting** plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract): 0x4b8E388710BCeAdBa1C97C8954587BDFB17A6B2f updateSupportedToken(address,bool) ready at 2026-12-10 22:12Z (ready)
 - cleared, queued 2026-12-02: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x0B1a513ee24972DAEf112bC777a5610d4325C9e7 updateMaxSupplyShares(uint256)
 - cleared, queued 2026-12-03: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x52Aa899454998Be5b000Ad077a46Bbe360F4e497 removeImplementation(address)

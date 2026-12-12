@@ -1,24 +1,21 @@
 {
- "run_utc": "2026-12-12T07:00:56Z",
+ "run_utc": "2026-12-12T13:00:47Z",
  "state": "degraded",
  "health": {
-  "state": "degraded",
-  "reasons": [
-   "role scan incomplete on 1 oracle(s) (hyperliquid-hyperevm), 19986 blocks not read yet: a role event inside them was not seen yet"
-  ]
+  "state": "ok",
+  "reasons": []
  },
  "findings": {
   "state": "degraded",
   "reasons": [
-   "3 second-opinion disagreement(s) to review"
+   "4 second-opinion disagreement(s) to review"
   ]
  },
  "reasons": [
-  "role scan incomplete on 1 oracle(s) (hyperliquid-hyperevm), 19986 blocks not read yet: a role event inside them was not seen yet",
   "22 of 203 targets stale on the oracles",
   "1 retired target(s) listed apart, not counted stale (information, no change of state; names in latest.json `retired`)",
-  "3 second-opinion disagreement(s) to review",
-  "8 second-opinion disagreement(s) corroborated: the reader itself read and verified a second, weaker authority path on chain (listed in second_opinion.json under corroborated_disagreements with the facts read, recomputed at every run, not counted as a disagreement to review)",
+  "4 second-opinion disagreement(s) to review",
+  "7 second-opinion disagreement(s) corroborated: the reader itself read and verified a second, weaker authority path on chain (listed in second_opinion.json under corroborated_disagreements with the facts read, recomputed at every run, not counted as a disagreement to review)",
   "method hash not in registry on 9 oracle(s): no version is shown for it (data/method_versions.json)"
  ],
  "data_location": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/",
@@ -30,28 +27,28 @@
   "retired": 1,
   "alarms": 0,
   "unread": [],
-  "role_scan_behind_blocks": 19986,
+  "role_scan_behind_blocks": 0,
   "chain_ok": true,
   "chain_entries": 526,
   "signed": true,
   "signature_status": "signed",
   "signing_key": "11baca3ef6a69de4901c185f6cbbd3f93318fbb74f9961a8d39aead841adf409",
   "second_opinion": {
-   "agree": 135,
-   "disagree": 3,
-   "corroborated": 8,
+   "agree": 134,
+   "disagree": 4,
+   "corroborated": 7,
    "acknowledged": 0,
-   "unreadable": 40,
+   "unreadable": 41,
    "native": 17
   },
   "methodology_mixed": 0,
   "disputes_open": 0,
-  "review_items": 17
+  "review_items": 16
  },
  "what": "the run's health in one record: ok / degraded / alarm with the reasons; written by scripts/run_status.py after every Watch run",
  "main_last_commit_age_days": 6,
- "runs_7d": 29,
- "previous_run_utc": "2026-12-12T01:00:56Z",
+ "runs_7d": 30,
+ "previous_run_utc": "2026-12-12T07:00:56Z",
  "hours_since_previous_run": 6.0,
- "run_id": "48944581259.1"
+ "run_id": "48977205010.1"
 }

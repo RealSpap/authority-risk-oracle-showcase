@@ -1,19 +1,64 @@
 {
- "generated_utc": "2026-12-14T07:17:26Z",
+ "generated_utc": "2026-12-14T13:14:30Z",
  "wake_days": 14,
  "safes": 42,
  "read": 42,
- "woke": [],
+ "woke": [
+  "base:0xcba2\u20269afa",
+  "ethereum-l1:0xcba2\u20269afa",
+  "robinhood:0x0605\u20269728",
+  "tempo:0x6458\u2026fbbc"
+ ],
  "changes": [
   {
-   "delta": 1,
-   "idle_days": 0.9,
-   "woke": false,
-   "safe": "robinhood:0x3bb7\u20265f42",
+   "delta": 2,
+   "idle_days": 20.2,
+   "woke": true,
+   "safe": "base:0xcba2\u20269afa",
    "governs": [
-    "robinhood:0x99347d5f70d3838763f6bddcf80304c8aa953b57"
+    "base:0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
    ],
-   "previous_run": "2026-12-14T01:14:51Z"
+   "previous_run": "2026-12-14T07:17:26Z"
+  },
+  {
+   "delta": 2,
+   "idle_days": 20.9,
+   "woke": true,
+   "safe": "ethereum-l1:0xcba2\u20269afa",
+   "governs": [
+    "ethereum-l1:0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
+   ],
+   "previous_run": "2026-12-14T07:17:26Z"
+  },
+  {
+   "delta": 1,
+   "idle_days": 4.2,
+   "woke": false,
+   "safe": "ethereum-l1:0xfa77\u20266a66",
+   "governs": [
+    "ethereum-l1:0xc5f0f7b66764f6ec8c8dff7ba683102295e16409"
+   ],
+   "previous_run": "2026-12-14T07:17:26Z"
+  },
+  {
+   "delta": 2,
+   "idle_days": 20.2,
+   "woke": true,
+   "safe": "robinhood:0x0605\u20269728",
+   "governs": [
+    "robinhood:0x9d53d5e3bd5e8d4cbfa6db1ca238aea02e651010"
+   ],
+   "previous_run": "2026-12-14T07:17:26Z"
+  },
+  {
+   "delta": 2,
+   "idle_days": 20.2,
+   "woke": true,
+   "safe": "tempo:0x6458\u2026fbbc",
+   "governs": [
+    "tempo:0x10ee9aac980a180dd4dcfc96c746d60b0ea88f97"
+   ],
+   "previous_run": "2026-12-14T07:17:26Z"
   }
  ],
  "never_executed": [],
@@ -86,10 +131,10 @@
    "never_executed": false
   },
   "base:18c0d155cf0f0269": {
-   "nonce": 17,
+   "nonce": 19,
    "observed_since": "2026-10-10T21:12:49Z",
-   "idle_since": "2026-11-24T07:14:39Z",
-   "last_moved": "2026-11-24T07:14:39Z",
+   "idle_since": "2026-12-14T13:14:30Z",
+   "last_moved": "2026-12-14T13:14:30Z",
    "governs": [
     "base:0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
    ],
@@ -165,10 +210,10 @@
    "never_executed": false
   },
   "ethereum-l1:18c0d155cf0f0269": {
-   "nonce": 284,
+   "nonce": 286,
    "observed_since": "2026-10-10T21:12:49Z",
-   "idle_since": "2026-11-23T13:17:35Z",
-   "last_moved": "2026-11-23T13:17:35Z",
+   "idle_since": "2026-12-14T13:14:30Z",
+   "last_moved": "2026-12-14T13:14:30Z",
    "governs": [
     "ethereum-l1:0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb"
    ],
@@ -176,10 +221,10 @@
    "never_executed": false
   },
   "ethereum-l1:701af90d53a786de": {
-   "nonce": 2233,
+   "nonce": 2234,
    "observed_since": "2026-10-11T06:47:22Z",
-   "idle_since": "2026-12-10T07:11:32Z",
-   "last_moved": "2026-12-10T07:11:32Z",
+   "idle_since": "2026-12-14T13:14:30Z",
+   "last_moved": "2026-12-14T13:14:30Z",
    "governs": [
     "ethereum-l1:0xc5f0f7b66764f6ec8c8dff7ba683102295e16409"
    ],
@@ -191,7 +236,6 @@
    "observed_since": "2026-12-07T07:12:20Z",
    "idle_since": "2026-12-07T07:12:20Z",
    "governs": [
-    "hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
     "hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec"
    ],
    "safe": "hyperliquid:0x18a8\u2026f8f1",
@@ -252,10 +296,10 @@
    "never_executed": false
   },
   "robinhood:fff95d40b62c2d93": {
-   "nonce": 1,
+   "nonce": 3,
    "observed_since": "2026-10-10T21:12:49Z",
-   "idle_since": "2026-11-24T07:14:39Z",
-   "last_moved": "2026-11-24T07:14:39Z",
+   "idle_since": "2026-12-14T13:14:30Z",
+   "last_moved": "2026-12-14T13:14:30Z",
    "governs": [
     "robinhood:0x9d53d5e3bd5e8d4cbfa6db1ca238aea02e651010"
    ],
@@ -456,10 +500,10 @@
    "never_executed": false
   },
   "tempo:9ecaf742c4a2ceef": {
-   "nonce": 1,
+   "nonce": 3,
    "observed_since": "2026-10-10T21:12:49Z",
-   "idle_since": "2026-11-24T07:14:39Z",
-   "last_moved": "2026-11-24T07:14:39Z",
+   "idle_since": "2026-12-14T13:14:30Z",
+   "last_moved": "2026-12-14T13:14:30Z",
    "governs": [
     "tempo:0x10ee9aac980a180dd4dcfc96c746d60b0ea88f97"
    ],

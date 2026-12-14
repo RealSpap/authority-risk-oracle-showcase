@@ -16,4 +16,6 @@ run aliases-real TwoAliasesTest none
 run aliases-mutant-skipsecond TwoAliasesTest skipsecond
 run coordinator-real CompleteCoordinatorTest none
 for m in verify continuity liveness-decision deadline liveness-execution; do run coordinator-mutant-$m CompleteCoordinatorTest $m; done
+run s8-real UnpinnedParentTest none
+run s8-mutant-deadline UnpinnedParentTest deadline
 date -u +%FT%TZ | tee "$OUT"/end-time.txt

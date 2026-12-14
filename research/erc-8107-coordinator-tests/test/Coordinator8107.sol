@@ -54,8 +54,9 @@ library Coordinator8107 {
             }
         }
         for (uint256 i = 0; i < n; i++) {
-            if (proofs[i].labels.length == 2) { // "label.eth": a second-level name
-                rec.tokenId[i] = uint256(keccak256(bytes(proofs[i].labels[0])));
+            string[] memory l = proofs[i].labels;
+            if (l.length >= 2 && keccak256(bytes(l[l.length - 1])) == keccak256("eth")) { // the .eth second-level name itself, or the one above a subname
+                rec.tokenId[i] = uint256(keccak256(bytes(l[l.length - 2])));
                 rec.expiry[i] = IBaseRegistrarRead(BASE_REGISTRAR).nameExpires(rec.tokenId[i]);
             }
         }

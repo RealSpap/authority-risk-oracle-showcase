@@ -6,9 +6,10 @@ Executable tests for the coordinator side of [ERC-8107](https://github.com/ether
 
 ## What is here
 
-- `test/Coordinator8107.sol`: one complete coordinator written from the text of the ERC, in two stages. **Decision** (block B): `verifyPath` with `enforceExpiry`; continuity of registration with the reference `RegistrationBoundary` (`Unknown` fails closed); liveness of every wrapped trustor on the path; the expiry E of every `.eth` second-level name on the path. **Execution** (the executing transaction): the registry's own `validateParticipantAddress`; for each recorded name, `block.timestamp <= E + GRACE_PERIOD` or `nameExpires` still returns E; the NameWrapper's `ownerOf` of every wrapped trustor on the path (not the terminal node) is not the zero address. Each step can be switched off by name.
+- `test/Coordinator8107.sol`: one complete coordinator written from the text of the ERC, in two stages. **Decision** (block B): `verifyPath` with `enforceExpiry`; continuity of registration with the reference `RegistrationBoundary` (`Unknown` fails closed); liveness of every wrapped trustor on the path; the expiry E of every `.eth` second-level name on the path or above a subname on the path (see "S8" below). **Execution** (the executing transaction): the registry's own `validateParticipantAddress`; for each recorded name, `block.timestamp <= E + GRACE_PERIOD` or `nameExpires` still returns E; the NameWrapper's `ownerOf` of every wrapped trustor on the path (not the terminal node) is not the zero address. Each step can be switched off by name.
 - `test/CompleteCoordinator.t.sol`: seven scenarios (S0 to S6), each aimed at one step. S5 is the case added to the ERC by [PR #2098](https://github.com/ethereum/ERCs/pull/2098): a wrapped trustor in the middle of the path (an emancipated subname that passes its NameWrapper expiry) loses its controller between the decision and the execution, while the registry's evaluation still accepts the path.
 - `test/Wrapped2LDGrace.t.sol`: S7, added on 2026-11-03: a wrapped `.eth` second-level trustor decided on in its grace period (three tests, S7, S7b and S7c; see "S7" below).
+- `test/UnpinnedParent.t.sol`: S8, added on 2026-12-14: the `.eth` name above a subname is registered again after the decision.
 - `test/TwoAliases.t.sol`: two ENS names that resolve to the same address. The gatekeeper endorses both and denies one at universal scope. What does `validateParticipantAddress` return for that address?
 - `test/Base8107.sol`: the shared fork setup.
 - `jouer.sh`: runs everything, then runs each test file again with one step (or one denial) left out. `jouer-s7.sh`: runs S7 only, then again with each step left out. `fetch.sh`: downloads the three reference files at the pinned commit and checks their sha256.
@@ -76,6 +77,12 @@ So, for this coordinator, the liveness check at execution is the only step that 
 **What S7 shows.** That the coordinator written here, from the text at `6b7a48ff`, reaches the same verdict as the reference coordinator of PR #2101 on this case at this block: the case can be built on a fork at block 26192453, the registry's evaluation does not refuse it, and the liveness check at execution does. The grace period and the wrapper expiry are dates moved by `vm.warp`: the block fixes only the state of ENS v1 and of the contracts, not whether T is in grace at that block.
 
 **What S7 does not show.** That the two coordinators agree on every path: the coordinator here is ours, and agreement on one case is not a proof that either is correct. Nothing about another block, a recent block, ENS v2 or another NameWrapper, or other names than the one the test registers. Nothing about what a deployed coordinator should do: the test reports what the reference contracts and this coordinator do. S7b is a test added here to log the two registry evaluations; it passes through this coordinator's world, not through the PR's `ReferenceCoordinator`.
+
+## S8: the `.eth` name above a subname (added 2026-12-14)
+
+The version of `test/Coordinator8107.sol` published before this date pinned the expiry of a `.eth` second-level name only when that name was itself on the path. With the path G > x.parent.eth > agent, where x.parent.eth is a wrapped subname that is not emancipated, `parent.eth` could be registered again by someone else after the decision, and the execution was still accepted. I found this by comparing with the reference coordinator of PR #2101 (commit `831b1c15`), which refuses the case. I fixed it: the coordinator now also pins the second-level name above a subname.
+
+Run of 2026-12-14, block 26192453 (`sorties/s8-*`): the execution is refused; with the `deadline` step left out it is accepted. With the fixed coordinator, S0 to S7c and the two-alias cases give the same verdicts as in the tables above. The outputs dated 2026-10-23 and 2026-11-03 in `sorties/` come from the earlier version of the file.
 
 ## Limits
 

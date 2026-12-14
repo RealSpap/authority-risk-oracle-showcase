@@ -157,7 +157,7 @@
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 86400,
    "grace": 1209600,
-   "window_blocks": 4142465,
+   "window_blocks": 4156701,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -172,23 +172,7 @@
    "status": "ok",
    "queued_events": 38,
    "latest_queued": 1796854347,
-   "pending": [
-    {
-     "block": 531856313,
-     "tx": "0xfcd75ce64a496038469df8d64e6cce8d36f92cca3c3ac7f47aad69a41b73dd7a",
-     "id": "0xd547aea8c9123e4ae4da0c52c869759c738afb0b7aabd42d95bca349b2fd4089",
-     "index": 0,
-     "target": "0x51918Bd79C6E5E460783E229Ec018602dAa5Be16",
-     "value": 0,
-     "selector": "0xe71ef4fe",
-     "delay": 86400,
-     "signature": "updateSupportedToken(address,bool)",
-     "calls": 5,
-     "ready_at": 1796940747,
-     "state": "ready",
-     "decoded": "parameter change"
-    }
-   ],
+   "pending": [],
    "recent": [
     {
      "block": 529475366,
@@ -291,7 +275,7 @@
      "delay": 86400,
      "signature": "updateSupportedToken(address,bool)",
      "calls": 5,
-     "still_queued": true,
+     "still_queued": false,
      "queued_at": 1796854347,
      "decoded": "parameter change"
     }
@@ -319,7 +303,7 @@
    "discovered": true,
    "log_rpc": "https://gateway.tenderly.co/public/arbitrum",
    "delay": 1209600,
-   "window_blocks": 4171034,
+   "window_blocks": 4156701,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -391,7 +375,7 @@
    "log_rpc": "https://gateway.tenderly.co/public/mainnet",
    "delay": 86400,
    "grace": 1209600,
-   "window_blocks": 100598,
+   "window_blocks": 100498,
    "window_days_est": 14.0,
    "window_note": "the whole 14-day window",
    "governs": [
@@ -443,23 +427,7 @@
    "status": "ok",
    "queued_events": 13,
    "latest_queued": 1796854377,
-   "pending": [
-    {
-     "block": 39878701,
-     "tx": "0x4c4eefcde8f551476980687c13cab4a3b31aeed727ba8b2dd41a7ff1a3dae9ce",
-     "id": "0xf4aa998ea72d7d2e64e09c6756897b9ff58a1ced051264dcebea9e17a7ff5873",
-     "index": 0,
-     "target": "0x4b8E388710BCeAdBa1C97C8954587BDFB17A6B2f",
-     "value": 0,
-     "selector": "0xe71ef4fe",
-     "delay": 86400,
-     "signature": "updateSupportedToken(address,bool)",
-     "calls": 6,
-     "ready_at": 1796940777,
-     "state": "ready",
-     "decoded": "parameter change"
-    }
-   ],
+   "pending": [],
    "recent": [
     {
      "block": 39755088,
@@ -517,7 +485,7 @@
      "delay": 86400,
      "signature": "updateSupportedToken(address,bool)",
      "calls": 6,
-     "still_queued": true,
+     "still_queued": false,
      "queued_at": 1796854377,
      "decoded": "parameter change"
     }
@@ -667,9 +635,9 @@
    ]
   }
  ],
- "discovered_utc": "2026-12-14T13:10:16Z",
+ "discovered_utc": "2026-12-14T19:12:27Z",
  "discovered": 16,
- "squads_utc": "2026-12-14T13:15:48Z",
+ "squads_utc": "2026-12-14T19:18:22Z",
  "not_shown": [
   "squads"
  ]

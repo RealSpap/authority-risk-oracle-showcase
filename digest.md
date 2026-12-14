@@ -1,17 +1,15 @@
 # Authority risk digest, 2026-12-14 01:28 UTC
 
-## Needs a person, 2026-12-14T01:28:13Z: 16 item(s) (priority 1: 5, priority 2: 10, priority 3: 1); oldest 64.2 d
+## Needs a person, 2026-12-14T01:28:13Z: 14 item(s) (priority 1: 3, priority 2: 10, priority 3: 1); oldest 64.2 d
 
 ### Overdue: 2 priority-1 item(s) waiting for more than 2 day(s), back in the alarm
 - **Safe RemovedOwner** robinhood 0x9023FBD6A08C666491A2d1648737E400cF42D2Fb (5.5 d): RemovedOwner 0xE3fC…5120 (steakhouse, ethena_steakhouse, steakhouse_turbo)
 - **Safe RemovedOwner** robinhood 0xD062020d07FACF39b5a06C34B07d81c43F615ef4 (5.5 d): RemovedOwner 0xE3fC…5120 (ethena_steakhouse, steakhouse_turbo, grove_steakhouse)
 
-### Something happened: read before trusting the score (5)
+### Something happened: read before trusting the score (3)
 - **Safe RemovedOwner** robinhood 0x9023FBD6A08C666491A2d1648737E400cF42D2Fb (5.5 d): RemovedOwner 0xE3fC…5120 (steakhouse, ethena_steakhouse, steakhouse_turbo). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe RemovedOwner** robinhood 0xD062020d07FACF39b5a06C34B07d81c43F615ef4 (5.5 d): RemovedOwner 0xE3fC…5120 (ethena_steakhouse, steakhouse_turbo, grove_steakhouse). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **queued operation executable** ethereum 0x1a44076050125825900e736c501f859c50fE728c (1.2 d): parameter change: setConfig(address,address,(uint32,uint32,bytes)[]) via Ethena Timelock. To do: read the call before it lands. (pending_ops.json)
-- **queued operation executable** arbitrum 0x51918Bd79C6E5E460783E229Ec018602dAa5Be16 (0.5 d): parameter change: updateSupportedToken(address,bool) via arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
-- **queued operation executable** plasma 0x4b8E388710BCeAdBa1C97C8954587BDFB17A6B2f (0.5 d): parameter change: updateSupportedToken(address,bool) via plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
 
 ### Decide (10)
 - **Safe guard to identify** ethereum-l1 0x2cc440b721d2cafd6d64908d6d8c4acc57f8afc3 (64.2 d): 0x74ab…8d29: contract, owned by 0xa075…c344. To do: say what this guard checks and who can change it. (second_opinion.json guard_detail)

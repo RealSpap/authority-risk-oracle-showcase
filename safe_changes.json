@@ -4,38 +4,11 @@
   {
    "ecosystem": "robinhood",
    "safes": 25,
-   "events": [
-    {
-     "name": "RemovedOwner",
-     "value": "0xE3fC\u20265120",
-     "block": 132985745,
-     "tx": "d3e6d0dee49ac82d077942d1fb411208931db824dcd7e2cb3106ea7acd0c0527",
-     "safe": "0x9023FBD6A08C666491A2d1648737E400cF42D2Fb",
-     "groups": [
-      "steakhouse",
-      "ethena_steakhouse",
-      "steakhouse_turbo"
-     ],
-     "timestamp": 1796724013
-    },
-    {
-     "name": "RemovedOwner",
-     "value": "0xE3fC\u20265120",
-     "block": 132985889,
-     "tx": "a865c2eee98ac1f4ce74a2e36093246a81dcb21c295b3a6c2163e678f23ffe07",
-     "safe": "0xD062020d07FACF39b5a06C34B07d81c43F615ef4",
-     "groups": [
-      "ethena_steakhouse",
-      "steakhouse_turbo",
-      "grove_steakhouse"
-     ],
-     "timestamp": 1796724028
-    }
-   ],
-   "control": 47,
+   "events": [],
+   "control": 44,
    "status": "ok",
-   "fromBlock": 132892927,
-   "toBlock": 138493528,
+   "fromBlock": 133095339,
+   "toBlock": 138698376,
    "days_read": 7
   },
   {
@@ -44,18 +17,18 @@
    "events": [],
    "control": 23,
    "status": "ok",
-   "fromBlock": 26583945,
-   "toBlock": 26634147,
+   "fromBlock": 26585736,
+   "toBlock": 26635956,
    "days_read": 7
   },
   {
    "ecosystem": "arbitrum",
    "safes": 14,
    "events": [],
-   "control": 35,
+   "control": 34,
    "status": "ok",
-   "fromBlock": 531349341,
-   "toBlock": 533469693,
+   "fromBlock": 531428132,
+   "toBlock": 533547893,
    "days_read": 7
   },
   {
@@ -64,8 +37,8 @@
    "events": [],
    "control": null,
    "status": "UNREAD (call budget exhausted)",
-   "fromBlock": 67619082,
-   "toBlock": 70643083,
+   "fromBlock": 67727987,
+   "toBlock": 70751990,
    "days_read": 7
   },
   {
@@ -74,41 +47,40 @@
    "events": [],
    "control": 2,
    "status": "ok",
-   "fromBlock": 52803660,
-   "toBlock": 53931188,
+   "fromBlock": 52844069,
+   "toBlock": 53971643,
    "days_read": 7
   },
   {
    "ecosystem": "plasma",
    "safes": 11,
    "events": [],
-   "control": 11,
+   "control": 9,
    "status": "ok",
-   "fromBlock": 39738759,
-   "toBlock": 40343555,
+   "fromBlock": 39760519,
+   "toBlock": 40365315,
    "days_read": 7
   },
   {
    "ecosystem": "monad",
    "safes": 13,
    "events": [],
-   "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 21 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 130865234,
-   "toBlock": 130951165,
-   "days_read": 0.3,
-   "control_witness": 21
+   "control": 1,
+   "status": "ok",
+   "fromBlock": 130937453,
+   "toBlock": 131023369,
+   "days_read": 0.3
   },
   {
    "ecosystem": "hyperliquid",
    "safes": 5,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 1 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 53683203,
-   "toBlock": 53946669,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 9 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 53705312,
+   "toBlock": 53968832,
    "days_read": 3.0,
-   "control_witness": 1
+   "control_witness": 9
   }
  ]
 }

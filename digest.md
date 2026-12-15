@@ -1,16 +1,14 @@
 # Authority risk digest, 2026-12-15 01:32 UTC
 
-## Needs a person, 2026-12-15T01:32:24Z: 13 item(s) (priority 1: 3, priority 2: 9, priority 3: 1); oldest 65.2 d
+## Needs a person, 2026-12-15T01:32:24Z: 12 item(s) (priority 1: 2, priority 2: 9, priority 3: 1); oldest 65.2 d
 
-### Overdue: 3 priority-1 item(s) waiting for more than 2 day(s), back in the alarm
-- **Safe RemovedOwner** robinhood 0x9023FBD6A08C666491A2d1648737E400cF42D2Fb (6.5 d): RemovedOwner 0xE3fC…5120 (steakhouse, ethena_steakhouse, steakhouse_turbo)
-- **Safe RemovedOwner** robinhood 0xD062020d07FACF39b5a06C34B07d81c43F615ef4 (6.5 d): RemovedOwner 0xE3fC…5120 (ethena_steakhouse, steakhouse_turbo, grove_steakhouse)
-- **queued operation executable** ethereum 0x1a44076050125825900e736c501f859c50fE728c (2.2 d): parameter change: setConfig(address,address,(uint32,uint32,bytes)[]) via Ethena Timelock
+### Overdue: 2 priority-1 item(s) waiting for more than 2 day(s), back in the alarm
+- **Safe RemovedOwner** robinhood 0x9023…D2Fb (6.5 d): RemovedOwner 0xE3fC…5120 (steakhouse, ethena_steakhouse, steakhouse_turbo)
+- **Safe RemovedOwner** robinhood 0xD062…5ef4 (6.5 d): RemovedOwner 0xE3fC…5120 (ethena_steakhouse, steakhouse_turbo, grove_steakhouse)
 
-### Something happened: read before trusting the score (3)
-- **Safe RemovedOwner** robinhood 0x9023FBD6A08C666491A2d1648737E400cF42D2Fb (6.5 d): RemovedOwner 0xE3fC…5120 (steakhouse, ethena_steakhouse, steakhouse_turbo). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** robinhood 0xD062020d07FACF39b5a06C34B07d81c43F615ef4 (6.5 d): RemovedOwner 0xE3fC…5120 (ethena_steakhouse, steakhouse_turbo, grove_steakhouse). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **queued operation executable** ethereum 0x1a44076050125825900e736c501f859c50fE728c (2.2 d): parameter change: setConfig(address,address,(uint32,uint32,bytes)[]) via Ethena Timelock. To do: read the call before it lands. (pending_ops.json)
+### Something happened: read before trusting the score (2)
+- **Safe RemovedOwner** robinhood 0x9023…D2Fb (6.5 d): RemovedOwner 0xE3fC…5120 (steakhouse, ethena_steakhouse, steakhouse_turbo). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** robinhood 0xD062…5ef4 (6.5 d): RemovedOwner 0xE3fC…5120 (ethena_steakhouse, steakhouse_turbo, grove_steakhouse). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 
 ### Decide (9)
 - **Safe guard to identify** ethereum-l1 0x2cc440b721d2cafd6d64908d6d8c4acc57f8afc3 (65.2 d): 0x74ab…8d29: contract, owned by 0xa075…c344. To do: say what this guard checks and who can change it. (second_opinion.json guard_detail)
@@ -18,7 +16,7 @@
 - **second opinion disagrees** hyperliquid 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec (5.5 d): the score says one key does everything (10), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(); the multisig score says no real multisig (0), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(). To do: review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json. (second_opinion.json disagreements)
 - **timelock queue unread** base 0xcc3e7c85bb0ee4f09380e041fee95a0caedd4a02 (1.5 d): base timelock 0xcc3e…4a02, found by the independent reader (1 tracked contract): UNREAD (RetryError: HTTPSConnectionPool(host='base.rpc.sentio.xyz', port=443): Max retries exceeded with url: / (Caused . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 - **timelock queue unread** base 0xf93b7122450a50af3e5a76e1d546e95ac1d0f579 (1.5 d): base timelock 0xf93b…f579, found by the independent reader (1 tracked contract): UNREAD (ContractLogicError: ('execution reverted', 'no data')). To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **timelock queue unread** hyperliquid 0xc5ded4f7f53919c714059a17d31371ae847e23d2 (1.5 d): hyperliquid timelock 0xc5de…23d2, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32005, 'message': 'rate limited'}). To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **timelock queue unread** hyperliquid 0xc5de…23d2 (1.5 d): hyperliquid timelock 0xc5de…23d2, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32005, 'message': 'rate limited'}). To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 - **timelock queue unread** robinhood 0x5ff98717a18833de1a49e11b498866d6fa1c9296 (1.5 d): robinhood timelock 0x5ff9…9296, found by the independent reader (1 tracked contract): UNREAD (ContractLogicError: ('execution reverted', '0x')). To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 - **timelock queue unread** robinhood 0x826aeaeee9233fa8ba199518dd8621a5962b1d02 (1.5 d): robinhood timelock 0x826a…1d02, found by the independent reader (1 tracked contract): UNREAD (ContractLogicError: ('execution reverted', '0x')). To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 - **second opinion disagrees** hyperliquid 0x393d0b87ed38fc779fd9611144ae649ba6082109 (0.3 d): the score says one key does everything (10), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(); the multisig score says no real multisig (0), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(). To do: review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json. (second_opinion.json disagreements)
@@ -38,21 +36,21 @@
 - Solana (Devnet): 26 targets, first entry turns stale in 213 h (2026-12-23 22:37 UTC); oldest update 2026-12-14 22:37 UTC
 
 ## Safe authority changes, last 7 days
-- robinhood: RemovedOwner 0xE3fC…5120 on 0xD062020d07FACF39b5a06C34B07d81c43F615ef4 (ethena_steakhouse, steakhouse_turbo, grove_steakhouse), tx a865c2eee98ac1f4ce74a2e36093246a81dcb21c295b3a6c2163e678f23ffe07
-- robinhood: RemovedOwner 0xE3fC…5120 on 0x9023FBD6A08C666491A2d1648737E400cF42D2Fb (steakhouse, ethena_steakhouse, steakhouse_turbo), tx d3e6d0dee49ac82d077942d1fb411208931db824dcd7e2cb3106ea7acd0c0527
+- robinhood: RemovedOwner 0xE3fC…5120 on 0xD062…5ef4 (ethena_steakhouse, steakhouse_turbo, grove_steakhouse), tx a865c2eee98ac1f4ce74a2e36093246a81dcb21c295b3a6c2163e678f23ffe07
+- robinhood: RemovedOwner 0xE3fC…5120 on 0x9023…D2Fb (steakhouse, ethena_steakhouse, steakhouse_turbo), tx d3e6d0dee49ac82d077942d1fb411208931db824dcd7e2cb3106ea7acd0c0527
 - not attempted: tempo (public RPC returned no control events); monad (public RPC caps eth_getLogs near 100 blocks); hyperliquid (public RPC rate-limits the query)
 
 ## Timelock queue
-- **executable or waiting** Ethena Timelock: 0x1a44076050125825900e736c501f859c50fE728c setConfig(address,address,(uint32,uint32,bytes)[]) ready at 2026-12-12 15:35Z (ready)
-- cleared, queued 2026-12-02: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x0B1a513ee24972DAEf112bC777a5610d4325C9e7 updateMaxSupplyShares(uint256)
+- **executable or waiting** Ethena Timelock: 0x1a44…728c setConfig(address,address,(uint32,uint32,bytes)[]) ready at 2026-12-12 15:35Z (ready)
+- cleared, queued 2026-12-02: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x0B1a…C9e7 updateMaxSupplyShares(uint256)
 - cleared, queued 2026-12-03: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x52Aa899454998Be5b000Ad077a46Bbe360F4e497 removeImplementation(address)
-- cleared, queued 2026-12-08: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x67fCE99Dd6d8d659eea2a1ac1b8881c57eb6592B removeConnectors(string[])
-- cleared, queued 2026-12-08: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x51918Bd79C6E5E460783E229Ec018602dAa5Be16 addFluidVaultProtocol(uint256,address,uint256,int256,uint64)
-- cleared, queued 2026-12-08: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x67fCE99Dd6d8d659eea2a1ac1b8881c57eb6592B updateConnectors(string[],address[])
-- cleared, queued 2026-12-08: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x51918Bd79C6E5E460783E229Ec018602dAa5Be16 updateRole(address,uint256)
-- cleared, queued 2026-12-09: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x51918Bd79C6E5E460783E229Ec018602dAa5Be16 updateSupportedToken(address,bool)
+- cleared, queued 2026-12-08: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x67fC…592B removeConnectors(string[])
+- cleared, queued 2026-12-08: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x5191…Be16 addFluidVaultProtocol(uint256,address,uint256,int256,uint64)
+- cleared, queued 2026-12-08: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x67fC…592B updateConnectors(string[],address[])
+- cleared, queued 2026-12-08: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x5191…Be16 updateRole(address,uint256)
+- cleared, queued 2026-12-09: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x5191…Be16 updateSupportedToken(address,bool)
 - cleared, queued 2026-12-03: ethereum-l1 timelock 0x2386…1f4c, found by the independent reader (1 tracked contract) -> 0x2386DC45AdDed673317eF068992F19421B481F4c fulfillBasicOrder_efficient_6GL6yc((address,uint256,uint256,address,address,address,uint256,uint256,uint8,uint256,uint256,bytes32,uint256,bytes32,bytes32,uint256,(uint256,address)[],bytes))
-- cleared, queued 2026-12-08: plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x90A55c584D174FD10F4f3d71B411882C0063746E setGlobalAuth(address,bool)
+- cleared, queued 2026-12-08: plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x90A5…746E setGlobalAuth(address,bool)
 - cleared, queued 2026-12-08: plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x01fEF4d2B513C9F69E34b2f93Ef707FA9Ff60109 updateConnectors(string[],address[])
 - cleared, queued 2026-12-08: plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x4b8E388710BCeAdBa1C97C8954587BDFB17A6B2f updateRole(address,uint256)
 - cleared, queued 2026-12-09: plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x4b8E388710BCeAdBa1C97C8954587BDFB17A6B2f updateSupportedToken(address,bool)

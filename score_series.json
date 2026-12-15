@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-15T01:17:46Z",
+ "run_utc": "2026-12-15T07:15:38Z",
  "targets": 203,
  "moves_recorded": 71,
  "series": {
@@ -3031,14 +3031,14 @@
  },
  "calibration": {
   "window_days": 14,
-  "actions": 14,
+  "actions": 15,
   "excluded_undecoded": 0,
   "excluded_other_target": 0,
   "under_40": 1,
   "by_band": {
    "critical": 1,
    "weak": 0,
-   "moderate": 7,
+   "moderate": 8,
    "decent": 5,
    "strong": 1
   },
@@ -3167,6 +3167,15 @@
     "via": "0x3407740c9d892667e5ce3f45508b0cf8eea477ec",
     "tx": null,
     "score_then": 44,
+    "band_then": "moderate"
+   },
+   {
+    "kind": "admin changed (independent read)",
+    "key": "solana:dRiftyHA39MWEi3m9aunc5MzRF1JYuBsbn6VPcn33UH",
+    "t": "2026-12-15T07:09:27Z",
+    "via": null,
+    "tx": null,
+    "score_then": 48,
     "band_then": "moderate"
    }
   ],

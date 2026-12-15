@@ -1,7 +1,7 @@
 {
- "run_utc": "2026-12-14T19:18:40Z",
+ "run_utc": "2026-12-15T01:17:46Z",
  "targets": 203,
- "moves_recorded": 64,
+ "moves_recorded": 71,
  "series": {
   "arbitrum:0x3c3d99fd298f679dbc2cecd132b4ec4d0f5e6e72": [
    {
@@ -29,11 +29,21 @@
      "from": "0xdfdfedc34ca78e3d78ae1b009e983795c193ba2a39a8e926ae2a6036f755d5a1",
      "to": "0x21e8087c871d84cacc49c48be6370449a15cb46514ccbd4ee955d26e868df207"
     }
+   },
+   {
+    "t": "2026-12-14T20:59:31Z",
+    "composite": 65,
+    "from": "push",
+    "method_break": true,
+    "method_change": {
+     "from": "0xdfdfedc34ca78e3d78ae1b009e983795c193ba2a39a8e926ae2a6036f755d5a1",
+     "to": "0x21e8087c871d84cacc49c48be6370449a15cb46514ccbd4ee955d26e868df207"
+    }
    }
   ],
   "arbitrum:0x1a3c9b1d2f0529d97f2afc5136cc23e58f1fd35b": [
    {
-    "t": "2026-12-01T21:02:15Z",
+    "t": "2026-12-14T20:59:31Z",
     "composite": 31,
     "from": "push",
     "method_break": false
@@ -41,7 +51,7 @@
   ],
   "arbitrum:0xe23b4ae3624fb6f7cdef29bc8ead912f1ede6886": [
    {
-    "t": "2026-12-01T21:02:15Z",
+    "t": "2026-12-14T20:59:31Z",
     "composite": 55,
     "from": "push",
     "method_break": false
@@ -49,7 +59,7 @@
   ],
   "arbitrum:0x423552c0f05baccac5bfa91c6dcf1dc53a0a1641": [
    {
-    "t": "2026-12-01T21:02:15Z",
+    "t": "2026-12-14T20:59:31Z",
     "composite": 64,
     "from": "push",
     "method_break": false
@@ -57,7 +67,7 @@
   ],
   "arbitrum:0xa97684ead0e402dc232d5a977953df7ecbab3cdb": [
    {
-    "t": "2026-12-01T21:02:15Z",
+    "t": "2026-12-14T20:59:31Z",
     "composite": 71,
     "from": "push",
     "method_break": false
@@ -65,7 +75,7 @@
   ],
   "arbitrum:0x9c4ec768c28520b50860ea7a15bd7213a9ff58bf": [
    {
-    "t": "2026-12-01T21:02:15Z",
+    "t": "2026-12-14T20:59:31Z",
     "composite": 78,
     "from": "push",
     "method_break": false
@@ -73,7 +83,7 @@
   ],
   "arbitrum:0x888888888889758f76e7103c6cbf23abbf58f946": [
    {
-    "t": "2026-12-01T21:02:15Z",
+    "t": "2026-12-14T20:59:31Z",
     "composite": 43,
     "from": "push",
     "method_break": false
@@ -81,7 +91,7 @@
   ],
   "arbitrum:0x52aa899454998be5b000ad077a46bbe360f4e497": [
    {
-    "t": "2026-12-01T21:02:15Z",
+    "t": "2026-12-14T20:59:31Z",
     "composite": 59,
     "from": "push",
     "method_break": false
@@ -89,7 +99,7 @@
   ],
   "arbitrum:0x1f98431c8ad98523631ae4a59f267346ea31f984": [
    {
-    "t": "2026-12-01T21:02:15Z",
+    "t": "2026-12-14T20:59:31Z",
     "composite": 85,
     "from": "push",
     "method_break": false
@@ -97,7 +107,7 @@
   ],
   "arbitrum:0x489ee077994b6658eafa855c308275ead8097c4a": [
    {
-    "t": "2026-12-01T21:02:15Z",
+    "t": "2026-12-14T20:59:31Z",
     "composite": 57,
     "from": "push",
     "method_break": false
@@ -105,7 +115,7 @@
   ],
   "arbitrum:0x6bd780e7fdf01d77e4d475c821f1e7ae05409072": [
    {
-    "t": "2026-12-01T21:02:15Z",
+    "t": "2026-12-14T20:59:31Z",
     "composite": 40,
     "from": "push",
     "method_break": false
@@ -129,27 +139,33 @@
     }
    },
    {
-    "t": "2026-12-01T21:02:15Z",
+    "t": "2026-12-14T20:59:31Z",
     "composite": 40,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0x149f7eccbc88a7a1ded5506cd92687aed1528f7d5602cfa7e3c4ac43df14a048",
-     "to": "0xdfdfedc34ca78e3d78ae1b009e983795c193ba2a39a8e926ae2a6036f755d5a1"
+     "from": "0xdfdfedc34ca78e3d78ae1b009e983795c193ba2a39a8e926ae2a6036f755d5a1",
+     "to": "0x21e8087c871d84cacc49c48be6370449a15cb46514ccbd4ee955d26e868df207"
     }
    }
   ],
   "arbitrum:0xff162c694eaa571f685030649814282ea457f169": [
    {
-    "t": "2026-12-01T21:02:15Z",
+    "t": "2026-12-15T01:00:48Z",
     "composite": 4,
-    "from": "push",
+    "from": "first",
+    "method_break": false
+   },
+   {
+    "t": "2026-12-15T01:00:48Z",
+    "composite": 32,
+    "from": "watch",
     "method_break": false
    }
   ],
   "base:0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb": [
    {
-    "t": "2026-12-05T21:13:22Z",
+    "t": "2026-12-14T20:31:07Z",
     "composite": 55,
     "from": "push",
     "method_break": false
@@ -157,7 +173,7 @@
   ],
   "base:0xe20fcbdbffc4dd138ce8b2e6fbb6cb49777ad64d": [
    {
-    "t": "2026-12-05T21:13:22Z",
+    "t": "2026-12-14T20:31:07Z",
     "composite": 71,
     "from": "push",
     "method_break": false
@@ -165,7 +181,7 @@
   ],
   "base:0x420dd381b31aef6683db6b902084cb0ffece40da": [
    {
-    "t": "2026-12-05T21:13:22Z",
+    "t": "2026-12-14T20:31:07Z",
     "composite": 46,
     "from": "push",
     "method_break": false
@@ -173,7 +189,7 @@
   ],
   "base:0x33128a8fc17869897dce68ed026d694621f6fdfd": [
    {
-    "t": "2026-12-05T21:13:22Z",
+    "t": "2026-12-14T20:31:07Z",
     "composite": 85,
     "from": "push",
     "method_break": false
@@ -181,7 +197,7 @@
   ],
   "base:0xb125e6687d4313864e53df431d5425969c15eb2f": [
    {
-    "t": "2026-12-05T21:13:22Z",
+    "t": "2026-12-14T20:31:07Z",
     "composite": 78,
     "from": "push",
     "method_break": false
@@ -189,7 +205,7 @@
   ],
   "base:0x5e7bb104d84c7cb9b682aac2f3d509f5f406809a": [
    {
-    "t": "2026-12-05T21:13:22Z",
+    "t": "2026-12-14T20:31:07Z",
     "composite": 46,
     "from": "push",
     "method_break": false
@@ -197,7 +213,7 @@
   ],
   "base:0x8909dc15e40173ff4699343b6eb8132c65e18ec6": [
    {
-    "t": "2026-12-05T21:13:22Z",
+    "t": "2026-12-14T20:31:07Z",
     "composite": 85,
     "from": "push",
     "method_break": false
@@ -205,7 +221,7 @@
   ],
   "base:0x498581ff718922c3f8e6a244956af099b2652b2b": [
    {
-    "t": "2026-12-05T21:13:22Z",
+    "t": "2026-12-14T20:31:07Z",
     "composite": 85,
     "from": "push",
     "method_break": false
@@ -213,7 +229,7 @@
   ],
   "base:0xfbb21d0380bee3312b33c4353c8936a0f13ef26c": [
    {
-    "t": "2026-12-05T21:13:22Z",
+    "t": "2026-12-14T20:31:07Z",
     "composite": 71,
     "from": "push",
     "method_break": false
@@ -237,13 +253,13 @@
     }
    },
    {
-    "t": "2026-12-05T21:13:22Z",
+    "t": "2026-12-14T20:31:07Z",
     "composite": 60,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0x39ed8891e019d83889c7b6f2e853ef182a57190fd394f4f1a7167fee1a741bc0",
-     "to": "0x29c16f8b8a50675ab0a2db33da37318501f187dfb47ecd7a234ab99325337aeb"
+     "from": "0x29c16f8b8a50675ab0a2db33da37318501f187dfb47ecd7a234ab99325337aeb",
+     "to": "0x492c8185179165e85f545b7d9ff1f39e2703b2c32983f676e837273e91176796"
     }
    }
   ],
@@ -265,13 +281,13 @@
     }
    },
    {
-    "t": "2026-12-05T21:13:22Z",
+    "t": "2026-12-14T20:31:07Z",
     "composite": 65,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0x39ed8891e019d83889c7b6f2e853ef182a57190fd394f4f1a7167fee1a741bc0",
-     "to": "0x29c16f8b8a50675ab0a2db33da37318501f187dfb47ecd7a234ab99325337aeb"
+     "from": "0x29c16f8b8a50675ab0a2db33da37318501f187dfb47ecd7a234ab99325337aeb",
+     "to": "0x492c8185179165e85f545b7d9ff1f39e2703b2c32983f676e837273e91176796"
     }
    }
   ],
@@ -291,6 +307,16 @@
      "from": "0x29c16f8b8a50675ab0a2db33da37318501f187dfb47ecd7a234ab99325337aeb",
      "to": "0x492c8185179165e85f545b7d9ff1f39e2703b2c32983f676e837273e91176796"
     }
+   },
+   {
+    "t": "2026-12-14T20:31:07Z",
+    "composite": 72,
+    "from": "push",
+    "method_break": true,
+    "method_change": {
+     "from": "0x29c16f8b8a50675ab0a2db33da37318501f187dfb47ecd7a234ab99325337aeb",
+     "to": "0x492c8185179165e85f545b7d9ff1f39e2703b2c32983f676e837273e91176796"
+    }
    }
   ],
   "base:0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a": [
@@ -304,6 +330,16 @@
     "t": "2026-12-06T01:00:49Z",
     "composite": 72,
     "from": "watch",
+    "method_break": true,
+    "method_change": {
+     "from": "0x29c16f8b8a50675ab0a2db33da37318501f187dfb47ecd7a234ab99325337aeb",
+     "to": "0x492c8185179165e85f545b7d9ff1f39e2703b2c32983f676e837273e91176796"
+    }
+   },
+   {
+    "t": "2026-12-14T20:31:07Z",
+    "composite": 72,
+    "from": "push",
     "method_break": true,
     "method_change": {
      "from": "0x29c16f8b8a50675ab0a2db33da37318501f187dfb47ecd7a234ab99325337aeb",
@@ -825,7 +861,7 @@
   ],
   "hyperliquid:0xea394cd63ca3a5c8a130bb2b955cc71c22e5ea6c": [
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 26,
     "from": "push",
     "method_break": false
@@ -833,7 +869,7 @@
   ],
   "hyperliquid:0x88806a71d74ad0a510b350545c9ae490912f0888": [
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 9,
     "from": "push",
     "method_break": false
@@ -841,7 +877,7 @@
   ],
   "hyperliquid:0x320c8988e3d1b5198f335802d7bfd2728a8fcac6": [
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 32,
     "from": "push",
     "method_break": false
@@ -849,7 +885,7 @@
   ],
   "hyperliquid:0x30e96fbd515243d47703e78581b88cba60f51360": [
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 5,
     "from": "push",
     "method_break": false
@@ -857,7 +893,7 @@
   ],
   "hyperliquid:0xbf6d3bbce71dbce6f4121bfe2e2cad8c77bbc1fc": [
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 9,
     "from": "push",
     "method_break": false
@@ -865,7 +901,7 @@
   ],
   "hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec": [
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 4,
     "from": "push",
     "method_break": false
@@ -873,7 +909,7 @@
   ],
   "hyperliquid:0x8888888c43cbb7e1c4132542e46831bffd866ed3": [
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 4,
     "from": "push",
     "method_break": false
@@ -881,7 +917,7 @@
   ],
   "hyperliquid:0x8888888192a4a0593c13532ba48449fc24c3beda": [
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 31,
     "from": "push",
     "method_break": false
@@ -889,7 +925,7 @@
   ],
   "hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109": [
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 4,
     "from": "push",
     "method_break": false
@@ -897,7 +933,7 @@
   ],
   "hyperliquid:0xdfc24b077bc1425ad1dea75bcb6f8158e10df303": [
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 9,
     "from": "push",
     "method_break": false
@@ -905,7 +941,7 @@
   ],
   "hyperliquid:0x574bafce69d9411f662a433896e74e4f153096fa": [
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 9,
     "from": "push",
     "method_break": false
@@ -913,7 +949,7 @@
   ],
   "hyperliquid:0x8dafbe89302656a7df43c470e9ebcb4c540835c0": [
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 9,
     "from": "push",
     "method_break": false
@@ -921,7 +957,7 @@
   ],
   "hyperliquid:0xa822a9ceb6d6cb5b565bd10098abcfa9cf18d748": [
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 9,
     "from": "push",
     "method_break": false
@@ -929,7 +965,7 @@
   ],
   "hyperliquid:0x2df1c51e09aecf9cacb7bc98cb1742757f163df7": [
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 48,
     "from": "push",
     "method_break": false
@@ -937,7 +973,7 @@
   ],
   "hyperliquid:0x72c98246a98bfe64022a3190e7710e157497170c": [
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 61,
     "from": "push",
     "method_break": false
@@ -951,19 +987,19 @@
     "method_break": false
    },
    {
-    "t": "2026-12-05T23:05:23Z",
+    "t": "2026-12-14T21:03:44Z",
     "composite": 47,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xb595576050a45dcdeeb0479747f6b283eaaca756e6cd7e70a176a194021bed65",
-     "to": "0x77dbff9bd0f8ce1667eea881c957c50cb10c1ab0c327b3c01dafdceab072d2e5"
+     "from": "0x77dbff9bd0f8ce1667eea881c957c50cb10c1ab0c327b3c01dafdceab072d2e5",
+     "to": "0xb8401adc8c642cb62371ebc1ad95654fbeda7ad4d1e75eaf8e7809c732c60a4c"
     }
    }
   ],
   "monad:0xd691b0afed67f96cec28ab6308cbe5b2c103b7e9": [
    {
-    "t": "2026-12-01T21:17:28Z",
+    "t": "2026-12-14T21:13:53Z",
     "composite": 37,
     "from": "push",
     "method_break": false
@@ -971,7 +1007,7 @@
   ],
   "monad:0x188d586ddcf52439676ca21a244753fa19f9ea8e": [
    {
-    "t": "2026-12-01T21:17:28Z",
+    "t": "2026-12-14T21:13:53Z",
     "composite": 80,
     "from": "push",
     "method_break": false
@@ -979,7 +1015,7 @@
   ],
   "monad:0x36878c6fca7e0e8a88f90dc410cfbbca5b695c95": [
    {
-    "t": "2026-12-01T21:17:28Z",
+    "t": "2026-12-14T21:13:53Z",
     "composite": 60,
     "from": "push",
     "method_break": false
@@ -987,7 +1023,7 @@
   ],
   "monad:0xd651346d7c789536ebf06dc72ae3c8502cd695cc": [
    {
-    "t": "2026-12-01T21:17:28Z",
+    "t": "2026-12-14T21:13:53Z",
     "composite": 43,
     "from": "push",
     "method_break": false
@@ -995,15 +1031,21 @@
   ],
   "monad:0x32841a8511d5c2c5b253f45668780b99139e476d": [
    {
-    "t": "2026-12-01T21:17:28Z",
+    "t": "2026-12-15T01:00:48Z",
     "composite": 67,
-    "from": "push",
+    "from": "first",
+    "method_break": false
+   },
+   {
+    "t": "2026-12-15T01:00:48Z",
+    "composite": 66,
+    "from": "watch",
     "method_break": false
    }
   ],
   "monad:0x8271e06e5887fe5ba05234f5315c19f3ec90e8ad": [
    {
-    "t": "2026-12-01T21:17:28Z",
+    "t": "2026-12-14T21:13:53Z",
     "composite": 4,
     "from": "push",
     "method_break": false
@@ -1011,7 +1053,7 @@
   ],
   "monad:0xad663ac84052b52be4ed1b27ba416505e84a00bf": [
    {
-    "t": "2026-12-01T21:17:28Z",
+    "t": "2026-12-14T21:13:53Z",
     "composite": 44,
     "from": "push",
     "method_break": false
@@ -1019,7 +1061,7 @@
   ],
   "monad:0x34793fb9935f7bb5e5ae920fb963f39063e7a615": [
    {
-    "t": "2026-12-01T21:17:28Z",
+    "t": "2026-12-14T21:13:53Z",
     "composite": 49,
     "from": "push",
     "method_break": false
@@ -1036,6 +1078,16 @@
     "t": "2026-12-02T01:00:43Z",
     "composite": 63,
     "from": "watch",
+    "method_break": true,
+    "method_change": {
+     "from": "0x0ecf34c47dbe50b94fd1882dd54ae9adf4c44f8a47b142a1e0cbac17e59c0fbd",
+     "to": "0xc42785b3142485e6564b93cb53686465da52c993a4057aca75123abc975db867"
+    }
+   },
+   {
+    "t": "2026-12-14T21:13:53Z",
+    "composite": 63,
+    "from": "push",
     "method_break": true,
     "method_change": {
      "from": "0x0ecf34c47dbe50b94fd1882dd54ae9adf4c44f8a47b142a1e0cbac17e59c0fbd",
@@ -1061,19 +1113,19 @@
     }
    },
    {
-    "t": "2026-12-05T22:09:52Z",
+    "t": "2026-12-14T21:24:20Z",
     "composite": 41,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0x3aa3cbf80cdcf7d08aaa4e4a4441cfe56dea15f1a7ea336e20662dc4f262d4ac",
-     "to": "0xf27a659843a050505470fa84a74a26259ba3121376374849f6ce8f0c256d4674"
+     "from": "0xf27a659843a050505470fa84a74a26259ba3121376374849f6ce8f0c256d4674",
+     "to": "0xd2e98bc2588d3e49eb3c16c617bb5c1a403af32b24e02a1a0675367768e05712"
     }
    }
   ],
   "plasma:0x061d8e131f26512348ee5fa42e2df1ba9d6505e9": [
    {
-    "t": "2026-12-05T22:09:52Z",
+    "t": "2026-12-14T21:24:20Z",
     "composite": 71,
     "from": "push",
     "method_break": false
@@ -1081,7 +1133,7 @@
   ],
   "plasma:0x888888888889758f76e7103c6cbf23abbf58f946": [
    {
-    "t": "2026-12-05T22:09:52Z",
+    "t": "2026-12-14T21:24:20Z",
     "composite": 43,
     "from": "push",
     "method_break": false
@@ -1089,7 +1141,7 @@
   ],
   "plasma:0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34": [
    {
-    "t": "2026-12-05T22:09:52Z",
+    "t": "2026-12-14T21:24:20Z",
     "composite": 57,
     "from": "push",
     "method_break": false
@@ -1106,6 +1158,16 @@
     "t": "2026-12-06T01:00:49Z",
     "composite": 71,
     "from": "watch",
+    "method_break": true,
+    "method_change": {
+     "from": "0xf27a659843a050505470fa84a74a26259ba3121376374849f6ce8f0c256d4674",
+     "to": "0xd2e98bc2588d3e49eb3c16c617bb5c1a403af32b24e02a1a0675367768e05712"
+    }
+   },
+   {
+    "t": "2026-12-14T21:24:20Z",
+    "composite": 71,
+    "from": "push",
     "method_break": true,
     "method_change": {
      "from": "0xf27a659843a050505470fa84a74a26259ba3121376374849f6ce8f0c256d4674",
@@ -1129,11 +1191,21 @@
      "from": "0xf27a659843a050505470fa84a74a26259ba3121376374849f6ce8f0c256d4674",
      "to": "0xd2e98bc2588d3e49eb3c16c617bb5c1a403af32b24e02a1a0675367768e05712"
     }
+   },
+   {
+    "t": "2026-12-14T21:24:20Z",
+    "composite": 66,
+    "from": "push",
+    "method_break": true,
+    "method_change": {
+     "from": "0xf27a659843a050505470fa84a74a26259ba3121376374849f6ce8f0c256d4674",
+     "to": "0xd2e98bc2588d3e49eb3c16c617bb5c1a403af32b24e02a1a0675367768e05712"
+    }
    }
   ],
   "plasma:0x52aa899454998be5b000ad077a46bbe360f4e497": [
    {
-    "t": "2026-12-05T22:09:52Z",
+    "t": "2026-12-14T21:24:20Z",
     "composite": 59,
     "from": "push",
     "method_break": false
@@ -1141,7 +1213,7 @@
   ],
   "plasma:0xa9c251f8304b1b3fc2b9e8fcae78d94eff82ac66": [
    {
-    "t": "2026-12-05T22:09:52Z",
+    "t": "2026-12-14T21:24:20Z",
     "composite": 30,
     "from": "push",
     "method_break": false
@@ -1149,7 +1221,7 @@
   ],
   "plasma:0x6695c0f8706c5ace3bdf8995073179cca47926dc": [
    {
-    "t": "2026-12-05T22:09:52Z",
+    "t": "2026-12-14T21:24:20Z",
     "composite": 43,
     "from": "push",
     "method_break": false
@@ -1173,19 +1245,19 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
-    "composite": 44,
-    "from": "push",
+    "t": "2026-12-15T01:00:48Z",
+    "composite": 43,
+    "from": "watch",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
   "robinhood:0x1f7d7550b1b028f7571e69a784071f0205fd2efa": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 85,
     "from": "push",
     "method_break": false
@@ -1193,7 +1265,7 @@
   ],
   "robinhood:0x8366a39cc670b4001a1121b8f6a443a643e40951": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 85,
     "from": "push",
     "method_break": false
@@ -1201,7 +1273,7 @@
   ],
   "robinhood:0x94bab9693ba2f6358507effcbd372b0660afff9d": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 54,
     "from": "push",
     "method_break": false
@@ -1209,7 +1281,7 @@
   ],
   "robinhood:0x000000007a1c8e570011eedf86a2a35593013cba": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 85,
     "from": "push",
     "method_break": false
@@ -1233,13 +1305,13 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 29,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
@@ -1261,19 +1333,19 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 43,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
   "robinhood:0x8271e06e5887fe5ba05234f5315c19f3ec90e8ad": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 1,
     "from": "push",
     "method_break": false
@@ -1281,7 +1353,7 @@
   ],
   "robinhood:0x00000000000014aa86c5d3c41765bb24e11bd701": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 100,
     "from": "push",
     "method_break": false
@@ -1289,7 +1361,7 @@
   ],
   "robinhood:0x8bceaa40b9acdfaedf85adf4ff01f5ad6517937f": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 85,
     "from": "push",
     "method_break": false
@@ -1313,13 +1385,13 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 37,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
@@ -1341,13 +1413,13 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 37,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
@@ -1369,19 +1441,19 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 37,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
   "robinhood:0x322f0929c4625ed5bad873c95208d54e1c003b2d": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 1,
     "from": "push",
     "method_break": false
@@ -1389,7 +1461,7 @@
   ],
   "robinhood:0x12f190a9f9d7d37a250758b26824b97ce941bf54": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 1,
     "from": "push",
     "method_break": false
@@ -1397,7 +1469,7 @@
   ],
   "robinhood:0x894e1ec2d74ffe5aef8dc8a9e84686accb964f2a": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 1,
     "from": "push",
     "method_break": false
@@ -1405,7 +1477,7 @@
   ],
   "robinhood:0xe0444ef8bf4ed74f74fd73686e2ddf4c1c5591e8": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 1,
     "from": "push",
     "method_break": false
@@ -1413,7 +1485,7 @@
   ],
   "robinhood:0x86923f96303d656e4aa86d9d42d1e57ad2023fdc": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 1,
     "from": "push",
     "method_break": false
@@ -1437,13 +1509,13 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 25,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
@@ -1465,13 +1537,13 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 63,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
@@ -1493,19 +1565,19 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
-    "composite": 70,
-    "from": "push",
+    "t": "2026-12-15T01:00:48Z",
+    "composite": 69,
+    "from": "watch",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
   "robinhood:0x026df18fbd2a7639089d0a16293383ec687a5ca1": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 33,
     "from": "push",
     "method_break": false
@@ -1513,7 +1585,7 @@
   ],
   "robinhood:0x65dc90cd3a0bcde967c8ae6019d6790b616e78f7": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 33,
     "from": "push",
     "method_break": false
@@ -1521,7 +1593,7 @@
   ],
   "robinhood:0xe129d4cb2d454c4acfac909d1576453a9b835f61": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 33,
     "from": "push",
     "method_break": false
@@ -1529,7 +1601,7 @@
   ],
   "robinhood:0x23a19d23e89166adedbdcb432518ab01e4272d94": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 57,
     "from": "push",
     "method_break": false
@@ -1537,7 +1609,7 @@
   ],
   "robinhood:0xbd0d173eeb87d57a09521c24388a12789f33ba96": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 57,
     "from": "push",
     "method_break": false
@@ -1545,7 +1617,7 @@
   ],
   "robinhood:0x1232813bdd40aa9d53066a880de78a4be70b90fd": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 57,
     "from": "push",
     "method_break": false
@@ -1553,7 +1625,7 @@
   ],
   "robinhood:0x1a07cc4bd17e0118bdb54d70990d2158abad7a2d": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 57,
     "from": "push",
     "method_break": false
@@ -1561,7 +1633,7 @@
   ],
   "robinhood:0xdf8755334ce7a73ccf6b581c02ea649ae3e864b3": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 57,
     "from": "push",
     "method_break": false
@@ -1569,7 +1641,7 @@
   ],
   "robinhood:0xf0ce991ea4a0d2400a4ab49b20ae333f6dce3de9": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 57,
     "from": "push",
     "method_break": false
@@ -1593,13 +1665,13 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 9,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
@@ -1621,13 +1693,13 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 9,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
@@ -1649,13 +1721,13 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 9,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
@@ -1677,19 +1749,19 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 9,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
   "robinhood:0xee27d5ae494300902d90454e8630a3f1c68c9c52": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 52,
     "from": "push",
     "method_break": false
@@ -1723,13 +1795,13 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 51,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
@@ -1761,13 +1833,13 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 51,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
@@ -1799,19 +1871,19 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 51,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
   "robinhood:0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 44,
     "from": "push",
     "method_break": false
@@ -1819,7 +1891,7 @@
   ],
   "robinhood:0xe51960f1b45f1c9fb6d166e6a884f866fc70433b": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 31,
     "from": "push",
     "method_break": false
@@ -1827,7 +1899,7 @@
   ],
   "robinhood:0x292fc50e4eb66c3f6514b9e402dbc25961824d62": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 43,
     "from": "push",
     "method_break": false
@@ -1851,19 +1923,19 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 44,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
   "robinhood:0x159a113e012593d9b3cc63ad45e30f0467e13ef3": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 2,
     "from": "push",
     "method_break": false
@@ -1871,7 +1943,7 @@
   ],
   "robinhood:0x87673a619fc4f3fc08068a0bb04f60aa2d04ca62": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 50,
     "from": "push",
     "method_break": false
@@ -1879,7 +1951,7 @@
   ],
   "robinhood:0x1195c074f898b7644ba732407619c9804dfe6dce": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 1,
     "from": "push",
     "method_break": false
@@ -1887,7 +1959,7 @@
   ],
   "robinhood:0x02a84c1b3bbd7401a5f7fa98a384ebc70bb5749e": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 2,
     "from": "push",
     "method_break": false
@@ -1921,13 +1993,13 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 49,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
@@ -1949,13 +2021,13 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
-    "composite": 66,
-    "from": "push",
+    "t": "2026-12-15T01:00:48Z",
+    "composite": 64,
+    "from": "watch",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
@@ -1977,13 +2049,13 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 29,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
@@ -2015,19 +2087,19 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 34,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
   "robinhood:0x9d53d5e3bd5e8d4cbfa6db1ca238aea02e651010": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 55,
     "from": "push",
     "method_break": false
@@ -2035,7 +2107,7 @@
   ],
   "robinhood:0x7f03effbd7ceb22a3f80dd468f67ef27826acd85": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 2,
     "from": "push",
     "method_break": false
@@ -2043,7 +2115,7 @@
   ],
   "robinhood:0xf28704c691290547924e2129d407da36bda8ce0f": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 31,
     "from": "push",
     "method_break": false
@@ -2067,19 +2139,19 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 40,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
   "robinhood:0xd5c6c79692715145098a65d1eb1f2a10c524f8e8": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 2,
     "from": "push",
     "method_break": false
@@ -2087,7 +2159,7 @@
   ],
   "robinhood:0x1ac9db4a2608ba45d6127b1737949b51bb54b7f3": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 32,
     "from": "push",
     "method_break": false
@@ -2095,7 +2167,7 @@
   ],
   "robinhood:0x16494a80e08bcb9285d87b67149d7b01774d82f8": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 43,
     "from": "push",
     "method_break": false
@@ -2103,7 +2175,7 @@
   ],
   "robinhood:0xb24b143ad6bb5be9559ccc75f34a2261b7456904": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 1,
     "from": "push",
     "method_break": false
@@ -2111,7 +2183,7 @@
   ],
   "robinhood:0x128a800cbc615cc110bff16e475865c67631603a": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 31,
     "from": "push",
     "method_break": false
@@ -2119,7 +2191,7 @@
   ],
   "robinhood:0x5c98b2d892b37c9a1d3b69472bddc172a64cdc09": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 2,
     "from": "push",
     "method_break": false
@@ -2143,13 +2215,13 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 43,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
@@ -2171,19 +2243,19 @@
     }
    },
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 43,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0xe2625fb9e688dcffeb302e7cdb5f05f662f60c3d2d439f4fbbe7c3ac4d453d1e",
-     "to": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5"
+     "from": "0x6777d526789e5b8ae0d5d4bc945f4920b979ac937fa434ee6b88e655e2c9a1d5",
+     "to": "0xa0c64692cf31635ee6728bbf684b6cb7daebb8dc5263f8c00e88ff8bb336b0ef"
     }
    }
   ],
   "robinhood:0xd42174d3db28b0fa2bd25381c3521b18ae9db490": [
    {
-    "t": "2026-12-06T00:09:56Z",
+    "t": "2026-12-14T22:25:58Z",
     "composite": 2,
     "from": "push",
     "method_break": false
@@ -2191,7 +2263,7 @@
   ],
   "solana:JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4": [
    {
-    "t": "2026-12-06T00:21:10Z",
+    "t": "2026-12-14T22:37:03Z",
     "composite": 47,
     "from": "push",
     "method_break": false
@@ -2199,7 +2271,7 @@
   ],
   "solana:7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF": [
    {
-    "t": "2026-12-06T00:21:11Z",
+    "t": "2026-12-14T22:37:05Z",
     "composite": 56,
     "from": "push",
     "method_break": false
@@ -2207,7 +2279,7 @@
   ],
   "solana:7sf3tcWm58vhtkJMwuw2P3T6UBX7UE5VKxPMnXJUZ1Hn": [
    {
-    "t": "2026-12-06T00:21:17Z",
+    "t": "2026-12-14T22:37:10Z",
     "composite": 2,
     "from": "push",
     "method_break": false
@@ -2215,7 +2287,7 @@
   ],
   "solana:dRiftyHA39MWEi3m9aunc5MzRF1JYuBsbn6VPcn33UH": [
    {
-    "t": "2026-12-06T00:21:19Z",
+    "t": "2026-12-14T22:37:11Z",
     "composite": 48,
     "from": "push",
     "method_break": false
@@ -2223,7 +2295,7 @@
   ],
   "solana:CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK": [
    {
-    "t": "2026-12-06T00:21:21Z",
+    "t": "2026-12-14T22:37:14Z",
     "composite": 14,
     "from": "push",
     "method_break": false
@@ -2247,7 +2319,7 @@
     }
    },
    {
-    "t": "2026-12-06T00:21:23Z",
+    "t": "2026-12-14T22:37:16Z",
     "composite": 32,
     "from": "push",
     "method_break": true,
@@ -2271,7 +2343,7 @@
     "method_break": false
    },
    {
-    "t": "2026-12-06T00:21:24Z",
+    "t": "2026-12-14T22:37:18Z",
     "composite": 62,
     "from": "push",
     "method_break": true,
@@ -2283,7 +2355,7 @@
   ],
   "solana:H4ND9aYttUVLFmNypZqLjZ52FYiGvdEB45GmwNoKEjTj": [
    {
-    "t": "2026-12-06T00:21:26Z",
+    "t": "2026-12-14T22:37:20Z",
     "composite": 46,
     "from": "push",
     "method_break": false
@@ -2317,7 +2389,7 @@
     }
    },
    {
-    "t": "2026-12-06T00:21:28Z",
+    "t": "2026-12-14T22:37:21Z",
     "composite": 55,
     "from": "push",
     "method_break": true,
@@ -2329,7 +2401,7 @@
   ],
   "solana:ADyA8hdefvWN2dbGGWFotbzWxrAvLW83WG6QCVXvJKqw": [
    {
-    "t": "2026-12-06T00:21:31Z",
+    "t": "2026-12-14T22:37:23Z",
     "composite": 43,
     "from": "push",
     "method_break": false
@@ -2337,7 +2409,7 @@
   ],
   "solana:cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG": [
    {
-    "t": "2026-12-06T00:21:33Z",
+    "t": "2026-12-14T22:37:26Z",
     "composite": 2,
     "from": "push",
     "method_break": false
@@ -2345,7 +2417,7 @@
   ],
   "solana:2LecshUwdy9xi7meFgHtFJQNSKk4KdTrcpvaB56dP2NQ": [
    {
-    "t": "2026-12-06T00:21:35Z",
+    "t": "2026-12-14T22:37:27Z",
     "composite": 2,
     "from": "push",
     "method_break": false
@@ -2353,7 +2425,7 @@
   ],
   "solana:8szGkuLTAux9XMgZ2vtY39jVSowEcpBfFfD8hXSEqdGC": [
    {
-    "t": "2026-12-06T00:21:37Z",
+    "t": "2026-12-14T22:37:28Z",
     "composite": 45,
     "from": "push",
     "method_break": false
@@ -2361,7 +2433,7 @@
   ],
   "solana:So1endDq2YkqhipRh3WViPa8hdiSpxWy6z3Z6tMCpAo": [
    {
-    "t": "2026-12-06T00:21:40Z",
+    "t": "2026-12-14T22:37:31Z",
     "composite": 2,
     "from": "push",
     "method_break": false
@@ -2369,7 +2441,7 @@
   ],
   "solana:SPoo1Ku8WFXoNDMHPsrGSTSG1Y47rzgn41SLUNakuHy": [
    {
-    "t": "2026-12-06T00:21:42Z",
+    "t": "2026-12-14T22:37:34Z",
     "composite": 54,
     "from": "push",
     "method_break": false
@@ -2377,7 +2449,7 @@
   ],
   "solana:Jito4APyf642JPZPx3hGc6WWJ8zPKtRbRs4P815Awbb": [
    {
-    "t": "2026-12-06T00:21:44Z",
+    "t": "2026-12-14T22:37:35Z",
     "composite": 54,
     "from": "push",
     "method_break": false
@@ -2385,7 +2457,7 @@
   ],
   "solana:5ocnV1qiCgaQR8Jb8xWnVbApfaygJ8tNoZfgPwsgx9kx": [
    {
-    "t": "2026-12-06T00:21:46Z",
+    "t": "2026-12-14T22:37:37Z",
     "composite": 46,
     "from": "push",
     "method_break": false
@@ -2393,7 +2465,7 @@
   ],
   "solana:SP12tWFxD9oJsVWNavTTBZvMbA6gkAmxtVgxdqvyvhY": [
    {
-    "t": "2026-12-06T00:21:48Z",
+    "t": "2026-12-14T22:37:38Z",
     "composite": 54,
     "from": "push",
     "method_break": false
@@ -2401,7 +2473,7 @@
   ],
   "solana:USXyiSTsPEWz55pSK7sZoUL79ntoVGQbaTDT57tH6bx": [
    {
-    "t": "2026-12-06T00:21:51Z",
+    "t": "2026-12-14T22:37:41Z",
     "composite": 35,
     "from": "push",
     "method_break": false
@@ -2409,7 +2481,7 @@
   ],
   "solana:Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo": [
    {
-    "t": "2026-12-06T00:21:53Z",
+    "t": "2026-12-14T22:37:46Z",
     "composite": 51,
     "from": "push",
     "method_break": false
@@ -2417,7 +2489,7 @@
   ],
   "solana:1oopBoJG58DgkUVKkEzKgyG9dvRmpgeEm1AVjoHkF78": [
    {
-    "t": "2026-12-06T00:21:55Z",
+    "t": "2026-12-14T22:37:47Z",
     "composite": 70,
     "from": "push",
     "method_break": false
@@ -2425,7 +2497,7 @@
   ],
   "solana:HumaXepHnjaRCpjYTokxY4UtaJcmx41prQ8cxGmFC5fn": [
    {
-    "t": "2026-12-06T00:21:58Z",
+    "t": "2026-12-14T22:37:49Z",
     "composite": 66,
     "from": "push",
     "method_break": false
@@ -2445,7 +2517,7 @@
     "method_break": false
    },
    {
-    "t": "2026-12-06T00:21:59Z",
+    "t": "2026-12-14T22:37:50Z",
     "composite": 41,
     "from": "push",
     "method_break": true,
@@ -2457,7 +2529,7 @@
   ],
   "solana:ExponentnaRg3CQbW6dqQNZKXp7gtZ9DGMp1cwC4HAS7": [
    {
-    "t": "2026-12-06T00:22:02Z",
+    "t": "2026-12-14T22:37:52Z",
     "composite": 51,
     "from": "push",
     "method_break": false
@@ -2465,7 +2537,7 @@
   ],
   "solana:FLASH6Lo6h3iasJKWDs2F8TkW2UKf3s15C8PMGuVfgBn": [
    {
-    "t": "2026-12-06T00:22:03Z",
+    "t": "2026-12-14T22:37:54Z",
     "composite": 39,
     "from": "push",
     "method_break": false
@@ -2473,7 +2545,7 @@
   ],
   "solana:sSo1iU21jBrU9VaJ8PJib1MtorefUV4fzC9GURa2KNn": [
    {
-    "t": "2026-12-06T00:22:05Z",
+    "t": "2026-12-14T22:37:57Z",
     "composite": 40,
     "from": "push",
     "method_break": false
@@ -2481,7 +2553,7 @@
   ],
   "tempo:0xcccccccc00000000000000000000000000000001": [
    {
-    "t": "2026-12-05T21:36:17Z",
+    "t": "2026-12-14T20:51:58Z",
     "composite": 31,
     "from": "push",
     "method_break": false
@@ -2489,7 +2561,7 @@
   ],
   "tempo:0x20c000000000000000000000b9537d11c60e8b50": [
    {
-    "t": "2026-12-05T21:36:17Z",
+    "t": "2026-12-14T20:51:58Z",
     "composite": 55,
     "from": "push",
     "method_break": false
@@ -2497,7 +2569,7 @@
   ],
   "tempo:0x20c00000000000000000000014f22ca97301eb73": [
    {
-    "t": "2026-12-05T21:36:17Z",
+    "t": "2026-12-14T20:51:58Z",
     "composite": 43,
     "from": "push",
     "method_break": false
@@ -2505,7 +2577,7 @@
   ],
   "tempo:0x20c0000000000000000000000000000000000000": [
    {
-    "t": "2026-12-05T21:36:17Z",
+    "t": "2026-12-14T20:51:58Z",
     "composite": 9,
     "from": "push",
     "method_break": false
@@ -2513,7 +2585,7 @@
   ],
   "tempo:0x20c0000000000000000000003158081efd85bfc2": [
    {
-    "t": "2026-12-05T21:36:17Z",
+    "t": "2026-12-14T20:51:58Z",
     "composite": 9,
     "from": "push",
     "method_break": false
@@ -2521,23 +2593,35 @@
   ],
   "tempo:0x20c000000000000000000000c412ec89d0c08be5": [
    {
-    "t": "2026-12-05T21:36:17Z",
+    "t": "2026-12-15T01:00:48Z",
     "composite": 39,
-    "from": "push",
+    "from": "first",
+    "method_break": false
+   },
+   {
+    "t": "2026-12-15T01:00:48Z",
+    "composite": 40,
+    "from": "watch",
     "method_break": false
    }
   ],
   "tempo:0x20c00000000000000000000058d0b8b2cfdb358c": [
    {
-    "t": "2026-12-05T21:36:17Z",
+    "t": "2026-12-15T01:00:48Z",
     "composite": 39,
-    "from": "push",
+    "from": "first",
+    "method_break": false
+   },
+   {
+    "t": "2026-12-15T01:00:48Z",
+    "composite": 40,
+    "from": "watch",
     "method_break": false
    }
   ],
   "tempo:0x20c0000000000000000000006fd9a167923ba194": [
    {
-    "t": "2026-12-05T21:36:17Z",
+    "t": "2026-12-14T20:51:58Z",
     "composite": 9,
     "from": "push",
     "method_break": false
@@ -2545,7 +2629,7 @@
   ],
   "tempo:0x20c0000000000000000000001621e21f71cf12fb": [
    {
-    "t": "2026-12-05T21:36:17Z",
+    "t": "2026-12-14T20:51:58Z",
     "composite": 55,
     "from": "push",
     "method_break": false
@@ -2553,7 +2637,7 @@
   ],
   "tempo:0x20c0000000000000000000000520792dcccccccc": [
    {
-    "t": "2026-12-05T21:36:17Z",
+    "t": "2026-12-14T20:51:58Z",
     "composite": 43,
     "from": "push",
     "method_break": false
@@ -2561,7 +2645,7 @@
   ],
   "tempo:0x9a044ae05e5e6290dcf56afd69548565e957a626": [
    {
-    "t": "2026-12-05T21:36:17Z",
+    "t": "2026-12-14T20:51:58Z",
     "composite": 27,
     "from": "push",
     "method_break": false
@@ -2569,7 +2653,7 @@
   ],
   "tempo:0x83a1491f3e7f8daab8f787a631334b9ca7a87023": [
    {
-    "t": "2026-12-05T21:36:17Z",
+    "t": "2026-12-14T20:51:58Z",
     "composite": 9,
     "from": "push",
     "method_break": false
@@ -2577,7 +2661,7 @@
   ],
   "tempo:0xc609656ed9ef219c98c8e549bf729144f211f06e": [
    {
-    "t": "2026-12-05T21:36:17Z",
+    "t": "2026-12-14T20:51:58Z",
     "composite": 61,
     "from": "push",
     "method_break": false
@@ -2585,7 +2669,7 @@
   ],
   "tempo:0x10ee9aac980a180dd4dcfc96c746d60b0ea88f97": [
    {
-    "t": "2026-12-05T21:36:17Z",
+    "t": "2026-12-14T20:51:58Z",
     "composite": 55,
     "from": "push",
     "method_break": false
@@ -2599,13 +2683,13 @@
     "method_break": false
    },
    {
-    "t": "2026-12-05T21:36:17Z",
+    "t": "2026-12-14T20:51:58Z",
     "composite": 9,
     "from": "push",
     "method_break": true,
     "method_change": {
-     "from": "0x2e2887de421b8ceafcb04a516301e07e85220b6ef505da6eb8605b263db8ce8f",
-     "to": "0x5cbccaf3907d7079d46f67530479255c3f9f13aa59d1ef6aba9420b674ffd55b"
+     "from": "0x5cbccaf3907d7079d46f67530479255c3f9f13aa59d1ef6aba9420b674ffd55b",
+     "to": "0x9eeaa66f31d55588b002608912aaaf262135dcfcea7feb494e3ceca8f31cb893"
     }
    }
   ]

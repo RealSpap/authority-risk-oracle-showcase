@@ -1,9 +1,208 @@
 {
- "generated_utc": "2026-12-14T19:18:41Z",
+ "generated_utc": "2026-12-15T01:17:48Z",
  "compared": 203,
- "new_this_run": 0,
+ "new_this_run": 8,
  "first_seen_oracles": [],
  "moves": [
+  {
+   "run_utc": "2026-12-15T01:17:48Z",
+   "oracle": "arbitrum-sepolia",
+   "target": "0xff162c694eaa571f685030649814282ea457f169",
+   "composite": [
+    4,
+    32
+   ],
+   "methodology_changed": false,
+   "axes": [
+    {
+     "axis": "adminKeyScore",
+     "label": "admin key",
+     "from": 10,
+     "to": 50,
+     "why": "admin power moved to a larger group (10 \u2192 50)"
+    },
+    {
+     "axis": "multisigScore",
+     "label": "multisig",
+     "from": 0,
+     "to": 40,
+     "why": "more signatures are now required (0 \u2192 40)"
+    }
+   ],
+   "block": 337775724,
+   "lastUpdated": [
+    1796158935,
+    1797281971
+   ]
+  },
+  {
+   "run_utc": "2026-12-15T01:17:48Z",
+   "oracle": "monad",
+   "target": "0x32841a8511d5c2c5b253f45668780b99139e476d",
+   "composite": [
+    67,
+    66
+   ],
+   "methodology_changed": false,
+   "axes": [
+    {
+     "axis": "multisigScore",
+     "label": "multisig",
+     "from": 75,
+     "to": 70,
+     "why": "fewer signatures are now required (75 \u2192 70)"
+    }
+   ],
+   "block": 88228220,
+   "lastUpdated": [
+    1796159848,
+    1797282833
+   ]
+  },
+  {
+   "run_utc": "2026-12-15T01:17:48Z",
+   "oracle": "robinhood-chain",
+   "target": "0xbeeff033f34c046626b8d0a041844c5d1a5409dd",
+   "composite": [
+    44,
+    43
+   ],
+   "methodology_changed": false,
+   "axes": [
+    {
+     "axis": "multisigScore",
+     "label": "multisig",
+     "from": 65,
+     "to": 60,
+     "why": "fewer signatures are now required (65 \u2192 60)"
+    }
+   ],
+   "block": 165297132,
+   "lastUpdated": [
+    1796515796,
+    1797287158
+   ]
+  },
+  {
+   "run_utc": "2026-12-15T01:17:48Z",
+   "oracle": "robinhood-chain",
+   "target": "0x37788ff0c1d4e45a7fe06bc7e71e0cc00121d0a8",
+   "composite": [
+    63,
+    63
+   ],
+   "methodology_changed": false,
+   "axes": [
+    {
+     "axis": "oracleAuthorityScore",
+     "label": "price feed",
+     "from": 50,
+     "to": 52,
+     "why": "the price feed moved under more hands or a wider set (50 \u2192 52)"
+    }
+   ],
+   "block": 165297132,
+   "lastUpdated": [
+    1796515796,
+    1797287158
+   ]
+  },
+  {
+   "run_utc": "2026-12-15T01:17:48Z",
+   "oracle": "robinhood-chain",
+   "target": "0xbeeff0fb1dc19344a87b8479dab60a2e16160737",
+   "composite": [
+    70,
+    69
+   ],
+   "methodology_changed": false,
+   "axes": [
+    {
+     "axis": "multisigScore",
+     "label": "multisig",
+     "from": 65,
+     "to": 60,
+     "why": "fewer signatures are now required (65 \u2192 60)"
+    }
+   ],
+   "block": 165297132,
+   "lastUpdated": [
+    1796515796,
+    1797287158
+   ]
+  },
+  {
+   "run_utc": "2026-12-15T01:17:48Z",
+   "oracle": "robinhood-chain",
+   "target": "0xbeefff136e3684273e6aa75a1669b784b373a4fd",
+   "composite": [
+    66,
+    64
+   ],
+   "methodology_changed": false,
+   "axes": [
+    {
+     "axis": "multisigScore",
+     "label": "multisig",
+     "from": 65,
+     "to": 60,
+     "why": "fewer signatures are now required (65 \u2192 60)"
+    }
+   ],
+   "block": 165297132,
+   "lastUpdated": [
+    1796515796,
+    1797287158
+   ]
+  },
+  {
+   "run_utc": "2026-12-15T01:17:48Z",
+   "oracle": "tempo-moderato",
+   "target": "0x20c000000000000000000000c412ec89d0c08be5",
+   "composite": [
+    39,
+    40
+   ],
+   "methodology_changed": false,
+   "axes": [
+    {
+     "axis": "multisigScore",
+     "label": "multisig",
+     "from": 43,
+     "to": 45,
+     "why": "more signatures are now required (43 \u2192 45)"
+    }
+   ],
+   "block": 49029772,
+   "lastUpdated": [
+    1796506577,
+    1797281518
+   ]
+  },
+  {
+   "run_utc": "2026-12-15T01:17:48Z",
+   "oracle": "tempo-moderato",
+   "target": "0x20c00000000000000000000058d0b8b2cfdb358c",
+   "composite": [
+    39,
+    40
+   ],
+   "methodology_changed": false,
+   "axes": [
+    {
+     "axis": "multisigScore",
+     "label": "multisig",
+     "from": 43,
+     "to": 45,
+     "why": "more signatures are now required (43 \u2192 45)"
+    }
+   ],
+   "block": 49029772,
+   "lastUpdated": [
+    1796506577,
+    1797281518
+   ]
+  },
   {
    "run_utc": "2026-12-06T01:13:58Z",
    "oracle": "base-sepolia",

@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-14T19:29:27Z",
- "total": 14,
+ "generated_utc": "2026-12-15T01:32:24Z",
+ "total": 13,
  "by_priority": {
   "1": 3,
-  "2": 10,
+  "2": 9,
   "3": 1
  },
- "overdue": 2,
+ "overdue": 3,
  "overdue_days": 2.0,
- "oldest_days": 64.9,
+ "oldest_days": 65.2,
  "items": [
   {
    "priority": 1,
@@ -19,7 +19,7 @@
    "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
    "source": "safe_changes.json",
    "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 6.3,
+   "age_days": 6.5,
    "overdue": true
   },
   {
@@ -31,7 +31,7 @@
    "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
    "source": "safe_changes.json",
    "first_seen": "2026-12-08T13:27:52Z",
-   "age_days": 6.3,
+   "age_days": 6.5,
    "overdue": true
   },
   {
@@ -43,8 +43,8 @@
    "todo": "read the call before it lands",
    "source": "pending_ops.json",
    "first_seen": "2026-12-12T19:32:46Z",
-   "age_days": 2.0,
-   "overdue": false
+   "age_days": 2.2,
+   "overdue": true
   },
   {
    "priority": 2,
@@ -55,7 +55,7 @@
    "todo": "say what this guard checks and who can change it",
    "source": "second_opinion.json guard_detail",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 64.9,
+   "age_days": 65.2,
    "overdue": false
   },
   {
@@ -67,19 +67,7 @@
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 64.9,
-   "overdue": false
-  },
-  {
-   "priority": 2,
-   "kind": "second opinion disagrees",
-   "chain": "arbitrum",
-   "target": "0xff162c694eaa571f685030649814282ea457f169",
-   "text": "the score says one key does everything (10), the live read finds a timelock (1209600s) via EIP-1967 admin -> ProxyAdmin owner(); the timelock score says no delay (0), the live read finds a timelock of 336 h in the admin path via EIP-1967 admin -> ProxyAdmin owner()",
-   "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
-   "source": "second_opinion.json disagreements",
-   "first_seen": "2026-12-08T19:29:12Z",
-   "age_days": 6.0,
+   "age_days": 65.2,
    "overdue": false
   },
   {
@@ -91,7 +79,7 @@
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
    "first_seen": "2026-12-09T13:24:19Z",
-   "age_days": 5.3,
+   "age_days": 5.5,
    "overdue": false
   },
   {
@@ -103,7 +91,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-13T13:24:13Z",
-   "age_days": 1.3,
+   "age_days": 1.5,
    "overdue": false
   },
   {
@@ -115,7 +103,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-13T13:24:13Z",
-   "age_days": 1.3,
+   "age_days": 1.5,
    "overdue": false
   },
   {
@@ -127,7 +115,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-13T13:24:13Z",
-   "age_days": 1.3,
+   "age_days": 1.5,
    "overdue": false
   },
   {
@@ -139,7 +127,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-13T13:24:13Z",
-   "age_days": 1.3,
+   "age_days": 1.5,
    "overdue": false
   },
   {
@@ -151,7 +139,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-13T13:24:13Z",
-   "age_days": 1.3,
+   "age_days": 1.5,
    "overdue": false
   },
   {
@@ -163,7 +151,7 @@
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
    "first_seen": "2026-12-14T19:29:27Z",
-   "age_days": 0.0,
+   "age_days": 0.3,
    "overdue": false
   },
   {
@@ -175,7 +163,7 @@
    "todo": "compare with the published admin-key score; holders cannot be listed on this contract",
    "source": "admin_probe.json",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 64.9,
+   "age_days": 65.2,
    "overdue": false
   }
  ],

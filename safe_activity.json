@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-16T13:16:34Z",
+ "generated_utc": "2026-12-16T19:15:52Z",
  "wake_days": 14,
- "safes": 41,
- "read": 41,
+ "safes": 42,
+ "read": 42,
  "woke": [],
  "changes": [
   {
-   "delta": 1,
-   "idle_days": 4.4,
+   "delta": 2,
+   "idle_days": 0.2,
    "woke": false,
    "safe": "robinhood:0x81b8\u202641bd",
    "governs": [
@@ -15,7 +15,17 @@
     "robinhood:0x925f92f055edb79c42b5d45e64a1b74143b90ea0",
     "robinhood:0x9c3663fa9ab976e67b42939486ec4966cb41a0bb"
    ],
-   "previous_run": "2026-12-16T07:16:54Z"
+   "previous_run": "2026-12-16T13:16:34Z"
+  },
+  {
+   "delta": 1,
+   "idle_days": 5.5,
+   "woke": false,
+   "safe": "robinhood:0xfa20\u20266047",
+   "governs": [
+    "robinhood:0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865"
+   ],
+   "previous_run": "2026-12-16T13:16:34Z"
   }
  ],
  "never_executed": [],
@@ -188,6 +198,17 @@
    "safe": "ethereum-l1:0xfa77\u20266a66",
    "never_executed": false
   },
+  "hyperliquid:982ff508c289b3fd": {
+   "nonce": 76,
+   "observed_since": "2026-12-16T19:15:52Z",
+   "idle_since": "2026-12-16T19:15:52Z",
+   "governs": [
+    "hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
+    "hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec"
+   ],
+   "safe": "hyperliquid:0x18a8\u2026f8f1",
+   "never_executed": false
+  },
   "monad:31e3ad0247904d1a": {
    "nonce": 18,
    "observed_since": "2026-10-10T21:12:49Z",
@@ -355,10 +376,10 @@
    "never_executed": false
   },
   "robinhood:7a113b1bf8b8d018": {
-   "nonce": 24,
+   "nonce": 26,
    "observed_since": "2026-10-10T21:12:49Z",
-   "idle_since": "2026-12-16T13:16:34Z",
-   "last_moved": "2026-12-16T13:16:34Z",
+   "idle_since": "2026-12-16T19:15:52Z",
+   "last_moved": "2026-12-16T19:15:52Z",
    "governs": [
     "robinhood:0x4472c69d299382f8847ebce4fc6ed8e295510e3e",
     "robinhood:0x925f92f055edb79c42b5d45e64a1b74143b90ea0",
@@ -425,10 +446,10 @@
    "never_executed": false
   },
   "robinhood:d2822dd3a9cf19ee": {
-   "nonce": 73,
+   "nonce": 74,
    "observed_since": "2026-10-10T21:12:49Z",
-   "idle_since": "2026-12-11T07:12:44Z",
-   "last_moved": "2026-12-11T07:12:44Z",
+   "idle_since": "2026-12-16T19:15:52Z",
+   "last_moved": "2026-12-16T19:15:52Z",
    "governs": [
     "robinhood:0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865"
    ],

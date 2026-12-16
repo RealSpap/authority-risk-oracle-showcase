@@ -241,40 +241,10 @@
    "address": "0x4d6ce4f4498d59eed397bcbc687805a07f9b2346",
    "family": "oz",
    "status": "ok",
-   "queued_events": 9,
+   "queued_events": 6,
    "latest_queued": 1796854377,
    "pending": [],
    "recent": [
-    {
-     "block": 39789125,
-     "tx": "0xd5c4b8782e672f181758d8d53e26110370fbdcab83707ee612915931e309a5a6",
-     "id": "0xe21921440a7f0534165f3ca200e65cb71db726e2a62782458b1efc04d628145a",
-     "index": 0,
-     "target": "0x01fEF4d2B513C9F69E34b2f93Ef707FA9Ff60109",
-     "value": 0,
-     "selector": "0x0595272a",
-     "delay": 86400,
-     "signature": "updateConnectors(string[],address[])",
-     "calls": 1,
-     "still_queued": false,
-     "queued_at": 1796764801,
-     "decoded": "parameter change"
-    },
-    {
-     "block": 39789150,
-     "tx": "0x123f503fd3ad15640353c3961e75e50fbb1cf019affbf04ce93c6ef21cbcbf51",
-     "id": "0x669ddb4dfaf3b97ea2652c567de703e41e1754df401199f9a9db911c931208f3",
-     "index": 0,
-     "target": "0x4b8E388710BCeAdBa1C97C8954587BDFB17A6B2f",
-     "value": 0,
-     "selector": "0xae5b102e",
-     "delay": 86400,
-     "signature": "updateRole(address,uint256)",
-     "calls": 2,
-     "still_queued": false,
-     "queued_at": 1796764826,
-     "decoded": "authority change"
-    },
     {
      "block": 39878701,
      "tx": "0x4c4eefcde8f551476980687c13cab4a3b31aeed727ba8b2dd41a7ff1a3dae9ce",
@@ -355,7 +325,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 0,
    "window_blocks": 3000000,
-   "window_days_est": 3.5,
+   "window_days_est": 3.7,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x87673a619fc4f3fc08068a0bb04f60aa2d04ca62"
@@ -375,7 +345,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 86400,
    "window_blocks": 3000000,
-   "window_days_est": 3.5,
+   "window_days_est": 3.7,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x14b107cf534239c59571b066cb6497a321da897c"
@@ -395,7 +365,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 86400,
    "window_blocks": 3000000,
-   "window_days_est": 3.5,
+   "window_days_est": 3.8,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x5c98b2d892b37c9a1d3b69472bddc172a64cdc09"
@@ -436,9 +406,9 @@
    ]
   }
  ],
- "discovered_utc": "2026-12-15T19:11:18Z",
+ "discovered_utc": "2026-12-16T01:14:51Z",
  "discovered": 16,
- "squads_utc": "2026-12-15T19:17:48Z",
+ "squads_utc": "2026-12-16T01:22:23Z",
  "not_shown": [
   "squads"
  ]

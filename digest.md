@@ -51,7 +51,7 @@
 - cleared, queued 2026-12-09: arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x5191…Be16 updateSupportedToken(address,bool)
 - cleared, queued 2026-12-03: ethereum-l1 timelock 0x2386…1f4c, found by the independent reader (1 tracked contract) -> 0x2386DC45AdDed673317eF068992F19421B481F4c fulfillBasicOrder_efficient_6GL6yc((address,uint256,uint256,address,address,address,uint256,uint256,uint8,uint256,uint256,bytes32,uint256,bytes32,bytes32,uint256,(uint256,address)[],bytes))
 - cleared, queued 2026-12-08: plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x90A5…746E setGlobalAuth(address,bool)
-- cleared, queued 2026-12-08: plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x01fEF4d2B513C9F69E34b2f93Ef707FA9Ff60109 updateConnectors(string[],address[])
+- cleared, queued 2026-12-08: plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x01fE…0109 updateConnectors(string[],address[])
 - cleared, queued 2026-12-08: plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x4b8E388710BCeAdBa1C97C8954587BDFB17A6B2f updateRole(address,uint256)
 - cleared, queued 2026-12-09: plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x4b8E388710BCeAdBa1C97C8954587BDFB17A6B2f updateSupportedToken(address,bool)
 

@@ -1,43 +1,46 @@
-# Authority risk digest, 2026-12-16 01:36 UTC
+# Authority risk digest, 2026-12-17 01:29 UTC
 
-## Needs a person, 2026-12-16T01:35:53Z: 20 item(s) (priority 1: 6, priority 2: 12, priority 3: 2); oldest 66.2 d
+## Needs a person, 2026-12-17T01:29:21Z: 23 item(s) (priority 1: 8, priority 2: 14, priority 3: 1); oldest 67.2 d
 
-### Something happened: read before trusting the score (6)
-- **timelock queue unread** arbitrum 0x34d45e99f7D8c45ed05B5cA72D54bbD1fb3F98f0 (0.5 d): Arbitrum L2 Core Governor Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 68000 blocks. To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **timelock queue unread** arbitrum 0xbFc1FECa8B09A5c5D3EFfE7429eBE24b9c09EF58 (0.5 d): Arbitrum L2 Treasury Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 68000 blocks. To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **timelock queue unread** ethereum 0x1a9C8182C09F50c8318d769245bEA52c32BE35BC (0.5 d): Uniswap Governance Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **timelock queue unread** ethereum 0x6d903f6003cca6255D85CcA4D3B5E5146dC33925 (0.5 d): Compound Governance Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **timelock queue unread** ethereum 0xE6841D92B0C345144506576eC13ECf5103aC7f49 (0.5 d): Arbitrum L1 Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **timelock queue unread** ethereum 0xE8Dc0Fab349EA169283C48Ccfd09d797E6DB7c94 (0.5 d): Ethena Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+### Something happened: read before trusting the score (8)
+- **timelock queue unread** arbitrum 0x34d45e99f7D8c45ed05B5cA72D54bbD1fb3F98f0 (1.5 d): Arbitrum L2 Core Governor Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 68000 blocks. To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **timelock queue unread** arbitrum 0xbFc1FECa8B09A5c5D3EFfE7429eBE24b9c09EF58 (1.5 d): Arbitrum L2 Treasury Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 68000 blocks. To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **timelock queue unread** ethereum 0x1a9C8182C09F50c8318d769245bEA52c32BE35BC (1.5 d): Uniswap Governance Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **timelock queue unread** ethereum 0x6d903f6003cca6255D85CcA4D3B5E5146dC33925 (1.5 d): Compound Governance Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **timelock queue unread** ethereum 0xE6841D92B0C345144506576eC13ECf5103aC7f49 (1.5 d): Arbitrum L1 Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **timelock queue unread** ethereum 0xE8Dc0Fab349EA169283C48Ccfd09d797E6DB7c94 (1.5 d): Ethena Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **admin read changed** robinhood 0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a (0.0 d): admin read changed since the previous run: safe 0xf806…a5f7 2-of-5 [signers: 5 eoa] -> eoa 0x39c6…9d75 (via owner()). To do: confirm the new admin path and whether the score should move before the next push. (second_opinion.json changed)
+- **upgrade executed** solana JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4 (0.0 d): program redeployed since the previous run: slot 479821452 -> 482328545 (2026-12-16T19:57:08Z); the score reads who may upgrade, this is an upgrade that happened. To do: read what the new implementation does before trusting the score (the private pipeline's implementation check names selectors added and dropped); NO verified source on Sourcify for the new implementation: read the bytecode, or find a verified source on the chain's explorer. (second_opinion.json upgrades)
 
-### Decide (12)
-- **Safe guard to identify** ethereum-l1 0x2cc440b721d2cafd6d64908d6d8c4acc57f8afc3 (66.2 d): 0x74ab…8d29: contract, owned by 0xa075…c344. To do: say what this guard checks and who can change it. (second_opinion.json guard_detail)
-- **second opinion disagrees** plasma 0xa9c251f8304b1b3fc2b9e8fcae78d94eff82ac66 (66.2 d): the timelock score says no delay (0), the contract enforces its own timelock of 24 h (timelock()). To do: review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json. (second_opinion.json disagreements)
-- **second opinion disagrees** hyperliquid 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec (6.5 d): the score says one key does everything (10), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(); the multisig score says no real multisig (0), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(). To do: review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json. (second_opinion.json disagreements)
-- **timelock queue unread** base 0xcc3e7c85bb0ee4f09380e041fee95a0caedd4a02 (2.5 d): base timelock 0xcc3e…4a02, found by the independent reader (1 tracked contract): UNREAD (RetryError: HTTPSConnectionPool(host='base.rpc.sentio.xyz', port=443): Max retries exceeded with url: / (Caused . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **timelock queue unread** base 0xf93b7122450a50af3e5a76e1d546e95ac1d0f579 (2.5 d): base timelock 0xf93b…f579, found by the independent reader (1 tracked contract): UNREAD (ContractLogicError: ('execution reverted', 'no data')). To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **timelock queue unread** robinhood 0x5ff98717a18833de1a49e11b498866d6fa1c9296 (2.5 d): robinhood timelock 0x5ff9…9296, found by the independent reader (1 tracked contract): UNREAD (ContractLogicError: ('execution reverted', '0x')). To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **timelock queue unread** robinhood 0x826aeaeee9233fa8ba199518dd8621a5962b1d02 (2.5 d): robinhood timelock 0x826a…1d02, found by the independent reader (1 tracked contract): UNREAD (ContractLogicError: ('execution reverted', '0x')). To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **timelock queue unread** arbitrum 0x3fb4d38ea7ec20d91917c09591490eeda38cf88a (0.5 d): arbitrum timelock 0x3fb4…f88a, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 68000 blocks. To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **timelock queue unread** arbitrum 0x4d6ce4f4498d59eed397bcbc687805a07f9b2346 (0.5 d): arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 68000 blocks. To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **timelock queue unread** arbitrum 0x5f5e4892bab94d94dc57a3edea3c138167c4df0f (0.5 d): arbitrum timelock 0x5f5e…df0f, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 68000 blocks. To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **timelock queue unread** ethereum 0x2386dc45added673317ef068992f19421b481f4c (0.5 d): ethereum-l1 timelock 0x2386…1f4c, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **timelock queue unread** hyperliquid 0xc5ded4f7f53919c714059a17d31371ae847e23d2 (0.3 d): hyperliquid timelock 0xc5de…23d2, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32005, 'message': 'rate limited'}). To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+### Decide (14)
+- **Safe guard to identify** ethereum-l1 0x2cc440b721d2cafd6d64908d6d8c4acc57f8afc3 (67.2 d): 0x74ab…8d29: contract, owned by 0xa075…c344. To do: say what this guard checks and who can change it. (second_opinion.json guard_detail)
+- **second opinion disagrees** plasma 0xa9c251f8304b1b3fc2b9e8fcae78d94eff82ac66 (67.2 d): the timelock score says no delay (0), the contract enforces its own timelock of 24 h (timelock()). To do: review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json. (second_opinion.json disagreements)
+- **timelock queue unread** base 0xcc3e7c85bb0ee4f09380e041fee95a0caedd4a02 (3.5 d): base timelock 0xcc3e…4a02, found by the independent reader (1 tracked contract): UNREAD (RetryError: HTTPSConnectionPool(host='base.rpc.sentio.xyz', port=443): Max retries exceeded with url: / (Caused . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **timelock queue unread** base 0xf93b7122450a50af3e5a76e1d546e95ac1d0f579 (3.5 d): base timelock 0xf93b…f579, found by the independent reader (1 tracked contract): UNREAD (ContractLogicError: ('execution reverted', 'no data')). To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **timelock queue unread** robinhood 0x5ff98717a18833de1a49e11b498866d6fa1c9296 (3.5 d): robinhood timelock 0x5ff9…9296, found by the independent reader (1 tracked contract): UNREAD (ContractLogicError: ('execution reverted', '0x')). To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **timelock queue unread** robinhood 0x826aeaeee9233fa8ba199518dd8621a5962b1d02 (3.5 d): robinhood timelock 0x826a…1d02, found by the independent reader (1 tracked contract): UNREAD (ContractLogicError: ('execution reverted', '0x')). To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **timelock queue unread** arbitrum 0x3fb4d38ea7ec20d91917c09591490eeda38cf88a (1.5 d): arbitrum timelock 0x3fb4…f88a, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 68000 blocks. To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **timelock queue unread** arbitrum 0x4d6ce4f4498d59eed397bcbc687805a07f9b2346 (1.5 d): arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 68000 blocks. To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **timelock queue unread** arbitrum 0x5f5e4892bab94d94dc57a3edea3c138167c4df0f (1.5 d): arbitrum timelock 0x5f5e…df0f, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 68000 blocks. To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **timelock queue unread** ethereum 0x2386dc45added673317ef068992f19421b481f4c (1.5 d): ethereum-l1 timelock 0x2386…1f4c, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **timelock queue unread** hyperliquid 0xc5ded4f7f53919c714059a17d31371ae847e23d2 (1.2 d): hyperliquid timelock 0xc5de…23d2, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32005, 'message': 'rate limited'}). To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **second opinion disagrees** hyperliquid 0x393d0b87ed38fc779fd9611144ae649ba6082109 (0.2 d): the score says one key does everything (10), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(); the multisig score says no real multisig (0), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(). To do: review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json. (second_opinion.json disagreements)
+- **second opinion disagrees** hyperliquid 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec (0.2 d): the score says one key does everything (10), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(); the multisig score says no real multisig (0), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(). To do: review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json. (second_opinion.json disagreements)
+- **second opinion disagrees** robinhood 0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a (0.0 d): the score says admin power is not a bare key (50), the live read finds a bare EOA 0x39c6…9d75 via owner(). To do: review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json. (second_opinion.json disagreements)
 
-### Coverage to extend (2)
-- **admin role holder seen** robinhood 0xfd2fd4b046136b540a56c11c75ac679ae7d1db24 (66.2 d): 1 known contract(s) hold DEFAULT_ADMIN_ROLE; the list is not complete. To do: compare with the published admin-key score; holders cannot be listed on this contract. (admin_probe.json)
-- **admin role holder seen** hyperliquid 0x393d0b87ed38fc779fd9611144ae649ba6082109 (0.0 d): 1 known contract(s) hold DEFAULT_ADMIN_ROLE; the list is not complete. To do: compare with the published admin-key score; holders cannot be listed on this contract. (admin_probe.json)
+### Coverage to extend (1)
+- **admin role holder seen** robinhood 0xfd2fd4b046136b540a56c11c75ac679ae7d1db24 (67.2 d): 1 known contract(s) hold DEFAULT_ADMIN_ROLE; the list is not complete. To do: compare with the published admin-key score; holders cannot be listed on this contract. (admin_probe.json)
 
 ## Act now: oracles turning stale
-- **ACT NOW** Ethereum L1 (Sepolia): 39 targets, first entry turns stale in 20 h (2026-12-16 21:20 UTC); oldest update 2026-12-07 21:20 UTC
-- Base (Sepolia): 13 targets, first entry turns stale in 187 h (2026-12-23 20:31 UTC); oldest update 2026-12-14 20:31 UTC
-- Tempo (Moderato): 15 targets, first entry turns stale in 187 h (2026-12-23 20:51 UTC); oldest update 2026-12-14 20:51 UTC
-- Arbitrum (Sepolia): 13 targets, first entry turns stale in 187 h (2026-12-23 20:59 UTC); oldest update 2026-12-14 20:59 UTC
-- Hyperliquid (HyperEVM): 16 targets, first entry turns stale in 188 h (2026-12-23 21:03 UTC); oldest update 2026-12-14 21:03 UTC
-- Monad: 9 targets, first entry turns stale in 188 h (2026-12-23 21:13 UTC); oldest update 2026-12-14 21:13 UTC
-- Plasma: 9 targets, first entry turns stale in 188 h (2026-12-23 21:24 UTC); oldest update 2026-12-14 21:24 UTC
-- Robinhood Chain: 63 targets, first entry turns stale in 189 h (2026-12-23 22:25 UTC); oldest update 2026-12-14 22:25 UTC
-- Solana (Devnet): 26 targets, first entry turns stale in 189 h (2026-12-23 22:37 UTC); oldest update 2026-12-14 22:37 UTC
+- **ACT NOW** Ethereum L1 (Sepolia): 39 targets, first entry already stale since 2026-12-16 21:20 UTC; oldest update 2026-12-07 21:20 UTC
+- Base (Sepolia): 13 targets, first entry turns stale in 163 h (2026-12-23 20:31 UTC); oldest update 2026-12-14 20:31 UTC
+- Tempo (Moderato): 15 targets, first entry turns stale in 163 h (2026-12-23 20:51 UTC); oldest update 2026-12-14 20:51 UTC
+- Arbitrum (Sepolia): 13 targets, first entry turns stale in 164 h (2026-12-23 20:59 UTC); oldest update 2026-12-14 20:59 UTC
+- Hyperliquid (HyperEVM): 16 targets, first entry turns stale in 164 h (2026-12-23 21:03 UTC); oldest update 2026-12-14 21:03 UTC
+- Monad: 9 targets, first entry turns stale in 164 h (2026-12-23 21:13 UTC); oldest update 2026-12-14 21:13 UTC
+- Plasma: 9 targets, first entry turns stale in 164 h (2026-12-23 21:24 UTC); oldest update 2026-12-14 21:24 UTC
+- Robinhood Chain: 63 targets, first entry turns stale in 165 h (2026-12-23 22:25 UTC); oldest update 2026-12-14 22:25 UTC
+- Solana (Devnet): 26 targets, first entry turns stale in 165 h (2026-12-23 22:37 UTC); oldest update 2026-12-14 22:37 UTC
 
 ## Safe authority changes, last 7 days
 - none new in the ecosystems read
@@ -45,7 +48,6 @@
 
 ## Timelock queue
 - nothing pending on the 6 watched timelocks
-- cleared, queued 2026-12-09: plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x4b8E…6B2f updateSupportedToken(address,bool)
 
 ## Code behind tracked targets
 - [CHANGED] Robinhood Chain:0x94bab9693ba2f6358507effcbd372b0660afff9d
@@ -61,13 +63,21 @@
 - 16 target(s) added since that snapshot are not fingerprinted yet (informational)
 
 ## Solana Squads v4 multisigs (members, threshold, time lock)
+- [CHANGED] 2yMoQqQrtbhq3nQ3wFoQQawWS65qcqUXcwHEYha4rshW (UPGRADE_MS): member added 3jmn…Qcbe (permissions 7); member added Ghsu…Z9Ak (permissions 7); member added HD9L…Kuc8 (permissions 7); member removed 5sFJ…Pwby; member removed 6W6q…VHWz; member removed 7zc8…g6iw
+- [CHANGED] 51smH7pBDKJDgmVnVks3gMWaPQFfmQ5s4Fc223yHcjuH (EXPONENT_MS): time lock (s) 14400 -> 36000
 - [CHANGED] 5JZFPx6Qkg9PAgYMn9wHWirsiEQBfeJuE667MWeRBLPN (REWARD_SUPER_MS): member added 86mC…iMLg (permissions 6); member added CjEM…LZKY (permissions 7); member added FbcW…vHW7 (permissions 7); member removed 6Li1…ueL9; member removed BWyV…1w9C
 - [CHANGED] 5Y93cxqp8rGtjDhxGkehewfhFdxLkrCfPDWookCGeASF (JL_ADMIN_MS, ADMIN_MS): member removed 4Sqa…4Jqp; threshold 5 -> 4
 - [CHANGED] 74QKjjvoSrq2cGqFzzQNN8ox3gomYS1mBwcLsbiYaH8j (ADMIN_MS): member added 6vRh…apm9 (permissions 7); member removed 3Cxn…MEMB; member removed FwZd…YJCX
+- [CHANGED] 7FCPipJWVbPbdHymVt1gJYwKciakkJz5GahdQySemvHk (UPGRADE_MS): member added 6vRh…apm9 (permissions 7); member removed 3Cxn…MEMB; member removed FwZd…YJCX
 - [CHANGED] 7VVPGwvWh37LyhL1tVm6pGUzm3S1u6p17H6ttT9ZEFex (DELEGATE_MS): member added DAk1…KiMf (permissions 7)
+- [CHANGED] 7qipzLR9j1JcvdxE1XJEFgvoyFmgBpgw5hMdHBMPcJtM (DRIFT_MS): member added 9m11…SGRT (permissions 7); member removed 3mpT…qAfS
 - [CHANGED] 8EujzwPFNhZ5m4Kpa2XtrumNgwCbhgWwny9YWLCKA5at (ADMIN_MS): member added 9B8q…ZuhX (permissions 7); member added 9qK8…rTH2 (permissions 7); member added Ghsu…Z9Ak (permissions 7); member removed 5sFJ…Pwby; member removed 6W6q…VHWz; member removed 7zc8…g6iw
+- [CHANGED] 8Sr4rQJL2aQT3EL97mbrk1T9VMw4pCS2mxMPp2QBzHQq (LULO_MS): member added 9uyE…Jiuy (permissions 7); member added ENbm…tNmU (permissions 7); member added Ggin…bCjh (permissions 7); member added GqRN…1qYz (permissions 7); member added HKzQ…Yhz5 (permissions 7); member removed 2dMW…AYPT; member removed 2fqV…uiBD; member removed 5c9e…A2A4; member removed 6r76…So9G; member removed 9RDE…g8RZ; member removed At3T…MWTh; member removed BQZ9…JUpk; member removed DvJu…KPZk
+- [CHANGED] AEb1u8FK8EuXLcPtprCy8s4NkqBNoP5mfbuEEop2dJGf (SOLSTICE_MS): member added 5kVC…SK1G (permissions 7); member added GG2k…Ub8E (permissions 7)
+- [CHANGED] BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF (UPGRADE_MS): member added 3bt2…mXvi (permissions 2); member added 4NJC…89jj (permissions 2); member added 6M7B…99HV (permissions 2); member added CjEM…LZKY (permissions 5); member added E2T3…iUet (permissions 2); member removed 2NfC…7gXb; member removed 62E2…K8mn; member removed 6Li1…ueL9; member removed 744y…9Npk; member removed 9FtD…ZMn4; member removed F1FS…gDN9
 - [CHANGED] EFZxQRB58g7nTYw6bag8sJYXn7wUWHoKt3AcCNzHbe24 (SCOPE_ADMIN_MS, KLIQUIDITY_SCOPE_ADMIN_MS): time lock (s) 0 -> 1800
 - [CHANGED] HvYoRSJdVcj6WRWV57yLu2Vmwh1ccqJRdkCwhNsSfRu4 (ADMIN_MS): time lock (s) 0 -> 21600
+- [CHANGED] J3mJ3wz6xkVUk3T8qHnuAYNxsRH3ixHsryYNZAU2vG8P (JL_UPGRADE_MS, UPGRADE_MS): member added 5tjC…LKzv (permissions 7); member removed 8BR8…rz9H
 
 ## Signer accounts (plain EOA, EIP-7702 delegation, contract)
 - [CHANGED] base:0x8769…5838: eoa -> contract
@@ -145,6 +155,7 @@
 - team_multisig_owner_count: expected 1, read 2 (scorer docstring (same sentence))
 
 ## Not read (no conclusion drawn for these)
+- Safe changes, ethereum-l1: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks wi)
 - Safe changes, base: UNREAD (call budget exhausted)
 - Timelock queue, Uniswap Governance Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks without an access key.)
 - Timelock queue, Compound Governance Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks without an access key.)
@@ -164,4 +175,4 @@
 
 Posture drift (published score vs live scorer) is not part of this digest; the dashboard's verify-all recomputes every score live.
 
-**5 item(s) above; 16 source(s) not read.** Safe events are not covered for: tempo, monad, hyperliquid.
+**5 item(s) above; 17 source(s) not read.** Safe events are not covered for: tempo, monad, hyperliquid.

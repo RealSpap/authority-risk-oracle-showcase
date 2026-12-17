@@ -1,17 +1,4 @@
-## Second opinion, 2026-12-17T13:12:37Z
-
-### 1 upgrade(s) executed since the previous run (2026-12-17T01:10:39Z)
-
-- **0xc5f0f7b66764f6ec8c8dff7ba683102295e16409** on ethereum-l1: implementation changed since the previous run: 0xa6b2c3d2910246fb0adb02e5f6b39e29026e6d50 -> 0x7378124a4977a16ecd0fba4631ad0feb7a1926b9 (EIP-1967 implementation slot); the score reads who may upgrade, this is an upgrade that happened
-
-The code behind a tracked proxy changed: read what the new implementation does before trusting the score (the private pipeline's implementation check names the selectors added and dropped).
-
-### 2 admin change(s) since the previous run (2026-12-17T01:10:39Z)
-
-- **0x1195c074f898b7644ba732407619c9804dfe6dce** on robinhood: admin read changed since the previous run: eoa 0x6ac5…25ff -> safe 0x9eb081e49e45924d781e96fb5cb4b6f0c601fd57 4-of-6 +1 module(s) (via EIP-1967 admin -> ProxyAdmin owner())
-- **0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a** on robinhood: admin read changed since the previous run: eoa 0x39c6…9d75 -> safe 0xf8067d8ca90b8510ce8ade1eec24b7260eafa5f7 2-of-5 (via owner())
-
-The live admin of a tracked contract moved between two watch runs: the published score may be out of date before the next push. Read the case now.
+## Second opinion, 2026-12-17T19:10:51Z
 
 ### 4 disagreement(s) with the published score
 

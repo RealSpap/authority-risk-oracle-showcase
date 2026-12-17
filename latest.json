@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-17T13:00:36Z",
- "previous_run_utc": "2026-12-17T01:00:56Z",
+ "run_utc": "2026-12-17T19:00:49Z",
+ "previous_run_utc": "2026-12-17T13:00:36Z",
  "schedule": "every 6 hours (GitHub Actions, cron 17 */6 * * *)",
  "oracles": [
   {
@@ -9,16 +9,16 @@
    "kind": "evm",
    "oracle": "0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52",
    "read_ok": true,
-   "block": 166039243,
+   "block": 166115992,
    "targets": 63,
    "stale": 0,
    "retired": 0,
    "lastUpdated": 1797287158,
    "maxStaleness": 777600,
    "freshness": {
-    "watch_read_at": 1797512440,
-    "block": 166039243,
-    "block_time": 1797512436,
+    "watch_read_at": 1797534053,
+    "block": 166115992,
+    "block_time": 1797534048,
     "newest_push": 1797287158,
     "oldest_push": 1797287158
    },
@@ -46,16 +46,16 @@
    "kind": "evm",
    "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
    "read_ok": true,
-   "block": 12356207,
+   "block": 12357897,
    "targets": 39,
    "stale": 38,
    "retired": 1,
    "lastUpdated": 1796678441,
    "maxStaleness": 777600,
    "freshness": {
-    "watch_read_at": 1797512443,
-    "block": 12356207,
-    "block_time": 1797512424,
+    "watch_read_at": 1797534055,
+    "block": 12357897,
+    "block_time": 1797534048,
     "newest_push": 1796678441,
     "oldest_push": 1790180194
    },
@@ -83,16 +83,16 @@
    "kind": "evm",
    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
    "read_ok": true,
-   "block": 338445506,
+   "block": 338516302,
    "targets": 13,
    "stale": 0,
    "retired": 0,
    "lastUpdated": 1797281971,
    "maxStaleness": 777600,
    "freshness": {
-    "watch_read_at": 1797512448,
-    "block": 338445506,
-    "block_time": 1797512443,
+    "watch_read_at": 1797534056,
+    "block": 338516302,
+    "block_time": 1797534054,
     "newest_push": 1797281971,
     "oldest_push": 1797281971
    },
@@ -120,16 +120,16 @@
    "kind": "evm",
    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
    "read_ok": true,
-   "block": 72952904,
+   "block": 73060944,
    "targets": 13,
    "stale": 0,
    "retired": 0,
    "lastUpdated": 1797280267,
    "maxStaleness": 777600,
    "freshness": {
-    "watch_read_at": 1797512461,
-    "block": 72952904,
-    "block_time": 1797512449,
+    "watch_read_at": 1797534063,
+    "block": 73060944,
+    "block_time": 1797534057,
     "newest_push": 1797280267,
     "oldest_push": 1797280267
    },
@@ -157,16 +157,16 @@
    "kind": "evm",
    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
    "read_ok": true,
-   "block": 49431865,
+   "block": 49472120,
    "targets": 15,
    "stale": 0,
    "retired": 0,
    "lastUpdated": 1797281518,
    "maxStaleness": 777600,
    "freshness": {
-    "watch_read_at": 1797512465,
-    "block": 49431865,
-    "block_time": 1797512460,
+    "watch_read_at": 1797534065,
+    "block": 49472120,
+    "block_time": 1797534062,
     "newest_push": 1797281518,
     "oldest_push": 1797281518
    },
@@ -194,16 +194,16 @@
    "kind": "evm",
    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
    "read_ok": true,
-   "block": 41674606,
+   "block": 41696203,
    "targets": 9,
    "stale": 0,
    "retired": 0,
    "lastUpdated": 1797283460,
    "maxStaleness": 777600,
    "freshness": {
-    "watch_read_at": 1797512474,
-    "block": 41674606,
-    "block_time": 1797512467,
+    "watch_read_at": 1797534070,
+    "block": 41696203,
+    "block_time": 1797534066,
     "newest_push": 1797283460,
     "oldest_push": 1797283460
    },
@@ -231,21 +231,21 @@
    "kind": "evm",
    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
    "read_ok": true,
-   "block": 88942317,
+   "block": 89013895,
    "targets": 9,
    "stale": 0,
    "retired": 0,
    "lastUpdated": 1797282833,
    "maxStaleness": 777600,
    "freshness": {
-    "watch_read_at": 1797512530,
-    "block": 88942317,
-    "block_time": 1797512476,
+    "watch_read_at": 1797534116,
+    "block": 89013895,
+    "block_time": 1797534070,
     "newest_push": 1797282833,
     "oldest_push": 1797282833
    },
    "self_watch": {
-    "read": false,
+    "read": true,
     "role_events": 0,
     "code_hash": "f33b2e74ee503525",
     "roles": {
@@ -258,8 +258,8 @@
       "updater": false
      }
     },
-    "error": "getLogs: 22899 blocks left after 120 calls, read by the next run",
-    "unread_blocks": 22899
+    "error": null,
+    "unread_blocks": null
    }
   },
   {
@@ -268,21 +268,21 @@
    "kind": "evm",
    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
    "read_ok": true,
-   "block": 72495841,
+   "block": 72517681,
    "targets": 16,
    "stale": 0,
    "retired": 0,
    "lastUpdated": 1797282224,
    "maxStaleness": 777600,
    "freshness": {
-    "watch_read_at": 1797512706,
-    "block": 72495841,
-    "block_time": 1797512651,
+    "watch_read_at": 1797534238,
+    "block": 72517681,
+    "block_time": 1797534133,
     "newest_push": 1797282224,
     "oldest_push": 1797282224
    },
    "self_watch": {
-    "read": false,
+    "read": true,
     "role_events": 0,
     "code_hash": "d887acd5363e2068",
     "roles": {
@@ -295,8 +295,8 @@
       "updater": false
      }
     },
-    "error": "getLogs: 31678 blocks left after 120 calls, read by the next run",
-    "unread_blocks": 31678
+    "error": null,
+    "unread_blocks": null
    }
   },
   {
@@ -312,7 +312,7 @@
    "lastUpdated": 1797287877,
    "maxStaleness": 777600,
    "freshness": {
-    "watch_read_at": 1797512709,
+    "watch_read_at": 1797534241,
     "block": null,
     "block_time": null,
     "newest_push": 1797287877,
@@ -337,5 +337,5 @@
  "alerts": [],
  "unread": [],
  "note": "The Zcash commitments are verified by the dashboard itself. An oracle in `unread` has unknown targets, not zero.",
- "run_id": "50058535414.1"
+ "run_id": "50132773576.1"
 }

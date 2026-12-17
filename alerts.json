@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-17T01:17:48Z",
- "run_utc": "2026-12-17T01:00:56Z",
+ "evaluated_utc": "2026-12-17T13:19:19Z",
+ "run_utc": "2026-12-17T13:00:36Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -27,6 +27,40 @@
  ],
  "active": [
   {
+   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
+   "severity": "high",
+   "chain": "Ethereum L1",
+   "target": "0xc5f0f7b66764f6ec8c8dff7ba683102295e16409",
+   "title": "0xc5f0\u20266409",
+   "score": 47,
+   "delta": 0,
+   "tvl_usd": null,
+   "first_seen": "2026-12-17T13:19:19Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906",
+    "oracle_block": 12356207,
+    "oracle_read_at": 1797512443,
+    "composite": 47,
+    "previous_composite": 47,
+    "score_last_updated": 1796678441,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "EIP-1967 admin -> ProxyAdmin owner()",
+     "block_start": 26650283,
+     "block_end": 26650285,
+     "read_gap_seconds": 783,
+     "since_score_push_seconds": 834785
+    },
+    "reproduce": "cast call 0xB6F8474ccC71AF477c31c2DF663B3942ddfbf906 'getScore(address)' 0xc5f0f7b66764f6ec8c8dff7ba683102295e16409 --rpc-url https://ethereum-sepolia-rpc.publicnode.com --block 12356207",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-17T01:00:56Z",
+   "notified": true,
+   "delivered": []
+  },
+  {
    "rule": "the independent reader disagrees with the admin-key score, with money behind it",
    "severity": "medium",
    "chain": "Hyperliquid",
@@ -34,29 +68,29 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 30750124.84837546,
+   "tvl_usd": 32259078.55213365,
    "first_seen": "2026-12-16T19:17:37Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 72452163,
-    "oracle_read_at": 1797469391,
+    "oracle_block": 72495841,
+    "oracle_read_at": 1797512706,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 54099641,
-     "block_end": 54099654,
+     "block_start": 54143685,
+     "block_end": 54143694,
      "read_gap_seconds": 565,
-     "since_score_push_seconds": 187732
+     "since_score_push_seconds": 231047
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 72452163",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://hyperliquid-testnet.drpc.org --block 72495841",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-16T19:00:50Z",
+   "previous_run": "2026-12-17T01:00:56Z",
    "notified": true
   },
   {
@@ -67,30 +101,64 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 556650500.9491103,
+   "tvl_usd": 580318345.5860934,
    "first_seen": "2026-12-16T19:17:37Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 72452163,
-    "oracle_read_at": 1797469391,
+    "oracle_block": 72495841,
+    "oracle_read_at": 1797512706,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 54099641,
-     "block_end": 54099654,
-     "read_gap_seconds": 574,
-     "since_score_push_seconds": 187741
+     "block_start": 54143685,
+     "block_end": 54143694,
+     "read_gap_seconds": 571,
+     "since_score_push_seconds": 231053
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 72452163",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://hyperliquid-testnet.drpc.org --block 72495841",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-16T19:00:50Z",
+   "previous_run": "2026-12-17T01:00:56Z",
    "notified": true
+  },
+  {
+   "rule": "the live admin of this contract changed since the previous run (independent read)",
+   "severity": "high",
+   "chain": "Robinhood Chain",
+   "target": "0x1195c074f898b7644ba732407619c9804dfe6dce",
+   "title": "Snuggle",
+   "score": 1,
+   "delta": 0,
+   "tvl_usd": 4259601.685636614,
+   "first_seen": "2026-12-17T13:19:19Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52",
+    "oracle_block": 166039243,
+    "oracle_read_at": 1797512440,
+    "composite": 1,
+    "previous_composite": 1,
+    "score_last_updated": 1797287158,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "EIP-1967 admin -> ProxyAdmin owner()",
+     "block_start": 140333528,
+     "block_end": 140333878,
+     "read_gap_seconds": 948,
+     "since_score_push_seconds": 226230
+    },
+    "reproduce": "cast call 0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52 'getScore(address)' 0x1195c074f898b7644ba732407619c9804dfe6dce --rpc-url https://rpc.testnet.chain.robinhood.com/rpc --block 166039243",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-17T01:00:56Z",
+   "notified": true,
+   "delivered": []
   },
   {
    "rule": "the live admin of this contract changed since the previous run (independent read)",
@@ -100,67 +168,70 @@
    "title": "Meridian Perps",
    "score": 34,
    "delta": 0,
-   "tvl_usd": 1520597.8016751034,
+   "tvl_usd": 1480725.0308131273,
    "first_seen": "2026-12-17T01:17:48Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52",
-    "oracle_block": 165858050,
-    "oracle_read_at": 1797469260,
+    "oracle_block": 166039243,
+    "oracle_read_at": 1797512440,
     "composite": 34,
     "previous_composite": 34,
     "score_last_updated": 1797287158,
     "second_opinion": {
-     "kind": "eoa",
+     "kind": "safe",
      "path": "owner()",
-     "block_start": 139938049,
-     "block_end": 139938486,
-     "read_gap_seconds": 822,
-     "since_score_push_seconds": 182924
+     "block_start": 140333528,
+     "block_end": 140333878,
+     "read_gap_seconds": 948,
+     "since_score_push_seconds": 226230
     },
-    "reproduce": "cast call 0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52 'getScore(address)' 0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a --rpc-url https://rpc.testnet.chain.robinhood.com/rpc --block 165858050",
+    "reproduce": "cast call 0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52 'getScore(address)' 0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a --rpc-url https://rpc.testnet.chain.robinhood.com/rpc --block 166039243",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-16T19:00:50Z",
-   "notified": true,
-   "delivered": []
+   "previous_run": "2026-12-17T01:00:56Z",
+   "notified": true
   },
   {
-   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
-   "severity": "high",
-   "chain": "Solana",
-   "target": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
-   "title": "JUP6Lk\u2026TaV4",
-   "score": 47,
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Tempo",
+   "target": "0xcccccccc00000000000000000000000000000001",
+   "title": "Tempo (whole chain)",
+   "score": 31,
    "delta": 0,
-   "tvl_usd": null,
-   "first_seen": "2026-12-17T01:17:48Z",
+   "tvl_usd": 62980201.59029019,
+   "first_seen": "2026-12-17T13:19:19Z",
    "new": true,
    "evidence": [],
    "reading": {
-    "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
-    "oracle_block": null,
-    "oracle_read_at": 1797469395,
-    "composite": 47,
-    "previous_composite": 47,
-    "score_last_updated": 1797287823,
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 49431865,
+    "oracle_read_at": 1797512465,
+    "composite": 31,
+    "previous_composite": 31,
+    "score_last_updated": 1797281518,
     "second_opinion": {
-     "kind": "pda",
-     "path": "program -> ProgramData 4Ec7Zx\u2026 -> upgrade authority (a program-derived address, off the curve: a Squads vault or a protocol PDA, no key can sign for it directly)",
-     "block_start": null,
-     "block_end": null,
-     "read_gap_seconds": null,
-     "since_score_push_seconds": null
+     "kind": "safe",
+     "path": "owner()",
+     "block_start": 54293216,
+     "block_end": 54293230,
+     "read_gap_seconds": 942,
+     "since_score_push_seconds": 231889
     },
-    "reproduce": null,
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0xcccccccc00000000000000000000000000000001 --rpc-url https://rpc.moderato.tempo.xyz --block 49431865",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-16T19:00:50Z",
+   "previous_run": "2026-12-17T01:00:56Z",
+   "safe_wake": {
+    "safe": "0xdc65\u2026ca33",
+    "delta": 1,
+    "idle_days": 30.0,
+    "previous_run": "2026-12-17T01:16:01Z"
+   },
    "notified": true,
-   "delivered": [
-    "telegram"
-   ]
+   "delivered": []
   }
  ],
  "history": [
@@ -172,11 +243,11 @@
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
    "first_seen": "2026-12-16T19:17:37Z",
-   "last_seen": "2026-12-17T01:17:48Z",
-   "times": 241,
+   "last_seen": "2026-12-17T13:19:19Z",
+   "times": 242,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 30750124.84837546
+   "tvl_usd": 32259078.55213365
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
@@ -186,11 +257,73 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-12-16T19:17:37Z",
-   "last_seen": "2026-12-17T01:17:48Z",
-   "times": 220,
+   "last_seen": "2026-12-17T13:19:19Z",
+   "times": 221,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 556650500.9491103
+   "tvl_usd": 580318345.5860934
+  },
+  {
+   "key": "the live admin of this contract changed since the previous run (independent read)|robinhood:0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a",
+   "rule": "the live admin of this contract changed since the previous run (independent read)",
+   "severity": "high",
+   "chain": "Robinhood Chain",
+   "target": "0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a",
+   "title": "Meridian Perps",
+   "first_seen": "2026-12-17T01:17:48Z",
+   "last_seen": "2026-12-17T13:19:19Z",
+   "times": 3,
+   "score": 34,
+   "delta": 0,
+   "tvl_usd": 1480725.0308131273
+  },
+  {
+   "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|ethereum-l1:0xc5f0f7b66764f6ec8c8dff7ba683102295e16409",
+   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
+   "severity": "high",
+   "chain": "Ethereum L1",
+   "target": "0xc5f0f7b66764f6ec8c8dff7ba683102295e16409",
+   "title": "0xc5f0\u20266409",
+   "first_seen": "2026-12-17T13:19:19Z",
+   "last_seen": "2026-12-17T13:19:19Z",
+   "times": 1,
+   "score": 47,
+   "delta": 0,
+   "tvl_usd": null
+  },
+  {
+   "key": "the live admin of this contract changed since the previous run (independent read)|robinhood:0x1195c074f898b7644ba732407619c9804dfe6dce",
+   "rule": "the live admin of this contract changed since the previous run (independent read)",
+   "severity": "high",
+   "chain": "Robinhood Chain",
+   "target": "0x1195c074f898b7644ba732407619c9804dfe6dce",
+   "title": "Snuggle",
+   "first_seen": "2026-12-17T13:19:19Z",
+   "last_seen": "2026-12-17T13:19:19Z",
+   "times": 1,
+   "score": 1,
+   "delta": 0,
+   "tvl_usd": 4259601.685636614
+  },
+  {
+   "key": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it|tempo:0xcccccccc00000000000000000000000000000001",
+   "rule": "the Safe that governs this contract, observed idle for 14 days or more, executed a transaction (nonce moved), with money behind it",
+   "severity": "medium",
+   "chain": "Tempo",
+   "target": "0xcccccccc00000000000000000000000000000001",
+   "title": "Tempo (whole chain)",
+   "first_seen": "2026-12-17T13:19:19Z",
+   "last_seen": "2026-12-17T13:19:19Z",
+   "times": 1,
+   "score": 31,
+   "delta": 0,
+   "tvl_usd": 62980201.59029019,
+   "safe_wake": {
+    "safe": "0xdc65\u2026ca33",
+    "delta": 1,
+    "idle_days": 30.0,
+    "previous_run": "2026-12-17T01:16:01Z"
+   }
   },
   {
    "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|solana:JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
@@ -205,20 +338,6 @@
    "score": 47,
    "delta": 0,
    "tvl_usd": null
-  },
-  {
-   "key": "the live admin of this contract changed since the previous run (independent read)|robinhood:0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a",
-   "rule": "the live admin of this contract changed since the previous run (independent read)",
-   "severity": "high",
-   "chain": "Robinhood Chain",
-   "target": "0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a",
-   "title": "Meridian Perps",
-   "first_seen": "2026-12-17T01:17:48Z",
-   "last_seen": "2026-12-17T01:17:48Z",
-   "times": 2,
-   "score": 34,
-   "delta": 0,
-   "tvl_usd": 1520597.8016751034
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x1f98431c8ad98523631ae4a59f267346ea31f984",

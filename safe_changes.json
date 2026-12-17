@@ -5,30 +5,30 @@
    "ecosystem": "robinhood",
    "safes": 25,
    "events": [],
-   "control": 47,
+   "control": 46,
    "status": "ok",
-   "fromBlock": 134337083,
-   "toBlock": 139940616,
+   "fromBlock": 134733637,
+   "toBlock": 140336152,
    "days_read": 7
   },
   {
    "ecosystem": "ethereum-l1",
    "safes": 15,
    "events": [],
-   "control": null,
-   "status": "UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks wi)",
-   "fromBlock": 26596460,
-   "toBlock": 26646721,
+   "control": 19,
+   "status": "ok",
+   "fromBlock": 26600058,
+   "toBlock": 26650318,
    "days_read": 7
   },
   {
    "ecosystem": "arbitrum",
    "safes": 14,
    "events": [],
-   "control": 30,
+   "control": 32,
    "status": "ok",
-   "fromBlock": 531895829,
-   "toBlock": 534008824,
+   "fromBlock": 532056010,
+   "toBlock": 534163575,
    "days_read": 7
   },
   {
@@ -37,8 +37,8 @@
    "events": [],
    "control": null,
    "status": "UNREAD (call budget exhausted)",
-   "fromBlock": 68375882,
-   "toBlock": 71399884,
+   "fromBlock": 68592402,
+   "toBlock": 71616403,
    "days_read": 7
   },
   {
@@ -47,8 +47,8 @@
    "events": [],
    "control": 2,
    "status": "ok",
-   "fromBlock": 53085550,
-   "toBlock": 54213291,
+   "fromBlock": 53166412,
+   "toBlock": 54294102,
    "days_read": 7
   },
   {
@@ -57,8 +57,8 @@
    "events": [],
    "control": 5,
    "status": "ok",
-   "fromBlock": 39890073,
-   "toBlock": 40494873,
+   "fromBlock": 39933404,
+   "toBlock": 40538204,
    "days_read": 7
   },
   {
@@ -66,22 +66,22 @@
    "safes": 13,
    "events": [],
    "control": 0,
-   "status": "UNREAD (control returned 0 ExecutionSuccess events on the tracked Safes and none from any Safe on the window's tail: the RPC may be truncating, not the Safes being idle)",
-   "fromBlock": 131366457,
-   "toBlock": 131451322,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 26 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 131508932,
+   "toBlock": 131594770,
    "days_read": 0.3,
-   "control_witness": 0
+   "control_witness": 26
   },
   {
    "ecosystem": "hyperliquid",
    "safes": 5,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 16 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 53837020,
-   "toBlock": 54100539,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 23 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 53881097,
+   "toBlock": 54144616,
    "days_read": 3.0,
-   "control_witness": 16
+   "control_witness": 23
   }
  ]
 }

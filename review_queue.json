@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-17T01:29:21Z",
- "total": 23,
+ "generated_utc": "2026-12-17T13:34:10Z",
+ "total": 26,
  "by_priority": {
-  "1": 8,
-  "2": 14,
+  "1": 9,
+  "2": 16,
   "3": 1
  },
  "overdue": 0,
  "overdue_days": 2.0,
- "oldest_days": 67.2,
+ "oldest_days": 67.7,
  "items": [
   {
    "priority": 1,
@@ -19,7 +19,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T13:29:56Z",
-   "age_days": 1.5,
+   "age_days": 2.0,
    "overdue": false
   },
   {
@@ -31,7 +31,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T13:29:56Z",
-   "age_days": 1.5,
+   "age_days": 2.0,
    "overdue": false
   },
   {
@@ -43,7 +43,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T13:29:56Z",
-   "age_days": 1.5,
+   "age_days": 2.0,
    "overdue": false
   },
   {
@@ -55,7 +55,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T13:29:56Z",
-   "age_days": 1.5,
+   "age_days": 2.0,
    "overdue": false
   },
   {
@@ -67,7 +67,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T13:29:56Z",
-   "age_days": 1.5,
+   "age_days": 2.0,
    "overdue": false
   },
   {
@@ -79,7 +79,19 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T13:29:56Z",
-   "age_days": 1.5,
+   "age_days": 2.0,
+   "overdue": false
+  },
+  {
+   "priority": 1,
+   "kind": "admin read changed",
+   "chain": "robinhood",
+   "target": "0x1195c074f898b7644ba732407619c9804dfe6dce",
+   "text": "admin read changed since the previous run: eoa 0x6ac5\u202625ff -> safe 0x9eb081e49e45924d781e96fb5cb4b6f0c601fd57 4-of-6 +1 module(s) (via EIP-1967 admin -> ProxyAdmin owner())",
+   "todo": "confirm the new admin path and whether the score should move before the next push",
+   "source": "second_opinion.json changed",
+   "first_seen": "2026-12-17T13:34:10Z",
+   "age_days": 0.0,
    "overdue": false
   },
   {
@@ -87,22 +99,22 @@
    "kind": "admin read changed",
    "chain": "robinhood",
    "target": "0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a",
-   "text": "admin read changed since the previous run: safe 0xf8067d8ca90b8510ce8ade1eec24b7260eafa5f7 2-of-5 [signers: 5 eoa] -> eoa 0x39c6\u20269d75 (via owner())",
+   "text": "admin read changed since the previous run: eoa 0x39c6\u20269d75 -> safe 0xf8067d8ca90b8510ce8ade1eec24b7260eafa5f7 2-of-5 (via owner())",
    "todo": "confirm the new admin path and whether the score should move before the next push",
    "source": "second_opinion.json changed",
-   "first_seen": "2026-12-17T01:29:21Z",
+   "first_seen": "2026-12-17T13:34:10Z",
    "age_days": 0.0,
    "overdue": false
   },
   {
    "priority": 1,
    "kind": "upgrade executed",
-   "chain": "solana",
-   "target": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
-   "text": "program redeployed since the previous run: slot 479821452 -> 482328545 (2026-12-16T19:57:08Z); the score reads who may upgrade, this is an upgrade that happened",
-   "todo": "read what the new implementation does before trusting the score (the private pipeline's implementation check names selectors added and dropped); NO verified source on Sourcify for the new implementation: read the bytecode, or find a verified source on the chain's explorer",
+   "chain": "ethereum-l1",
+   "target": "0xc5f0f7b66764f6ec8c8dff7ba683102295e16409",
+   "text": "implementation changed since the previous run: 0xa6b2c3d2910246fb0adb02e5f6b39e29026e6d50 -> 0x7378124a4977a16ecd0fba4631ad0feb7a1926b9 (EIP-1967 implementation slot); the score reads who may upgrade, this is an upgrade that happened",
+   "todo": "read what the new implementation does before trusting the score (the private pipeline's implementation check names selectors added and dropped); its source is verified on Sourcify (StablecoinV3)",
    "source": "second_opinion.json upgrades",
-   "first_seen": "2026-12-17T01:29:21Z",
+   "first_seen": "2026-12-17T13:34:10Z",
    "age_days": 0.0,
    "overdue": false
   },
@@ -115,7 +127,7 @@
    "todo": "say what this guard checks and who can change it",
    "source": "second_opinion.json guard_detail",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 67.2,
+   "age_days": 67.7,
    "overdue": false
   },
   {
@@ -127,7 +139,7 @@
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 67.2,
+   "age_days": 67.7,
    "overdue": false
   },
   {
@@ -139,7 +151,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-13T13:24:13Z",
-   "age_days": 3.5,
+   "age_days": 4.0,
    "overdue": false
   },
   {
@@ -151,7 +163,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-13T13:24:13Z",
-   "age_days": 3.5,
+   "age_days": 4.0,
    "overdue": false
   },
   {
@@ -163,7 +175,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-13T13:24:13Z",
-   "age_days": 3.5,
+   "age_days": 4.0,
    "overdue": false
   },
   {
@@ -175,7 +187,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-13T13:24:13Z",
-   "age_days": 3.5,
+   "age_days": 4.0,
    "overdue": false
   },
   {
@@ -187,7 +199,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T13:29:56Z",
-   "age_days": 1.5,
+   "age_days": 2.0,
    "overdue": false
   },
   {
@@ -199,7 +211,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T13:29:56Z",
-   "age_days": 1.5,
+   "age_days": 2.0,
    "overdue": false
   },
   {
@@ -211,7 +223,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T13:29:56Z",
-   "age_days": 1.5,
+   "age_days": 2.0,
    "overdue": false
   },
   {
@@ -223,7 +235,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T13:29:56Z",
-   "age_days": 1.5,
+   "age_days": 2.0,
    "overdue": false
   },
   {
@@ -235,7 +247,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T19:29:29Z",
-   "age_days": 1.2,
+   "age_days": 1.8,
    "overdue": false
   },
   {
@@ -247,7 +259,7 @@
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
    "first_seen": "2026-12-16T19:30:33Z",
-   "age_days": 0.2,
+   "age_days": 0.8,
    "overdue": false
   },
   {
@@ -259,18 +271,42 @@
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
    "first_seen": "2026-12-16T19:30:33Z",
-   "age_days": 0.2,
+   "age_days": 0.8,
+   "overdue": false
+  },
+  {
+   "priority": 2,
+   "kind": "Safe module to identify",
+   "chain": "robinhood",
+   "target": "0x1195c074f898b7644ba732407619c9804dfe6dce",
+   "text": "0x5a258afd66bf4c7904ca4a5277cc407ce3b5afd8: zodiac-module, owned by the Safe itself",
+   "todo": "say what this module does and who controls it; a module executes without the t-of-n",
+   "source": "second_opinion.json modules_detail",
+   "first_seen": "2026-12-17T13:34:10Z",
+   "age_days": 0.0,
+   "overdue": false
+  },
+  {
+   "priority": 2,
+   "kind": "admin Safe woke up",
+   "chain": "tempo",
+   "target": "0xcccccccc00000000000000000000000000000001",
+   "text": "tempo:0xdc65\u2026ca33 executed after a long idle stretch",
+   "todo": "find what it executed; an upgrade or a parameter change often follows",
+   "source": "safe_activity.json",
+   "first_seen": "2026-12-17T13:34:10Z",
+   "age_days": 0.0,
    "overdue": false
   },
   {
    "priority": 2,
    "kind": "second opinion disagrees",
    "chain": "robinhood",
-   "target": "0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a",
-   "text": "the score says admin power is not a bare key (50), the live read finds a bare EOA 0x39c6\u20269d75 via owner()",
+   "target": "0x1195c074f898b7644ba732407619c9804dfe6dce",
+   "text": "the score says one key does everything (2), the live read finds a Safe 4-of-6 via EIP-1967 admin -> ProxyAdmin owner(); the multisig score says no real multisig (0), the live read finds a Safe 4-of-6 via EIP-1967 admin -> ProxyAdmin owner()",
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
-   "first_seen": "2026-12-17T01:29:21Z",
+   "first_seen": "2026-12-17T13:34:10Z",
    "age_days": 0.0,
    "overdue": false
   },
@@ -283,7 +319,7 @@
    "todo": "compare with the published admin-key score; holders cannot be listed on this contract",
    "source": "admin_probe.json",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 67.2,
+   "age_days": 67.7,
    "overdue": false
   }
  ],

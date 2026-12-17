@@ -241,26 +241,10 @@
    "address": "0x4d6ce4f4498d59eed397bcbc687805a07f9b2346",
    "family": "oz",
    "status": "ok",
-   "queued_events": 6,
-   "latest_queued": 1796854377,
+   "queued_events": 0,
+   "latest_queued": null,
    "pending": [],
-   "recent": [
-    {
-     "block": 39878701,
-     "tx": "0x4c4eefcde8f551476980687c13cab4a3b31aeed727ba8b2dd41a7ff1a3dae9ce",
-     "id": "0xf4aa998ea72d7d2e64e09c6756897b9ff58a1ced051264dcebea9e17a7ff5873",
-     "index": 0,
-     "target": "0x4b8E388710BCeAdBa1C97C8954587BDFB17A6B2f",
-     "value": 0,
-     "selector": "0xe71ef4fe",
-     "delay": 86400,
-     "signature": "updateSupportedToken(address,bool)",
-     "calls": 6,
-     "still_queued": false,
-     "queued_at": 1796854377,
-     "decoded": "parameter change"
-    }
-   ],
+   "recent": [],
    "discovered": true,
    "log_rpc": "https://rpc.plasma.to",
    "delay": 86400,
@@ -325,7 +309,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 0,
    "window_blocks": 3000000,
-   "window_days_est": 3.6,
+   "window_days_est": 3.7,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x87673a619fc4f3fc08068a0bb04f60aa2d04ca62"
@@ -345,7 +329,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 86400,
    "window_blocks": 3000000,
-   "window_days_est": 3.6,
+   "window_days_est": 3.7,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x14b107cf534239c59571b066cb6497a321da897c"
@@ -365,7 +349,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 86400,
    "window_blocks": 3000000,
-   "window_days_est": 3.5,
+   "window_days_est": 3.7,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x5c98b2d892b37c9a1d3b69472bddc172a64cdc09"
@@ -406,9 +390,9 @@
    ]
   }
  ],
- "discovered_utc": "2026-12-16T19:10:46Z",
+ "discovered_utc": "2026-12-17T01:10:39Z",
  "discovered": 16,
- "squads_utc": "2026-12-16T19:17:21Z",
+ "squads_utc": "2026-12-17T01:17:28Z",
  "not_shown": [
   "squads"
  ]

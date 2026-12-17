@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T19:30:32Z",
+ "generated_utc": "2026-12-17T01:29:21Z",
  "chains": {
   "arbitrum": {
    "oracle": "Arbitrum (Sepolia)",
@@ -81,8 +81,8 @@
    "safe_events": {
     "safes": 15,
     "days": 7,
-    "status": "ok",
-    "why": null
+    "status": "unread",
+    "why": "UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks wi)"
    },
    "tvl_matched": 19,
    "held_read": 6,
@@ -94,6 +94,7 @@
     "6 contract(s) where no admin slot, owner() or admin() answers: the independent reader cannot classify their admin",
     "paused() or isPaused() answered by 8 of 39 contracts: a pause on the other 31 is not seen, and 'nothing paused' says nothing about them",
     "no pauser, guardian or curator getter answers on 31 of 39 contracts: a change of those hands is not seen there",
+    "Safe events not read this run (UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks wi))",
     "no money figure for 14 of 39 contracts (no DefiLlama protocol, no totalAssets() answered): money at risk not computed for them"
    ]
   },
@@ -101,8 +102,8 @@
    "oracle": "Hyperliquid (HyperEVM)",
    "targets": 16,
    "independent_read": {
-    "readable": 4,
-    "unreadable": 2,
+    "readable": 3,
+    "unreadable": 3,
     "native": 10
    },
    "proxies_fingerprinted": 5,
@@ -123,7 +124,7 @@
    "admin_safes_nonce_read": 1,
    "admin_role_probed": 0,
    "blind_spots": [
-    "2 contract(s) where no admin slot, owner() or admin() answers: the independent reader cannot classify their admin",
+    "3 contract(s) where no admin slot, owner() or admin() answers: the independent reader cannot classify their admin",
     "paused() or isPaused() answered by 0 of 16 contracts: a pause on the other 16 is not seen, and 'nothing paused' says nothing about them",
     "no pauser, guardian or curator getter answers on 16 of 16 contracts: a change of those hands is not seen there",
     "10 native identifier(s) (no code at the address): outside the independent reader's reach, scored by the methodology alone",
@@ -146,8 +147,8 @@
    "safe_events": {
     "safes": 13,
     "days": 0.3,
-    "status": "ok",
-    "why": null
+    "status": "unread",
+    "why": "UNREAD (control returned 0 ExecutionSuccess events on the tracked Safes and none from any Safe on the window's tail: the RPC may be truncating, not the Safes be"
    },
    "tvl_matched": 8,
    "held_read": 0,
@@ -160,6 +161,7 @@
     "paused() or isPaused() answered by 2 of 9 contracts: a pause on the other 7 is not seen, and 'nothing paused' says nothing about them",
     "no pauser, guardian or curator getter answers on 7 of 9 contracts: a change of those hands is not seen there",
     "of the unreadable contracts, 1 are AccessControl contracts asked who holds the admin role among the holders already known: a yes proves one holder, never the full list",
+    "Safe events not read this run (UNREAD (control returned 0 ExecutionSuccess events on the tracked Safes and none from any Safe on the window's tail: the RPC may be truncating, not the Safes be)",
     "no money figure for 1 of 9 contracts (no DefiLlama protocol, no totalAssets() answered): money at risk not computed for them"
    ]
   },
@@ -203,8 +205,8 @@
     "native": 6
    },
    "proxies_fingerprinted": 20,
-   "safes": 21,
-   "safes_modules_read": 21,
+   "safes": 20,
+   "safes_modules_read": 20,
    "timelocks_in_admin_path": 7,
    "timelock_queues_watched": 5,
    "safe_events": {
@@ -217,7 +219,7 @@
    "held_read": 3,
    "pause_answered": 11,
    "roles_read": 10,
-   "admin_safes_nonce_read": 17,
+   "admin_safes_nonce_read": 16,
    "admin_role_probed": 1,
    "blind_spots": [
     "13 contract(s) where no admin slot, owner() or admin() answers: the independent reader cannot classify their admin",

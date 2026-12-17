@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-16T19:17:37Z",
+ "run_utc": "2026-12-17T01:17:48Z",
  "targets": 203,
  "moves_recorded": 71,
  "series": {
@@ -3031,14 +3031,14 @@
  },
  "calibration": {
   "window_days": 14,
-  "actions": 14,
+  "actions": 16,
   "excluded_undecoded": 0,
   "excluded_other_target": 0,
-  "under_40": 1,
+  "under_40": 2,
   "by_band": {
    "critical": 1,
-   "weak": 0,
-   "moderate": 7,
+   "weak": 1,
+   "moderate": 8,
    "decent": 5,
    "strong": 1
   },
@@ -3167,6 +3167,24 @@
     "via": null,
     "tx": null,
     "score_then": 48,
+    "band_then": "moderate"
+   },
+   {
+    "kind": "admin changed (independent read)",
+    "key": "robinhood:0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a",
+    "t": "2026-12-17T01:10:39Z",
+    "via": null,
+    "tx": null,
+    "score_then": 34,
+    "band_then": "weak"
+   },
+   {
+    "kind": "upgrade executed",
+    "key": "solana:JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+    "t": "2026-12-17T01:10:39Z",
+    "via": "slot 482328545",
+    "tx": null,
+    "score_then": 47,
     "band_then": "moderate"
    }
   ],

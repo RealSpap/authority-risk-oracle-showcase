@@ -45,7 +45,7 @@
 
 ## Timelock queue
 - nothing pending on the 6 watched timelocks
-- cleared, queued 2026-12-09: plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x4b8E388710BCeAdBa1C97C8954587BDFB17A6B2f updateSupportedToken(address,bool)
+- cleared, queued 2026-12-09: plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract) -> 0x4b8E…6B2f updateSupportedToken(address,bool)
 
 ## Code behind tracked targets
 - [CHANGED] Robinhood Chain:0x94bab9693ba2f6358507effcbd372b0660afff9d

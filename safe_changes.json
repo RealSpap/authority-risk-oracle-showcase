@@ -5,30 +5,30 @@
    "ecosystem": "robinhood",
    "safes": 25,
    "events": [],
-   "control": 48,
+   "control": 47,
    "status": "ok",
-   "fromBlock": 134129755,
-   "toBlock": 139734526,
+   "fromBlock": 134337083,
+   "toBlock": 139940616,
    "days_read": 7
   },
   {
    "ecosystem": "ethereum-l1",
    "safes": 15,
    "events": [],
-   "control": 22,
-   "status": "ok",
-   "fromBlock": 26594667,
-   "toBlock": 26644930,
+   "control": null,
+   "status": "UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks wi)",
+   "fromBlock": 26596460,
+   "toBlock": 26646721,
    "days_read": 7
   },
   {
    "ecosystem": "arbitrum",
    "safes": 14,
    "events": [],
-   "control": 32,
+   "control": 30,
    "status": "ok",
-   "fromBlock": 531816635,
-   "toBlock": 533932073,
+   "fromBlock": 531895829,
+   "toBlock": 534008824,
    "days_read": 7
   },
   {
@@ -37,8 +37,8 @@
    "events": [],
    "control": null,
    "status": "UNREAD (call budget exhausted)",
-   "fromBlock": 68267907,
-   "toBlock": 71291910,
+   "fromBlock": 68375882,
+   "toBlock": 71399884,
    "days_read": 7
   },
   {
@@ -47,18 +47,18 @@
    "events": [],
    "control": 2,
    "status": "ok",
-   "fromBlock": 53045287,
-   "toBlock": 54173052,
+   "fromBlock": 53085550,
+   "toBlock": 54213291,
    "days_read": 7
   },
   {
    "ecosystem": "plasma",
    "safes": 11,
    "events": [],
-   "control": 7,
+   "control": 5,
    "status": "ok",
-   "fromBlock": 39868497,
-   "toBlock": 40473293,
+   "fromBlock": 39890073,
+   "toBlock": 40494873,
    "days_read": 7
   },
   {
@@ -66,22 +66,22 @@
    "safes": 13,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 2 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 131295262,
-   "toBlock": 131380375,
+   "status": "UNREAD (control returned 0 ExecutionSuccess events on the tracked Safes and none from any Safe on the window's tail: the RPC may be truncating, not the Safes being idle)",
+   "fromBlock": 131366457,
+   "toBlock": 131451322,
    "days_read": 0.3,
-   "control_witness": 2
+   "control_witness": 0
   },
   {
    "ecosystem": "hyperliquid",
    "safes": 5,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 22 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 53815114,
-   "toBlock": 54078634,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 16 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 53837020,
+   "toBlock": 54100539,
    "days_read": 3.0,
-   "control_witness": 22
+   "control_witness": 16
   }
  ]
 }

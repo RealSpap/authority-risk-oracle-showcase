@@ -5,10 +5,10 @@
    "ecosystem": "robinhood",
    "safes": 25,
    "events": [],
-   "control": 42,
+   "control": 43,
    "status": "ok",
-   "fromBlock": 135537635,
-   "toBlock": 141136950,
+   "fromBlock": 135759860,
+   "toBlock": 141358577,
    "days_read": 7
   },
   {
@@ -113,22 +113,55 @@
       "redstone_feed_admin"
      ],
      "timestamp": 1797596819
+    },
+    {
+     "name": "RemovedOwner",
+     "value": "0xC50B\u20266880",
+     "block": 26657770,
+     "tx": "a085bbfe5d80d8bcb396b74b6cc9dd93fa451524f273f3ebae1466757277294e",
+     "safe": "0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89",
+     "groups": [
+      "midas_default_admin"
+     ],
+     "timestamp": 1797603371
+    },
+    {
+     "name": "AddedOwner",
+     "value": "0x6799\u2026a17B",
+     "block": 26657770,
+     "tx": "a085bbfe5d80d8bcb396b74b6cc9dd93fa451524f273f3ebae1466757277294e",
+     "safe": "0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89",
+     "groups": [
+      "midas_default_admin"
+     ],
+     "timestamp": 1797603371
+    },
+    {
+     "name": "ChangedThreshold",
+     "value": 2,
+     "block": 26657770,
+     "tx": "a085bbfe5d80d8bcb396b74b6cc9dd93fa451524f273f3ebae1466757277294e",
+     "safe": "0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89",
+     "groups": [
+      "midas_default_admin"
+     ],
+     "timestamp": 1797603371
     }
    ],
-   "control": 36,
+   "control": 37,
    "status": "ok",
-   "fromBlock": 26607120,
-   "toBlock": 26657383,
+   "fromBlock": 26609010,
+   "toBlock": 26659269,
    "days_read": 7
   },
   {
    "ecosystem": "arbitrum",
    "safes": 14,
    "events": [],
-   "control": 30,
+   "control": 29,
    "status": "ok",
-   "fromBlock": 532360544,
-   "toBlock": 534472249,
+   "fromBlock": 532446270,
+   "toBlock": 534556051,
    "days_read": 7
   },
   {
@@ -137,8 +170,8 @@
    "events": [],
    "control": null,
    "status": "UNREAD (call budget exhausted)",
-   "fromBlock": 69017777,
-   "toBlock": 72041778,
+   "fromBlock": 69131332,
+   "toBlock": 72155334,
    "days_read": 7
   },
   {
@@ -147,8 +180,8 @@
    "events": [],
    "control": 2,
    "status": "ok",
-   "fromBlock": 53324963,
-   "toBlock": 54452610,
+   "fromBlock": 53367352,
+   "toBlock": 54495003,
    "days_read": 7
   },
   {
@@ -157,8 +190,8 @@
    "events": [],
    "control": 6,
    "status": "ok",
-   "fromBlock": 40018439,
-   "toBlock": 40622552,
+   "fromBlock": 40041170,
+   "toBlock": 40645148,
    "days_read": 7
   },
   {
@@ -166,22 +199,22 @@
    "safes": 13,
    "events": [],
    "control": 0,
-   "status": "UNREAD (control returned 0 ExecutionSuccess events on the tracked Safes and none from any Safe on the window's tail: the RPC may be truncating, not the Safes being idle)",
-   "fromBlock": 131790436,
-   "toBlock": 131876282,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 6 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 131865645,
+   "toBlock": 131951559,
    "days_read": 0.3,
-   "control_witness": 0
+   "control_witness": 6
   },
   {
    "ecosystem": "hyperliquid",
    "safes": 5,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 27 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 53967543,
-   "toBlock": 54231063,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 15 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 53990564,
+   "toBlock": 54254082,
    "days_read": 3.0,
-   "control_witness": 27
+   "control_witness": 15
   }
  ]
 }

@@ -1,10 +1,31 @@
 {
- "generated_utc": "2026-12-18T01:14:19Z",
+ "generated_utc": "2026-12-18T07:16:06Z",
  "wake_days": 14,
  "safes": 43,
  "read": 43,
  "woke": [],
- "changes": [],
+ "changes": [
+  {
+   "delta": 1,
+   "idle_days": 0.7,
+   "woke": false,
+   "safe": "ethereum-l1:0xfa77\u20266a66",
+   "governs": [
+    "ethereum-l1:0xc5f0f7b66764f6ec8c8dff7ba683102295e16409"
+   ],
+   "previous_run": "2026-12-18T01:14:19Z"
+  },
+  {
+   "delta": 2,
+   "idle_days": 0.7,
+   "woke": false,
+   "safe": "robinhood:0xf806\u2026a5f7",
+   "governs": [
+    "robinhood:0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a"
+   ],
+   "previous_run": "2026-12-18T01:14:19Z"
+  }
+ ],
  "never_executed": [],
  "stale": 0,
  "unread_chains": [],
@@ -165,10 +186,10 @@
    "never_executed": false
   },
   "ethereum-l1:701af90d53a786de": {
-   "nonce": 2236,
+   "nonce": 2237,
    "observed_since": "2026-10-11T06:47:22Z",
-   "idle_since": "2026-12-17T13:17:40Z",
-   "last_moved": "2026-12-17T13:17:40Z",
+   "idle_since": "2026-12-18T07:16:06Z",
+   "last_moved": "2026-12-18T07:16:06Z",
    "governs": [
     "ethereum-l1:0xc5f0f7b66764f6ec8c8dff7ba683102295e16409"
    ],
@@ -180,6 +201,7 @@
    "observed_since": "2026-12-16T19:15:52Z",
    "idle_since": "2026-12-16T19:15:52Z",
    "governs": [
+    "hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
     "hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec"
    ],
    "safe": "hyperliquid:0x18a8\u2026f8f1",
@@ -421,9 +443,10 @@
    "never_executed": false
   },
   "robinhood:5f6137d02f502662": {
-   "nonce": 14,
+   "nonce": 16,
    "observed_since": "2026-12-17T13:17:40Z",
-   "idle_since": "2026-12-17T13:17:40Z",
+   "idle_since": "2026-12-18T07:16:06Z",
+   "last_moved": "2026-12-18T07:16:06Z",
    "governs": [
     "robinhood:0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a"
    ],

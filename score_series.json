@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-19T13:05:12Z",
+ "run_utc": "2026-12-19T19:15:29Z",
  "targets": 203,
  "moves_recorded": 71,
  "series": {
@@ -3031,14 +3031,14 @@
  },
  "calibration": {
   "window_days": 14,
-  "actions": 16,
+  "actions": 17,
   "excluded_undecoded": 0,
   "excluded_other_target": 0,
   "under_40": 4,
   "by_band": {
    "critical": 2,
    "weak": 2,
-   "moderate": 6,
+   "moderate": 7,
    "decent": 5,
    "strong": 1
   },
@@ -3185,6 +3185,15 @@
     "via": "0x7378124a4977a16ecd0fba4631ad0feb7a1926b9",
     "tx": null,
     "score_then": 47,
+    "band_then": "moderate"
+   },
+   {
+    "kind": "timelock op queued (parameter change)",
+    "key": "plasma:0x52aa899454998be5b000ad077a46bbe360f4e497",
+    "t": "2026-12-19T17:33:08Z",
+    "via": "plasma timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
+    "tx": "0xf2e3e8be5ac1021deb456f2e03f182f90cd47b4aa83c159263df295ccfbe4cf9",
+    "score_then": 59,
     "band_then": "moderate"
    }
   ],

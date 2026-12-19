@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-19T13:04:54Z",
- "tracked_tvl_usd": 66605567079,
+ "generated_utc": "2026-12-19T19:15:16Z",
+ "tracked_tvl_usd": 66392423997,
  "contracts": 203,
  "causes": {
   "side_role_plain_key": {
@@ -8,7 +8,7 @@
    "contracts": 4,
    "with_tvl": 3,
    "out_of_scope": 0,
-   "tvl_usd": 2379518857,
+   "tvl_usd": 2392493016,
    "share_of_tracked": 0.036,
    "targets": [
     "base:0xbeef010f9cb27031ad51e3333f9af9c6b1228183",
@@ -28,8 +28,8 @@
    "contracts": 14,
    "with_tvl": 11,
    "out_of_scope": 0,
-   "tvl_usd": 4478384869,
-   "share_of_tracked": 0.067,
+   "tvl_usd": 4499974723,
+   "share_of_tracked": 0.068,
    "targets": [
     "ethereum-l1:0x55555815a5595991c3a0ff119b59aef6c8b55555",
     "ethereum-l1:0x6c3ea9036406852006290770bedfcaba0e23a0e8",
@@ -68,7 +68,7 @@
    "contracts": 58,
    "with_tvl": 40,
    "out_of_scope": 1,
-   "tvl_usd": 8030256627,
+   "tvl_usd": 8039472058,
    "share_of_tracked": 0.121,
    "targets": [
     "arbitrum:0x1a3c9b1d2f0529d97f2afc5136cc23e58f1fd35b",
@@ -196,7 +196,7 @@
    "contracts": 40,
    "with_tvl": 26,
    "out_of_scope": 0,
-   "tvl_usd": 4801370058,
+   "tvl_usd": 4779598492,
    "share_of_tracked": 0.072,
    "targets": [
     "hyperliquid:0x8888888c43cbb7e1c4132542e46831bffd866ed3",
@@ -288,7 +288,7 @@
    "contracts": 4,
    "with_tvl": 2,
    "out_of_scope": 0,
-   "tvl_usd": 56091227,
+   "tvl_usd": 56100857,
    "share_of_tracked": 0.001,
    "targets": [
     "arbitrum:0xffa10065ce1d1c42fabc46e06b84ed8ffeb4bae5",
@@ -331,7 +331,7 @@
    "contracts": 2,
    "with_tvl": 1,
    "out_of_scope": 0,
-   "tvl_usd": 4525110,
+   "tvl_usd": 4517208,
    "share_of_tracked": 0.0,
    "targets": [
     "arbitrum:0xffa10065ce1d1c42fabc46e06b84ed8ffeb4bae5",
@@ -375,27 +375,27 @@
   "pairs": {
    "side_role_plain_key + plain_key_admin": {
     "contracts": 3,
-    "tvl_usd": 2287386146
+    "tvl_usd": 2300371701
    },
    "side_role_plain_key + keys_only_multisig": {
     "contracts": 1,
-    "tvl_usd": 92132712
+    "tvl_usd": 92121315
    },
    "plain_key_admin + unverified_code": {
     "contracts": 3,
-    "tvl_usd": 52038608
+    "tvl_usd": 51376678
    },
    "keys_only_multisig + unverified_code": {
     "contracts": 20,
-    "tvl_usd": 2954893739
+    "tvl_usd": 2953100827
    },
    "keys_only_multisig + one_key_freezes": {
     "contracts": 3,
-    "tvl_usd": 56091227
+    "tvl_usd": 56100857
    },
    "keys_only_multisig + module_on_safe": {
     "contracts": 2,
-    "tvl_usd": 4525110
+    "tvl_usd": 4517208
    },
    "one_key_freezes + module_on_safe": {
     "contracts": 1,
@@ -404,7 +404,7 @@
   },
   "any_cause": {
    "contracts": 90,
-   "tvl_usd": 14303079207
+   "tvl_usd": 14314567768
   }
  },
  "what": "money at risk by cause, from the independent reads of the run (second_opinion.json, impl_sources.json, pending_ops.json) and DefiLlama (tvl.json, one figure per protocol and chain; a contract with no protocol match counts what it holds by its own account, held_assets.json); a contract can sit under several causes; read a cause as the money a single failure of that kind would expose, not as a sum across causes; written by scripts/risk_by_cause.py after every run",

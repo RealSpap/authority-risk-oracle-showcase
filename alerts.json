@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-19T07:16:37Z",
- "run_utc": "2026-12-19T07:01:01Z",
+ "evaluated_utc": "2026-12-19T13:05:12Z",
+ "run_utc": "2026-12-19T12:49:21Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -25,75 +25,7 @@
   "a pause or Safe-activity state of this contract has not been readable for 3 days or more: what is shown is the last state read, not the current one",
   "a pause or Safe-activity state of this contract with money behind it has not been readable for 3 days or more"
  ],
- "active": [
-  {
-   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
-   "severity": "medium",
-   "chain": "Hyperliquid",
-   "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
-   "title": "Kinetiq kmHYPE",
-   "score": 4,
-   "delta": 0,
-   "tvl_usd": 32177141.285139244,
-   "first_seen": "2026-12-16T19:17:37Z",
-   "new": false,
-   "evidence": [],
-   "reading": {
-    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 72649133,
-    "oracle_read_at": 1797663772,
-    "composite": 4,
-    "previous_composite": 4,
-    "score_last_updated": 1797282224,
-    "second_opinion": {
-     "kind": "safe",
-     "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 54297258,
-     "block_end": 54297267,
-     "read_gap_seconds": 553,
-     "since_score_push_seconds": 382101
-    },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 72649133",
-    "reproduce_exact": false
-   },
-   "previous_run": "2026-12-19T01:00:59Z",
-   "notified": true
-  },
-  {
-   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
-   "severity": "medium",
-   "chain": "Hyperliquid",
-   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
-   "title": "Kinetiq kHYPE",
-   "score": 4,
-   "delta": 0,
-   "tvl_usd": 578234358.034328,
-   "first_seen": "2026-12-19T07:16:37Z",
-   "new": true,
-   "evidence": [],
-   "reading": {
-    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 72649133,
-    "oracle_read_at": 1797663772,
-    "composite": 4,
-    "previous_composite": 4,
-    "score_last_updated": 1797282224,
-    "second_opinion": {
-     "kind": "safe",
-     "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 54297258,
-     "block_end": 54297267,
-     "read_gap_seconds": 553,
-     "since_score_push_seconds": 382101
-    },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 72649133",
-    "reproduce_exact": false
-   },
-   "previous_run": "2026-12-19T01:00:59Z",
-   "notified": true,
-   "delivered": []
-  }
- ],
+ "active": [],
  "history": [
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",

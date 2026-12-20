@@ -256,7 +256,7 @@
      "signature": "updateUserBorrowConfigs((address,address,uint8,uint256,uint256,uint256,uint256)[])",
      "calls": 2,
      "ready_at": 1797787988,
-     "state": "waiting",
+     "state": "ready",
      "decoded": "parameter change"
     }
    ],
@@ -341,7 +341,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 0,
    "window_blocks": 3000000,
-   "window_days_est": 4.3,
+   "window_days_est": 4.4,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x87673a619fc4f3fc08068a0bb04f60aa2d04ca62"
@@ -381,7 +381,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 86400,
    "window_blocks": 3000000,
-   "window_days_est": 4.3,
+   "window_days_est": 4.4,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x5c98b2d892b37c9a1d3b69472bddc172a64cdc09"
@@ -422,9 +422,9 @@
    ]
   }
  ],
- "discovered_utc": "2026-12-20T13:02:05Z",
+ "discovered_utc": "2026-12-20T19:10:57Z",
  "discovered": 16,
- "squads_utc": "2026-12-20T13:07:41Z",
+ "squads_utc": "2026-12-20T19:17:25Z",
  "not_shown": [
   "squads"
  ]

@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-19T19:15:29Z",
- "run_utc": "2026-12-19T19:00:55Z",
+ "evaluated_utc": "2026-12-20T01:14:15Z",
+ "run_utc": "2026-12-20T01:00:53Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,65 +34,30 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 32109857.340356816,
+   "tvl_usd": 32460516.078919962,
    "first_seen": "2026-12-19T19:15:29Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 72693056,
-    "oracle_read_at": 1797706978,
+    "oracle_block": 72715015,
+    "oracle_read_at": 1797728577,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 54341038,
-     "block_end": 54341046,
-     "read_gap_seconds": 461,
-     "since_score_push_seconds": 425215
+     "block_start": 54362944,
+     "block_end": 54362957,
+     "read_gap_seconds": 418,
+     "since_score_push_seconds": 446771
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 72693056",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 72715015",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-19T12:49:21Z",
-   "notified": true,
-   "delivered": []
-  },
-  {
-   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
-   "severity": "medium",
-   "chain": "Hyperliquid",
-   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
-   "title": "Kinetiq kHYPE",
-   "score": 4,
-   "delta": 0,
-   "tvl_usd": 576478504.7401412,
-   "first_seen": "2026-12-19T19:15:29Z",
-   "new": true,
-   "evidence": [],
-   "reading": {
-    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 72693056,
-    "oracle_read_at": 1797706978,
-    "composite": 4,
-    "previous_composite": 4,
-    "score_last_updated": 1797282224,
-    "second_opinion": {
-     "kind": "safe",
-     "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 54341038,
-     "block_end": 54341046,
-     "read_gap_seconds": 467,
-     "since_score_push_seconds": 425221
-    },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 72693056",
-    "reproduce_exact": false
-   },
-   "previous_run": "2026-12-19T12:49:21Z",
-   "notified": true,
-   "delivered": []
+   "previous_run": "2026-12-19T19:00:55Z",
+   "notified": true
   },
   {
    "rule": "a queued change against this contract executes within 48 h",
@@ -102,9 +67,9 @@
    "title": "Fluid Lending",
    "score": 59,
    "delta": 0,
-   "tvl_usd": 22585143.074599244,
+   "tvl_usd": 22486879.251652475,
    "first_seen": "2026-12-19T19:15:29Z",
-   "new": true,
+   "new": false,
    "evidence": [
     {
      "timelock": "plasma timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
@@ -121,25 +86,24 @@
    ],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 41869013,
-    "oracle_read_at": 1797706881,
+    "oracle_block": 41890607,
+    "oracle_read_at": 1797728474,
     "composite": 59,
     "previous_composite": 59,
     "score_last_updated": 1797283460,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin",
-     "block_start": 40730982,
-     "block_end": 40730993,
-     "read_gap_seconds": 619,
-     "since_score_push_seconds": 424040
+     "block_start": 40752531,
+     "block_end": 40752543,
+     "read_gap_seconds": 576,
+     "since_score_push_seconds": 445590
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 41869013",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 41890607",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-19T12:49:21Z",
-   "notified": true,
-   "delivered": []
+   "previous_run": "2026-12-19T19:00:55Z",
+   "notified": true
   }
  ],
  "history": [
@@ -151,11 +115,25 @@
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
    "first_seen": "2026-12-19T19:15:29Z",
-   "last_seen": "2026-12-19T19:15:29Z",
-   "times": 250,
+   "last_seen": "2026-12-20T01:14:15Z",
+   "times": 251,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 32109857.340356816
+   "tvl_usd": 32460516.078919962
+  },
+  {
+   "key": "a queued change against this contract executes within 48 h|plasma:0x52aa899454998be5b000ad077a46bbe360f4e497",
+   "rule": "a queued change against this contract executes within 48 h",
+   "severity": "medium",
+   "chain": "Plasma",
+   "target": "0x52aa899454998be5b000ad077a46bbe360f4e497",
+   "title": "Fluid Lending",
+   "first_seen": "2026-12-19T19:15:29Z",
+   "last_seen": "2026-12-20T01:14:15Z",
+   "times": 15,
+   "score": 59,
+   "delta": 0,
+   "tvl_usd": 22486879.251652475
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
@@ -170,20 +148,6 @@
    "score": 4,
    "delta": 0,
    "tvl_usd": 576478504.7401412
-  },
-  {
-   "key": "a queued change against this contract executes within 48 h|plasma:0x52aa899454998be5b000ad077a46bbe360f4e497",
-   "rule": "a queued change against this contract executes within 48 h",
-   "severity": "medium",
-   "chain": "Plasma",
-   "target": "0x52aa899454998be5b000ad077a46bbe360f4e497",
-   "title": "Fluid Lending",
-   "first_seen": "2026-12-19T19:15:29Z",
-   "last_seen": "2026-12-19T19:15:29Z",
-   "times": 14,
-   "score": 59,
-   "delta": 0,
-   "tvl_usd": 22585143.074599244
   },
   {
    "key": "the live admin of this contract changed since the previous run (independent read)|robinhood:0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a",

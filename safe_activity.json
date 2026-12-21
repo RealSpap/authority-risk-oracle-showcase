@@ -1,19 +1,29 @@
 {
- "generated_utc": "2026-12-21T01:14:05Z",
+ "generated_utc": "2026-12-21T13:16:23Z",
  "wake_days": 14,
- "safes": 43,
- "read": 43,
+ "safes": 42,
+ "read": 42,
  "woke": [],
  "changes": [
   {
    "delta": 2,
-   "idle_days": 0.2,
+   "idle_days": 3.0,
    "woke": false,
-   "safe": "robinhood:0x0eea\u2026dfd8",
+   "safe": "ethereum-l1:0x3b0a\u20261862",
    "governs": [
-    "robinhood:0x1ac9db4a2608ba45d6127b1737949b51bb54b7f3"
+    "ethereum-l1:0x2cc440b721d2cafd6d64908d6d8c4acc57f8afc3"
    ],
-   "previous_run": "2026-12-20T19:16:05Z"
+   "previous_run": "2026-12-21T01:14:05Z"
+  },
+  {
+   "delta": 2,
+   "idle_days": 3.2,
+   "woke": false,
+   "safe": "ethereum-l1:0xfa77\u20266a66",
+   "governs": [
+    "ethereum-l1:0xc5f0f7b66764f6ec8c8dff7ba683102295e16409"
+   ],
+   "previous_run": "2026-12-21T01:14:05Z"
   }
  ],
  "never_executed": [],
@@ -132,10 +142,10 @@
    "never_executed": false
   },
   "ethereum-l1:9f957a8d13d777f4": {
-   "nonce": 796,
+   "nonce": 798,
    "observed_since": "2026-10-10T21:12:49Z",
-   "idle_since": "2026-12-18T12:55:49Z",
-   "last_moved": "2026-12-18T12:55:49Z",
+   "idle_since": "2026-12-21T13:16:23Z",
+   "last_moved": "2026-12-21T13:16:23Z",
    "governs": [
     "ethereum-l1:0x2cc440b721d2cafd6d64908d6d8c4acc57f8afc3"
    ],
@@ -176,25 +186,14 @@
    "never_executed": false
   },
   "ethereum-l1:701af90d53a786de": {
-   "nonce": 2237,
+   "nonce": 2239,
    "observed_since": "2026-10-11T06:47:22Z",
-   "idle_since": "2026-12-18T07:16:06Z",
-   "last_moved": "2026-12-18T07:16:06Z",
+   "idle_since": "2026-12-21T13:16:23Z",
+   "last_moved": "2026-12-21T13:16:23Z",
    "governs": [
     "ethereum-l1:0xc5f0f7b66764f6ec8c8dff7ba683102295e16409"
    ],
    "safe": "ethereum-l1:0xfa77\u20266a66",
-   "never_executed": false
-  },
-  "hyperliquid:982ff508c289b3fd": {
-   "nonce": 76,
-   "observed_since": "2026-12-19T19:13:57Z",
-   "idle_since": "2026-12-19T19:13:57Z",
-   "governs": [
-    "hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
-    "hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec"
-   ],
-   "safe": "hyperliquid:0x18a8\u2026f8f1",
    "never_executed": false
   },
   "monad:31e3ad0247904d1a": {

@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-21T13:18:00Z",
- "run_utc": "2026-12-21T13:01:14Z",
+ "evaluated_utc": "2026-12-21T19:16:19Z",
+ "run_utc": "2026-12-21T19:00:54Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -27,6 +27,81 @@
  ],
  "active": [
   {
+   "rule": "the contract's own balance fell by 30% to 70% since the previous run (totalAssets(), token units, $1M or more gone)",
+   "severity": "medium",
+   "chain": "Base",
+   "target": "0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
+   "title": "0x7bfa\u2026f34a",
+   "score": 65,
+   "delta": 0,
+   "tvl_usd": 18025437.69457605,
+   "first_seen": "2026-12-21T19:16:19Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 74788994,
+    "oracle_read_at": 1797879673,
+    "composite": 65,
+    "previous_composite": 65,
+    "score_last_updated": 1797280267,
+    "second_opinion": {
+     "kind": "timelock",
+     "path": "owner()",
+     "block_start": 73449161,
+     "block_end": 73449246,
+     "read_gap_seconds": 559,
+     "since_score_push_seconds": 599965
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a --rpc-url https://sepolia.base.org --block 74788994",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-21T13:01:14Z",
+   "balance": {
+    "symbol": "USDC",
+    "from": 28148801.128953,
+    "to": 18029688.945583,
+    "change_pct": -35.95,
+    "since": "2026-12-21T13:07:32Z"
+   },
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
+   "severity": "medium",
+   "chain": "Hyperliquid",
+   "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
+   "title": "Kinetiq kmHYPE",
+   "score": 4,
+   "delta": 0,
+   "tvl_usd": 31700338.480910752,
+   "first_seen": "2026-12-21T19:16:19Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 72868621,
+    "oracle_read_at": 1797879854,
+    "composite": 4,
+    "previous_composite": 4,
+    "score_last_updated": 1797282224,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "EIP-1967 admin -> ProxyAdmin owner()",
+     "block_start": 54516783,
+     "block_end": null,
+     "read_gap_seconds": 462,
+     "since_score_push_seconds": 598092
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 72868621",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-21T13:01:14Z",
+   "notified": true,
+   "delivered": []
+  },
+  {
    "rule": "a queued change against this contract is ready to execute now",
    "severity": "high",
    "chain": "Plasma",
@@ -34,7 +109,7 @@
    "title": "Fluid Lending",
    "score": 59,
    "delta": 0,
-   "tvl_usd": 22494863.05036449,
+   "tvl_usd": 22493859.191961803,
    "first_seen": "2026-12-20T19:17:40Z",
    "new": false,
    "evidence": [
@@ -53,24 +128,60 @@
    ],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 42020242,
-    "oracle_read_at": 1797858113,
+    "oracle_block": 42041814,
+    "oracle_read_at": 1797879683,
     "composite": 59,
     "previous_composite": 59,
     "score_last_updated": 1797283460,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin",
-     "block_start": 40882341,
-     "block_end": 40882352,
-     "read_gap_seconds": 747,
-     "since_score_push_seconds": 575400
+     "block_start": 40903842,
+     "block_end": 40903855,
+     "read_gap_seconds": 680,
+     "since_score_push_seconds": 596903
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 42020242",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 42041814",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-21T01:01:01Z",
+   "previous_run": "2026-12-21T13:01:14Z",
    "notified": true
+  },
+  {
+   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
+   "severity": "high",
+   "chain": "Solana",
+   "target": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+   "title": "JUP6Lk\u2026TaV4",
+   "score": 47,
+   "delta": 0,
+   "tvl_usd": null,
+   "first_seen": "2026-12-21T19:16:19Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
+    "oracle_block": null,
+    "oracle_read_at": 1797879858,
+    "composite": 47,
+    "previous_composite": 47,
+    "score_last_updated": 1797287823,
+    "second_opinion": {
+     "kind": "pda",
+     "path": "program -> ProgramData 4Ec7Zx\u2026 -> upgrade authority (a program-derived address, off the curve: a Squads vault or a protocol PDA, no key can sign for it directly)",
+     "block_start": null,
+     "block_end": null,
+     "read_gap_seconds": null,
+     "since_score_push_seconds": null
+    },
+    "reproduce": null,
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-21T13:01:14Z",
+   "notified": true,
+   "delivered": [
+    "telegram"
+   ]
   }
  ],
  "history": [
@@ -82,11 +193,11 @@
    "target": "0x52aa899454998be5b000ad077a46bbe360f4e497",
    "title": "Fluid Lending",
    "first_seen": "2026-12-20T19:17:40Z",
-   "last_seen": "2026-12-21T13:18:00Z",
-   "times": 48,
+   "last_seen": "2026-12-21T19:16:19Z",
+   "times": 49,
    "score": 59,
    "delta": 0,
-   "tvl_usd": 22494863.05036449
+   "tvl_usd": 22493859.191961803
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
@@ -95,12 +206,47 @@
    "chain": "Hyperliquid",
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
-   "first_seen": "2026-12-19T19:15:29Z",
-   "last_seen": "2026-12-21T01:15:46Z",
-   "times": 255,
+   "first_seen": "2026-12-21T19:16:19Z",
+   "last_seen": "2026-12-21T19:16:19Z",
+   "times": 256,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 32601244.795829665
+   "tvl_usd": 31700338.480910752
+  },
+  {
+   "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|solana:JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
+   "severity": "high",
+   "chain": "Solana",
+   "target": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+   "title": "JUP6Lk\u2026TaV4",
+   "first_seen": "2026-12-21T19:16:19Z",
+   "last_seen": "2026-12-21T19:16:19Z",
+   "times": 8,
+   "score": 47,
+   "delta": 0,
+   "tvl_usd": null
+  },
+  {
+   "key": "the contract's own balance fell by 30% to 70% since the previous run (totalAssets(), token units, $1M or more gone)|base:0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
+   "rule": "the contract's own balance fell by 30% to 70% since the previous run (totalAssets(), token units, $1M or more gone)",
+   "severity": "medium",
+   "chain": "Base",
+   "target": "0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
+   "title": "0x7bfa\u2026f34a",
+   "first_seen": "2026-12-21T19:16:19Z",
+   "last_seen": "2026-12-21T19:16:19Z",
+   "times": 4,
+   "score": 65,
+   "delta": 0,
+   "tvl_usd": 18025437.69457605,
+   "balance": {
+    "symbol": "USDC",
+    "from": 28148801.128953,
+    "to": 18029688.945583,
+    "change_pct": -35.95,
+    "since": "2026-12-21T13:07:32Z"
+   }
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
@@ -205,20 +351,6 @@
     "idle_days": 30.0,
     "previous_run": "2026-12-17T01:16:01Z"
    }
-  },
-  {
-   "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|solana:JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
-   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
-   "severity": "high",
-   "chain": "Solana",
-   "target": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
-   "title": "JUP6Lk\u2026TaV4",
-   "first_seen": "2026-12-17T01:17:48Z",
-   "last_seen": "2026-12-17T01:17:48Z",
-   "times": 7,
-   "score": 47,
-   "delta": 0,
-   "tvl_usd": null
   },
   {
    "key": "score pushed more than 7 days ago (the oracle marks it stale at 9)|ethereum-l1:0x1f98431c8ad98523631ae4a59f267346ea31f984",
@@ -3203,27 +3335,6 @@
     "to": 3274118.420466,
     "change_pct": -71.14,
     "since": "2026-12-10T07:04:33Z"
-   }
-  },
-  {
-   "key": "the contract's own balance fell by 30% to 70% since the previous run (totalAssets(), token units, $1M or more gone)|base:0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
-   "rule": "the contract's own balance fell by 30% to 70% since the previous run (totalAssets(), token units, $1M or more gone)",
-   "severity": "medium",
-   "chain": "Base",
-   "target": "0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
-   "title": "0x7bfa\u2026f34a",
-   "first_seen": "2026-12-10T07:13:04Z",
-   "last_seen": "2026-12-10T07:13:04Z",
-   "times": 3,
-   "score": 65,
-   "delta": 0,
-   "tvl_usd": 11343351.963159475,
-   "balance": {
-    "symbol": "USDC",
-    "from": 19462585.645594,
-    "to": 11344375.827111,
-    "change_pct": -41.71,
-    "since": "2026-12-10T01:04:37Z"
    }
   },
   {

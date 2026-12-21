@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-21T13:18:00Z",
+ "run_utc": "2026-12-21T19:16:19Z",
  "targets": 203,
  "moves_recorded": 71,
  "series": {
@@ -3031,14 +3031,14 @@
  },
  "calibration": {
   "window_days": 14,
-  "actions": 17,
+  "actions": 18,
   "excluded_undecoded": 0,
   "excluded_other_target": 0,
   "under_40": 5,
   "by_band": {
    "critical": 2,
    "weak": 3,
-   "moderate": 6,
+   "moderate": 7,
    "decent": 5,
    "strong": 1
   },
@@ -3195,6 +3195,15 @@
     "tx": null,
     "score_then": 32,
     "band_then": "weak"
+   },
+   {
+    "kind": "upgrade executed",
+    "key": "solana:JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+    "t": "2026-12-21T19:09:54Z",
+    "via": "slot 484256245",
+    "tx": null,
+    "score_then": 47,
+    "band_then": "moderate"
    }
   ],
   "read_as": "every authority action the watch observed in the window (a timelock operation queued or executed against a tracked contract, an admin change read independently) and the composite score the contract carried at that moment. Small counts prove little; the file grows with every run and the chained log keeps every move"

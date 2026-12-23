@@ -5,10 +5,10 @@
    "ecosystem": "robinhood",
    "safes": 25,
    "events": [],
-   "control": 36,
+   "control": 35,
    "status": "ok",
-   "fromBlock": 139117089,
-   "toBlock": 144531050,
+   "fromBlock": 139524851,
+   "toBlock": 144898635,
    "days_read": 7
   },
   {
@@ -269,21 +269,18 @@
      "timestamp": 1797980531
     }
    ],
-   "control": 37,
+   "control": 30,
    "status": "ok",
-   "fromBlock": 26639546,
-   "toBlock": 26689776,
+   "fromBlock": 26643152,
+   "toBlock": 26693354,
    "days_read": 7
   },
   {
    "ecosystem": "arbitrum",
    "safes": 14,
    "events": [],
-   "control": 11,
-   "status": "ok",
-   "fromBlock": 533701359,
-   "toBlock": 535835446,
-   "days_read": 7
+   "control": null,
+   "status": "UNREAD (cannot locate the window start: RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/ar)"
   },
   {
    "ecosystem": "base",
@@ -303,8 +300,8 @@
    ],
    "control": null,
    "status": "UNREAD (call budget exhausted)",
-   "fromBlock": 70967962,
-   "toBlock": 73991965,
+   "fromBlock": 71185102,
+   "toBlock": 74209107,
    "days_read": 7
   },
   {
@@ -313,8 +310,8 @@
    "events": [],
    "control": 1,
    "status": "ok",
-   "fromBlock": 54052212,
-   "toBlock": 55180850,
+   "fromBlock": 54133239,
+   "toBlock": 55261934,
    "days_read": 7
   },
   {
@@ -323,8 +320,8 @@
    "events": [],
    "control": 5,
    "status": "ok",
-   "fromBlock": 40408504,
-   "toBlock": 41012478,
+   "fromBlock": 40451944,
+   "toBlock": 41055917,
    "days_read": 7
   },
   {
@@ -332,11 +329,11 @@
    "safes": 13,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 2 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 133082806,
-   "toBlock": 133168714,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 1 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 133226700,
+   "toBlock": 133312631,
    "days_read": 0.3,
-   "control_witness": 2
+   "control_witness": 1
   },
   {
    "ecosystem": "hyperliquid",
@@ -344,8 +341,8 @@
    "events": [],
    "control": 1,
    "status": "ok",
-   "fromBlock": 54364018,
-   "toBlock": 54627537,
+   "fromBlock": 54408140,
+   "toBlock": 54671659,
    "days_read": 3.0
   }
  ]

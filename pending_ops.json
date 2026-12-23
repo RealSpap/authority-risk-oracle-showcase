@@ -68,37 +68,29 @@
    "chain": "arbitrum",
    "address": "0x34d45e99f7D8c45ed05B5cA72D54bbD1fb3F98f0",
    "family": "oz",
-   "status": "UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 68000 blocks without an access key)",
+   "status": "UNREAD (RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/arbitrum (Caused by Re)",
    "queued_events": null,
    "latest_queued": null,
    "pending": [],
-   "recent": [],
-   "delay": 691200,
-   "window_blocks": 35769600,
-   "window_days_est": 103.5,
-   "window_note": "an operation queued before this window is not seen"
+   "recent": []
   },
   {
    "name": "Arbitrum L2 Treasury Timelock",
    "chain": "arbitrum",
    "address": "0xbFc1FECa8B09A5c5D3EFfE7429eBE24b9c09EF58",
    "family": "oz",
-   "status": "UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 68000 blocks without an access key)",
+   "status": "UNREAD (RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/arbitrum (Caused by Re)",
    "queued_events": null,
    "latest_queued": null,
    "pending": [],
-   "recent": [],
-   "delay": 259200,
-   "window_blocks": 35769600,
-   "window_days_est": 103.5,
-   "window_note": "an operation queued before this window is not seen"
+   "recent": []
   },
   {
    "name": "arbitrum timelock 0x3fb4\u2026f88a, found by the independent reader (1 tracked contract)",
    "chain": "arbitrum",
    "address": "0x3fb4d38ea7ec20d91917c09591490eeda38cf88a",
    "family": "compound",
-   "status": "UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 68000 blocks without an access key)",
+   "status": "UNREAD (RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/arbitrum (Caused by Re)",
    "queued_events": null,
    "latest_queued": null,
    "pending": [],
@@ -116,7 +108,7 @@
    "chain": "arbitrum",
    "address": "0x4d6ce4f4498d59eed397bcbc687805a07f9b2346",
    "family": "oz",
-   "status": "UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 68000 blocks without an access key)",
+   "status": "UNREAD (RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/arbitrum (Caused by Re)",
    "queued_events": null,
    "latest_queued": null,
    "pending": [],
@@ -133,7 +125,7 @@
    "chain": "arbitrum",
    "address": "0x5f5e4892bab94d94dc57a3edea3c138167c4df0f",
    "family": "oz",
-   "status": "UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 68000 blocks without an access key)",
+   "status": "UNREAD (RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/arbitrum (Caused by Re)",
    "queued_events": null,
    "latest_queued": null,
    "pending": [],
@@ -361,7 +353,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 86400,
    "window_blocks": 3000000,
-   "window_days_est": 3.7,
+   "window_days_est": 3.9,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x14b107cf534239c59571b066cb6497a321da897c"
@@ -381,7 +373,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 86400,
    "window_blocks": 3000000,
-   "window_days_est": 3.7,
+   "window_days_est": 3.9,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x5c98b2d892b37c9a1d3b69472bddc172a64cdc09"
@@ -422,9 +414,9 @@
    ]
   }
  ],
- "discovered_utc": "2026-12-23T01:11:23Z",
+ "discovered_utc": "2026-12-23T13:14:37Z",
  "discovered": 16,
- "squads_utc": "2026-12-23T01:17:34Z",
+ "squads_utc": "2026-12-23T13:20:47Z",
  "not_shown": [
   "squads"
  ]

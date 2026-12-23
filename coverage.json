@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T01:29:09Z",
+ "generated_utc": "2026-12-23T13:33:00Z",
  "chains": {
   "arbitrum": {
    "oracle": "Arbitrum (Sepolia)",
@@ -17,8 +17,8 @@
    "safe_events": {
     "safes": 14,
     "days": 7,
-    "status": "ok",
-    "why": null
+    "status": "unread",
+    "why": "UNREAD (cannot locate the window start: RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/ar)"
    },
    "tvl_matched": 10,
    "held_read": 0,
@@ -30,6 +30,7 @@
     "3 contract(s) where no admin slot, owner() or admin() answers: the independent reader cannot classify their admin",
     "paused() or isPaused() answered by 1 of 13 contracts: a pause on the other 12 is not seen, and 'nothing paused' says nothing about them",
     "no pauser, guardian or curator getter answers on 12 of 13 contracts: a change of those hands is not seen there",
+    "Safe events not read this run (UNREAD (cannot locate the window start: RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/ar))",
     "no money figure for 3 of 13 contracts (no DefiLlama protocol, no totalAssets() answered): money at risk not computed for them"
    ]
   },

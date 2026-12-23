@@ -1,9 +1,11 @@
 {
- "run_utc": "2026-12-22T19:00:55Z",
+ "run_utc": "2026-12-23T01:01:22Z",
  "state": "degraded",
  "health": {
-  "state": "ok",
-  "reasons": []
+  "state": "degraded",
+  "reasons": [
+   "role scan incomplete on 1 oracle(s) (hyperliquid-hyperevm), 10111 blocks not read yet: a role event inside them was not seen yet"
+  ]
  },
  "findings": {
   "state": "degraded",
@@ -13,6 +15,7 @@
   ]
  },
  "reasons": [
+  "role scan incomplete on 1 oracle(s) (hyperliquid-hyperevm), 10111 blocks not read yet: a role event inside them was not seen yet",
   "38 of 203 targets stale on the oracles",
   "1 retired target(s) listed apart, not counted stale (information, no change of state; names in latest.json `retired`)",
   "4 second-opinion disagreement(s) to review",
@@ -29,7 +32,7 @@
   "retired": 1,
   "alarms": 0,
   "unread": [],
-  "role_scan_behind_blocks": 0,
+  "role_scan_behind_blocks": 10111,
   "chain_ok": true,
   "chain_entries": 588,
   "signed": true,
@@ -45,12 +48,12 @@
   },
   "methodology_mixed": 0,
   "disputes_open": 0,
-  "review_items": 35
+  "review_items": 47
  },
  "what": "the run's health in one record: ok / degraded / alarm with the reasons; written by scripts/run_status.py after every Watch run",
- "main_last_commit_age_days": 7,
+ "main_last_commit_age_days": 8,
  "runs_7d": 26,
- "previous_run_utc": "2026-12-22T13:00:58Z",
+ "previous_run_utc": "2026-12-22T19:00:55Z",
  "hours_since_previous_run": 6.0,
- "run_id": "51143117326.1"
+ "run_id": "51213947108.1"
 }

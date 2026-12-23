@@ -1,30 +1,24 @@
 {
- "run_utc": "2026-12-23T13:00:53Z",
- "state": "alarm",
+ "run_utc": "2026-12-23T19:00:56Z",
+ "state": "degraded",
  "health": {
-  "state": "degraded",
-  "reasons": [
-   "role scan incomplete on 1 oracle(s) (monad), 22361 blocks not read yet: a role event inside them was not seen yet"
-  ]
+  "state": "ok",
+  "reasons": []
  },
  "findings": {
-  "state": "alarm",
+  "state": "degraded",
   "reasons": [
-   "1 upgrade(s) executed on tracked contracts since the previous run",
    "4 second-opinion disagreement(s) to review",
-   "2 high alert(s) from the rules firing now (a queued change against this contract is ready to execute now; an upgrade was executed: the implementation behind this contract changed since the previous run)"
+   "1 high alert(s) from the rules firing now (a queued change against this contract is ready to execute now)"
   ]
  },
  "reasons": [
-  "role scan incomplete on 1 oracle(s) (monad), 22361 blocks not read yet: a role event inside them was not seen yet",
   "38 of 203 targets stale on the oracles",
   "1 retired target(s) listed apart, not counted stale (information, no change of state; names in latest.json `retired`)",
-  "1 upgrade(s) executed on tracked contracts since the previous run",
   "4 second-opinion disagreement(s) to review",
   "9 second-opinion disagreement(s) corroborated: the reader itself read and verified a second, weaker authority path on chain (listed in second_opinion.json under corroborated_disagreements with the facts read, recomputed at every run, not counted as a disagreement to review)",
-  "2 high alert(s) from the rules firing now (a queued change against this contract is ready to execute now; an upgrade was executed: the implementation behind this contract changed since the previous run)",
-  "method hash not in registry on 9 oracle(s): no version is shown for it (data/method_versions.json)",
-  "the Watch was silent for 12.0 hours before this run (previous run 2026-12-23T01:01:22Z, scheduled every 6 hours): information, no change of state"
+  "1 high alert(s) from the rules firing now (a queued change against this contract is ready to execute now)",
+  "method hash not in registry on 9 oracle(s): no version is shown for it (data/method_versions.json)"
  ],
  "data_location": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/",
  "checks": {
@@ -35,7 +29,7 @@
   "retired": 1,
   "alarms": 0,
   "unread": [],
-  "role_scan_behind_blocks": 22361,
+  "role_scan_behind_blocks": 0,
   "chain_ok": true,
   "chain_entries": 589,
   "signed": true,
@@ -51,12 +45,12 @@
   },
   "methodology_mixed": 0,
   "disputes_open": 0,
-  "review_items": 48
+  "review_items": 47
  },
  "what": "the run's health in one record: ok / degraded / alarm with the reasons; written by scripts/run_status.py after every Watch run",
  "main_last_commit_age_days": 8,
  "runs_7d": 25,
- "previous_run_utc": "2026-12-23T01:01:22Z",
- "hours_since_previous_run": 12.0,
- "run_id": "51338357820.1"
+ "previous_run_utc": "2026-12-23T13:00:53Z",
+ "hours_since_previous_run": 6.0,
+ "run_id": "51413344629.1"
 }

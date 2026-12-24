@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-24T01:21:37Z",
- "run_utc": "2026-12-24T01:00:57Z",
+ "evaluated_utc": "2026-12-24T07:06:52Z",
+ "run_utc": "2026-12-24T06:47:42Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,29 +34,29 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 596404570.3308221,
+   "tvl_usd": 604599024.3681474,
    "first_seen": "2026-12-22T00:46:58Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 73066148,
-    "oracle_read_at": 1798074169,
+    "oracle_block": 73082376,
+    "oracle_read_at": 1798094960,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 54714737,
-     "block_end": 54714763,
-     "read_gap_seconds": 860,
-     "since_score_push_seconds": 792805
+     "block_start": 54735802,
+     "block_end": null,
+     "read_gap_seconds": 785,
+     "since_score_push_seconds": 813521
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73066148",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73082376",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-23T19:00:56Z",
+   "previous_run": "2026-12-24T01:00:57Z",
    "notified": true
   },
   {
@@ -67,7 +67,7 @@
    "title": "Fluid Lending",
    "score": 59,
    "delta": 0,
-   "tvl_usd": 22320579.615171835,
+   "tvl_usd": 22407585.312745817,
    "first_seen": "2026-12-20T19:17:40Z",
    "new": false,
    "evidence": [
@@ -86,24 +86,60 @@
    ],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 42236207,
-    "oracle_read_at": 1798074080,
+    "oracle_block": 42257014,
+    "oracle_read_at": 1798094891,
     "composite": 59,
     "previous_composite": 59,
     "score_last_updated": 1797283460,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin",
-     "block_start": 41098548,
-     "block_end": 41098559,
-     "read_gap_seconds": 994,
-     "since_score_push_seconds": 791614
+     "block_start": 41119266,
+     "block_end": 41119280,
+     "read_gap_seconds": 902,
+     "since_score_push_seconds": 812333
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 42236207",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 42257014",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-23T19:00:56Z",
+   "previous_run": "2026-12-24T01:00:57Z",
    "notified": true
+  },
+  {
+   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
+   "severity": "high",
+   "chain": "Solana",
+   "target": "Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo",
+   "title": "Gmso1u\u2026ucLo",
+   "score": 51,
+   "delta": 0,
+   "tvl_usd": null,
+   "first_seen": "2026-12-24T07:06:52Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
+    "oracle_block": null,
+    "oracle_read_at": 1798094964,
+    "composite": 51,
+    "previous_composite": 51,
+    "score_last_updated": 1797287866,
+    "second_opinion": {
+     "kind": "squads",
+     "path": "program -> ProgramData CSp2sB\u2026 -> upgrade authority (a program-derived address, off the curve: a Squads vault or a protocol PDA, no key can sign for it directly) -> Squads v4 vault 0 of multisig CxnEVpQQcYa628TywzHGXeJ2jdVmbU51rnERat9xunP1",
+     "block_start": null,
+     "block_end": null,
+     "read_gap_seconds": null,
+     "since_score_push_seconds": null
+    },
+    "reproduce": null,
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-24T01:00:57Z",
+   "notified": true,
+   "delivered": [
+    "telegram"
+   ]
   }
  ],
  "history": [
@@ -115,11 +151,11 @@
    "target": "0x52aa899454998be5b000ad077a46bbe360f4e497",
    "title": "Fluid Lending",
    "first_seen": "2026-12-20T19:17:40Z",
-   "last_seen": "2026-12-24T01:21:37Z",
-   "times": 57,
+   "last_seen": "2026-12-24T07:06:52Z",
+   "times": 58,
    "score": 59,
    "delta": 0,
-   "tvl_usd": 22320579.615171835
+   "tvl_usd": 22407585.312745817
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
@@ -129,11 +165,25 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-12-22T00:46:58Z",
-   "last_seen": "2026-12-24T01:21:37Z",
-   "times": 239,
+   "last_seen": "2026-12-24T07:06:52Z",
+   "times": 240,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 596404570.3308221
+   "tvl_usd": 604599024.3681474
+  },
+  {
+   "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|solana:Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo",
+   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
+   "severity": "high",
+   "chain": "Solana",
+   "target": "Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo",
+   "title": "Gmso1u\u2026ucLo",
+   "first_seen": "2026-12-24T07:06:52Z",
+   "last_seen": "2026-12-24T07:06:52Z",
+   "times": 3,
+   "score": 51,
+   "delta": 0,
+   "tvl_usd": null
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
@@ -4437,20 +4487,6 @@
    "score": 8,
    "delta": 0,
    "tvl_usd": 5480923.7873335695
-  },
-  {
-   "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|solana:Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo",
-   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
-   "severity": "high",
-   "chain": "Solana",
-   "target": "Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo",
-   "title": "Gmso1u\u2026ucLo",
-   "first_seen": "2026-10-21T07:09:10Z",
-   "last_seen": "2026-10-21T13:05:21Z",
-   "times": 2,
-   "score": 51,
-   "delta": 0,
-   "tvl_usd": null
   },
   {
    "key": "a queued change against this contract is ready to execute now|solana:USXyiSTsPEWz55pSK7sZoUL79ntoVGQbaTDT57tH6bx",

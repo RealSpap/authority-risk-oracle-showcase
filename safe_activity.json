@@ -1,10 +1,31 @@
 {
- "generated_utc": "2026-12-24T13:18:42Z",
+ "generated_utc": "2026-12-24T19:18:44Z",
  "wake_days": 14,
  "safes": 43,
  "read": 43,
  "woke": [],
- "changes": [],
+ "changes": [
+  {
+   "delta": 3,
+   "idle_days": 0.7,
+   "woke": false,
+   "safe": "robinhood:0x0eea\u2026dfd8",
+   "governs": [
+    "robinhood:0x1ac9db4a2608ba45d6127b1737949b51bb54b7f3"
+   ],
+   "previous_run": "2026-12-24T13:18:42Z"
+  },
+  {
+   "delta": 2,
+   "idle_days": 2.0,
+   "woke": false,
+   "safe": "robinhood:0x8c45\u2026f5d5",
+   "governs": [
+    "robinhood:0x0dc846db6a4ec7b5a3e542f7db88049e9add2541"
+   ],
+   "previous_run": "2026-12-24T13:18:42Z"
+  }
+ ],
  "never_executed": [],
  "stale": 0,
  "unread_chains": [],
@@ -262,10 +283,10 @@
    "never_executed": false
   },
   "robinhood:e8bf689e4f96ba54": {
-   "nonce": 562,
+   "nonce": 565,
    "observed_since": "2026-10-10T21:12:49Z",
-   "idle_since": "2026-12-24T01:20:07Z",
-   "last_moved": "2026-12-24T01:20:07Z",
+   "idle_since": "2026-12-24T19:18:44Z",
+   "last_moved": "2026-12-24T19:18:44Z",
    "governs": [
     "robinhood:0x1ac9db4a2608ba45d6127b1737949b51bb54b7f3"
    ],
@@ -377,10 +398,10 @@
    "never_executed": false
   },
   "robinhood:5bc57b3e77fe7019": {
-   "nonce": 23,
+   "nonce": 25,
    "observed_since": "2026-10-10T21:12:49Z",
-   "idle_since": "2026-12-22T19:14:00Z",
-   "last_moved": "2026-12-22T19:14:00Z",
+   "idle_since": "2026-12-24T19:18:44Z",
+   "last_moved": "2026-12-24T19:18:44Z",
    "governs": [
     "robinhood:0x0dc846db6a4ec7b5a3e542f7db88049e9add2541"
    ],

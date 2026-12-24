@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-24T13:20:29Z",
- "run_utc": "2026-12-24T13:01:05Z",
+ "evaluated_utc": "2026-12-24T19:20:11Z",
+ "run_utc": "2026-12-24T19:01:06Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,31 +34,30 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 33461437.12665015,
+   "tvl_usd": 33418632.90195676,
    "first_seen": "2026-12-24T13:20:29Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 73105018,
-    "oracle_read_at": 1798117374,
+    "oracle_block": 73127010,
+    "oracle_read_at": 1798139001,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 54758505,
-     "block_end": 54758514,
-     "read_gap_seconds": 743,
-     "since_score_push_seconds": 835893
+     "block_start": 54780463,
+     "block_end": 54780476,
+     "read_gap_seconds": 720,
+     "since_score_push_seconds": 857497
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 73105018",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 73127010",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-24T06:47:42Z",
-   "notified": true,
-   "delivered": []
+   "previous_run": "2026-12-24T13:01:05Z",
+   "notified": true
   },
   {
    "rule": "the independent reader disagrees with the admin-key score, with money behind it",
@@ -68,29 +67,29 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 602628789.2478154,
+   "tvl_usd": 600660535.6577314,
    "first_seen": "2026-12-22T00:46:58Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 73105018,
-    "oracle_read_at": 1798117374,
+    "oracle_block": 73127010,
+    "oracle_read_at": 1798139001,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 54758505,
-     "block_end": 54758514,
-     "read_gap_seconds": 754,
-     "since_score_push_seconds": 835904
+     "block_start": 54780463,
+     "block_end": 54780476,
+     "read_gap_seconds": 727,
+     "since_score_push_seconds": 857504
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73105018",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73127010",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-24T06:47:42Z",
+   "previous_run": "2026-12-24T13:01:05Z",
    "notified": true
   },
   {
@@ -101,7 +100,7 @@
    "title": "Fluid Lending",
    "score": 59,
    "delta": 0,
-   "tvl_usd": 22430843.35626978,
+   "tvl_usd": 22357590.010767203,
    "first_seen": "2026-12-20T19:17:40Z",
    "new": false,
    "evidence": [
@@ -120,23 +119,23 @@
    ],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 42279415,
-    "oracle_read_at": 1798117288,
+    "oracle_block": 42301013,
+    "oracle_read_at": 1798138885,
     "composite": 59,
     "previous_composite": 59,
     "score_last_updated": 1797283460,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin",
-     "block_start": 41141656,
-     "block_end": 41141670,
-     "read_gap_seconds": 897,
-     "since_score_push_seconds": 834725
+     "block_start": 41163260,
+     "block_end": 41163271,
+     "read_gap_seconds": 900,
+     "since_score_push_seconds": 856325
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 42279415",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 42301013",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-24T06:47:42Z",
+   "previous_run": "2026-12-24T13:01:05Z",
    "notified": true
   }
  ],
@@ -149,11 +148,11 @@
    "target": "0x52aa899454998be5b000ad077a46bbe360f4e497",
    "title": "Fluid Lending",
    "first_seen": "2026-12-20T19:17:40Z",
-   "last_seen": "2026-12-24T13:20:29Z",
-   "times": 59,
+   "last_seen": "2026-12-24T19:20:11Z",
+   "times": 60,
    "score": 59,
    "delta": 0,
-   "tvl_usd": 22430843.35626978
+   "tvl_usd": 22357590.010767203
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
@@ -163,11 +162,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-12-22T00:46:58Z",
-   "last_seen": "2026-12-24T13:20:29Z",
-   "times": 241,
+   "last_seen": "2026-12-24T19:20:11Z",
+   "times": 242,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 602628789.2478154
+   "tvl_usd": 600660535.6577314
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
@@ -177,11 +176,11 @@
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
    "first_seen": "2026-12-24T13:20:29Z",
-   "last_seen": "2026-12-24T13:20:29Z",
-   "times": 264,
+   "last_seen": "2026-12-24T19:20:11Z",
+   "times": 265,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 33461437.12665015
+   "tvl_usd": 33418632.90195676
   },
   {
    "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|solana:Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo",

@@ -1,33 +1,33 @@
 {
  "schemaVersion": 1,
- "generated_utc": "2026-12-23T19:33:08Z",
+ "generated_utc": "2026-12-24T01:32:31Z",
  "rule_version": "1",
  "rule": "(version 1). For each target, every reason that applies is listed with its dimension, a state and an effect. A dimension takes the worst state\nof its reasons. For the status, a reason with effect \"decides\" counts for the state it carries, one with effect \"degrades\" counts for PARTIAL at most, one with\neffect \"info\" for nothing. The status is the first line that matches, from the top:\n\n  UNAVAILABLE  a dimension is unavailable: the oracle holding the target was not read this run, or the trust computation itself failed (trust_not_computed).\n  DISPUTED     a dimension is disputed: an open public dispute, or the independent reader disagrees and nobody has reviewed it.\n  STALE        a dimension is stale: the on-chain score is stale, a pause or Safe-activity state has not been readable for 3 days or more (or for a time that\n               is not known), the Watch run itself is older than 8 hours, the run or one of its input files is dated more than 10 minutes after the\n               present time (an age that is negative says nothing about now), or the independent reader's file is from an earlier run than the Watch's.\n  UNVERIFIED   the independent reader did not read this target (no record, unreadable, or its input file missing), there is nothing to read\n               independently (a native entity), or the score is dated later than the block it was read at (its staleness can never show).\n  PARTIAL      something was checked and something was not: an incomplete reading (modules or admin members not all read, signers not classified, an admin\n               the reader cannot contradict: a contract it did not resolve, a program-derived address), a method that differs or is fixed by decision, an\n               alert not delivered, an unsigned run, a signing key that is not pinned (or cannot be compared), a broken journal, an input file that could not\n               be read or is from an earlier run; the reasons say what.\n  VERIFIED     none of the above. It means the checks listed here passed: not that the contract is safe, and not that the score is right.\n\nA reason whose effect is \"info\" is listed and sets its dimension's state, but never moves the status (a contract with no pause getter, money that no\nsource figures). The eight dimensions: reading, coverage, method, signature, journal, notification, financial_exposure, surveillance.\nUnknown is never ok: an input that could not be read puts its dimension in \"unverified\", not in \"ok\".\n\nWHEN IT IS COMPUTED. trust.json is recomputed only when the Watch runs, right after the files of the run are written. If the Watch stops, the file that stays\npublished keeps its statuses: the rule cannot see its own silence. A consumer must compare `generated_utc` to the present time and decide how old is too old for its use (the Watch is scheduled every 6 hours, but GitHub can start a\nrun hours late, so a file a few hours old can still be the latest one).",
  "rule_sha256": "26c6a093628a5caa399392e83ec9d8c01604fd5af4dc7b585bad91e43eed64b2",
  "error": null,
  "targets": 203,
  "counts": {
-  "VERIFIED": 71,
-  "PARTIAL": 37,
-  "STALE": 39,
-  "DISPUTED": 4,
-  "UNVERIFIED": 52,
+  "VERIFIED": 0,
+  "PARTIAL": 0,
+  "STALE": 200,
+  "DISPUTED": 3,
+  "UNVERIFIED": 0,
   "UNAVAILABLE": 0
  },
  "dimension_counts": {
   "reading": {
-   "ok": 91,
+   "ok": 0,
    "not_applicable": 0,
-   "partial": 17,
-   "unverified": 52,
-   "stale": 39,
-   "disputed": 4,
+   "partial": 0,
+   "unverified": 0,
+   "stale": 200,
+   "disputed": 3,
    "unavailable": 0
   },
   "coverage": {
-   "ok": 142,
+   "ok": 136,
    "not_applicable": 0,
-   "partial": 61,
+   "partial": 67,
    "unverified": 0,
    "stale": 0,
    "disputed": 0,
@@ -93,12 +93,12 @@
   "signature_key": "pinned",
   "journal": "ok",
   "alert_channels": 1,
-  "watch_run_utc": "2026-12-23T19:00:56Z",
+  "watch_run_utc": "2026-12-24T01:00:57Z",
   "inputs_unread": []
  },
  "by_target": {
   "arbitrum:0x3c3d99fd298f679dbc2cecd132b4ec4d0f5e6e72": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -119,6 +119,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -126,7 +132,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -138,7 +144,7 @@
    "retry_may_help": false
   },
   "arbitrum:0x1a3c9b1d2f0529d97f2afc5136cc23e58f1fd35b": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -153,32 +159,10 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
-     "code": "side_roles_not_covered",
-     "dimension": "coverage",
-     "effect": "info",
-     "detail": "none of the seven role getters is recognised on this contract"
-    }
-   ],
-   "dimensions": {
-    "reading": "ok",
-    "coverage": "ok",
-    "method": "ok",
-    "signature": "ok",
-    "journal": "ok",
-    "notification": "ok",
-    "financial_exposure": "ok",
-    "surveillance": "ok"
-   },
-   "retry_may_help": false
-  },
-  "arbitrum:0xe23b4ae3624fb6f7cdef29bc8ead912f1ede6886": {
-   "status": "VERIFIED",
-   "reasons": [
-    {
-     "code": "method_version_unregistered",
-     "dimension": "method",
-     "effect": "info",
-     "detail": "this method hash has no version in data/method_versions.json"
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     },
     {
      "code": "side_roles_not_covered",
@@ -188,7 +172,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -197,10 +181,44 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
+  },
+  "arbitrum:0xe23b4ae3624fb6f7cdef29bc8ead912f1ede6886": {
+   "status": "STALE",
+   "reasons": [
+    {
+     "code": "method_version_unregistered",
+     "dimension": "method",
+     "effect": "info",
+     "detail": "this method hash has no version in data/method_versions.json"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
+     "code": "side_roles_not_covered",
+     "dimension": "coverage",
+     "effect": "info",
+     "detail": "none of the seven role getters is recognised on this contract"
+    }
+   ],
+   "dimensions": {
+    "reading": "stale",
+    "coverage": "ok",
+    "method": "ok",
+    "signature": "ok",
+    "journal": "ok",
+    "notification": "ok",
+    "financial_exposure": "ok",
+    "surveillance": "ok"
+   },
+   "retry_may_help": true
   },
   "arbitrum:0x423552c0f05baccac5bfa91c6dcf1dc53a0a1641": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -221,6 +239,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -228,7 +252,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -240,7 +264,7 @@
    "retry_may_help": false
   },
   "arbitrum:0xa97684ead0e402dc232d5a977953df7ecbab3cdb": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -255,6 +279,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -262,7 +292,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -271,10 +301,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "arbitrum:0x9c4ec768c28520b50860ea7a15bd7213a9ff58bf": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -287,10 +317,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -299,10 +335,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "arbitrum:0x888888888889758f76e7103c6cbf23abbf58f946": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -317,6 +353,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -324,7 +366,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -333,10 +375,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "arbitrum:0x52aa899454998be5b000ad077a46bbe360f4e497": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -351,6 +393,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -358,7 +406,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -367,10 +415,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "arbitrum:0x1f98431c8ad98523631ae4a59f267346ea31f984": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -385,6 +433,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -392,7 +446,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -401,10 +455,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "arbitrum:0x489ee077994b6658eafa855c308275ead8097c4a": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -425,6 +479,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -432,7 +492,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -444,7 +504,7 @@
    "retry_may_help": false
   },
   "arbitrum:0x6bd780e7fdf01d77e4d475c821f1e7ae05409072": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -471,6 +531,12 @@
      "detail": "the admin is a contract the reader did not resolve to a key, a Safe or a timelock: its agreement with the score checks nothing"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -478,7 +544,7 @@
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -490,7 +556,7 @@
    "retry_may_help": false
   },
   "arbitrum:0xffa10065ce1d1c42fabc46e06b84ed8ffeb4bae5": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -511,6 +577,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -518,7 +590,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -527,10 +599,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "arbitrum:0xff162c694eaa571f685030649814282ea457f169": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -551,6 +623,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -558,7 +636,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -567,10 +645,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "base:0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -591,6 +669,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -598,7 +682,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -610,7 +694,7 @@
    "retry_may_help": true
   },
   "base:0xe20fcbdbffc4dd138ce8b2e6fbb6cb49777ad64d": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -631,6 +715,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -638,7 +728,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -650,7 +740,7 @@
    "retry_may_help": true
   },
   "base:0x420dd381b31aef6683db6b902084cb0ffece40da": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -669,10 +759,16 @@
      "dimension": "method",
      "effect": "info",
      "detail": "this method hash has no version in data/method_versions.json"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -684,7 +780,7 @@
    "retry_may_help": false
   },
   "base:0x33128a8fc17869897dce68ed026d694621f6fdfd": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -705,6 +801,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -712,7 +814,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -724,7 +826,7 @@
    "retry_may_help": true
   },
   "base:0xb125e6687d4313864e53df431d5425969c15eb2f": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -743,10 +845,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -758,7 +866,7 @@
    "retry_may_help": true
   },
   "base:0x5e7bb104d84c7cb9b682aac2f3d509f5f406809a": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -779,6 +887,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -786,7 +900,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -798,7 +912,7 @@
    "retry_may_help": true
   },
   "base:0x8909dc15e40173ff4699343b6eb8132c65e18ec6": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -825,6 +939,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -832,7 +952,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -844,7 +964,7 @@
    "retry_may_help": false
   },
   "base:0x498581ff718922c3f8e6a244956af099b2652b2b": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -871,6 +991,12 @@
      "detail": "the admin is a contract the reader did not resolve to a key, a Safe or a timelock: its agreement with the score checks nothing"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -878,7 +1004,7 @@
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -890,7 +1016,7 @@
    "retry_may_help": false
   },
   "base:0xfbb21d0380bee3312b33c4353c8936a0f13ef26c": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -909,10 +1035,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -924,7 +1056,7 @@
    "retry_may_help": true
   },
   "base:0xee8f4ec5672f09119b96ab6fb59c27e1b7e44b61": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -943,10 +1075,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -958,7 +1096,7 @@
    "retry_may_help": true
   },
   "base:0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -977,10 +1115,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -992,7 +1136,7 @@
    "retry_may_help": true
   },
   "base:0xbeef010f9cb27031ad51e3333f9af9c6b1228183": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -1011,10 +1155,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -1026,7 +1176,7 @@
    "retry_may_help": true
   },
   "base:0xbeef2d50b428675a1921bc6bbf4bfb9d8cf1461a": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -1045,10 +1195,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -2908,14 +3064,8 @@
    "retry_may_help": true
   },
   "hyperliquid:0xea394cd63ca3a5c8a130bb2b955cc71c22e5ea6c": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
-    {
-     "code": "block_not_honoured",
-     "dimension": "reading",
-     "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
-    },
     {
      "code": "method_version_unregistered",
      "dimension": "method",
@@ -2935,6 +3085,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -2942,7 +3098,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -2954,14 +3110,8 @@
    "retry_may_help": false
   },
   "hyperliquid:0x88806a71d74ad0a510b350545c9ae490912f0888": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
-    {
-     "code": "block_not_honoured",
-     "dimension": "reading",
-     "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
-    },
     {
      "code": "method_version_unregistered",
      "dimension": "method",
@@ -2987,6 +3137,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -2994,7 +3150,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -3006,14 +3162,8 @@
    "retry_may_help": false
   },
   "hyperliquid:0x320c8988e3d1b5198f335802d7bfd2728a8fcac6": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
-    {
-     "code": "block_not_honoured",
-     "dimension": "reading",
-     "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
-    },
     {
      "code": "method_version_unregistered",
      "dimension": "method",
@@ -3039,6 +3189,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3046,7 +3202,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -3058,14 +3214,8 @@
    "retry_may_help": false
   },
   "hyperliquid:0x30e96fbd515243d47703e78581b88cba60f51360": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
-    {
-     "code": "block_not_honoured",
-     "dimension": "reading",
-     "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
-    },
     {
      "code": "method_version_unregistered",
      "dimension": "method",
@@ -3091,6 +3241,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3098,7 +3254,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -3110,14 +3266,8 @@
    "retry_may_help": false
   },
   "hyperliquid:0xbf6d3bbce71dbce6f4121bfe2e2cad8c77bbc1fc": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
-    {
-     "code": "block_not_honoured",
-     "dimension": "reading",
-     "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
-    },
     {
      "code": "method_version_unregistered",
      "dimension": "method",
@@ -3143,6 +3293,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3150,7 +3306,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -3162,13 +3318,19 @@
    "retry_may_help": false
   },
   "hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec": {
-   "status": "DISPUTED",
+   "status": "STALE",
    "reasons": [
     {
-     "code": "block_not_honoured",
+     "code": "admin_events_unread",
+     "dimension": "coverage",
+     "effect": "degrades",
+     "detail": "the admin events of the window since the previous record could not be read completely: a transfer started and cancelled inside it was not seen"
+    },
+    {
+     "code": "independent_read_unreadable",
      "dimension": "reading",
      "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+     "detail": "holder probes not all answered (RPC)"
     },
     {
      "code": "method_version_unregistered",
@@ -3183,16 +3345,10 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
-     "code": "reader_disagrees",
+     "code": "score_stale",
      "dimension": "reading",
      "effect": "decides",
-     "detail": "the score says one key does everything (10), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(); the multisig score says no real multisi"
-    },
-    {
-     "code": "safe_signers_unclassified",
-     "dimension": "reading",
-     "effect": "degrades",
-     "detail": "3 signer(s) of the Safe could not be classified (key, Safe, timelock, contract)"
+     "detail": "the on-chain score is stale (isStale)"
     },
     {
      "code": "side_roles_not_covered",
@@ -3202,8 +3358,8 @@
     }
    ],
    "dimensions": {
-    "reading": "disputed",
-    "coverage": "ok",
+    "reading": "stale",
+    "coverage": "partial",
     "method": "ok",
     "signature": "ok",
     "journal": "ok",
@@ -3214,13 +3370,13 @@
    "retry_may_help": false
   },
   "hyperliquid:0x8888888c43cbb7e1c4132542e46831bffd866ed3": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
-     "code": "block_not_honoured",
-     "dimension": "reading",
-     "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+     "code": "admin_events_unread",
+     "dimension": "coverage",
+     "effect": "degrades",
+     "detail": "the admin events of the window since the previous record could not be read completely: a transfer started and cancelled inside it was not seen"
     },
     {
      "code": "independent_read_unreadable",
@@ -3247,6 +3403,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3254,8 +3416,8 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
-    "coverage": "ok",
+    "reading": "stale",
+    "coverage": "partial",
     "method": "ok",
     "signature": "ok",
     "journal": "ok",
@@ -3266,13 +3428,13 @@
    "retry_may_help": false
   },
   "hyperliquid:0x8888888192a4a0593c13532ba48449fc24c3beda": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
-     "code": "block_not_honoured",
-     "dimension": "reading",
-     "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+     "code": "admin_events_unread",
+     "dimension": "coverage",
+     "effect": "degrades",
+     "detail": "the admin events of the window since the previous record could not be read completely: a transfer started and cancelled inside it was not seen"
     },
     {
      "code": "independent_read_unreadable",
@@ -3293,6 +3455,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3300,8 +3468,8 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
-    "coverage": "ok",
+    "reading": "stale",
+    "coverage": "partial",
     "method": "ok",
     "signature": "ok",
     "journal": "ok",
@@ -3315,10 +3483,10 @@
    "status": "DISPUTED",
    "reasons": [
     {
-     "code": "block_not_honoured",
-     "dimension": "reading",
-     "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+     "code": "admin_events_unread",
+     "dimension": "coverage",
+     "effect": "degrades",
+     "detail": "the admin events of the window since the previous record could not be read completely: a transfer started and cancelled inside it was not seen"
     },
     {
      "code": "method_version_unregistered",
@@ -3339,10 +3507,10 @@
      "detail": "the score says one key does everything (10), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(); the multisig score says no real multisi"
     },
     {
-     "code": "safe_signers_unclassified",
+     "code": "score_stale",
      "dimension": "reading",
-     "effect": "degrades",
-     "detail": "8 signer(s) of the Safe could not be classified (key, Safe, timelock, contract)"
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     },
     {
      "code": "side_roles_not_covered",
@@ -3353,7 +3521,7 @@
    ],
    "dimensions": {
     "reading": "disputed",
-    "coverage": "ok",
+    "coverage": "partial",
     "method": "ok",
     "signature": "ok",
     "journal": "ok",
@@ -3364,14 +3532,8 @@
    "retry_may_help": false
   },
   "hyperliquid:0xdfc24b077bc1425ad1dea75bcb6f8158e10df303": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
-    {
-     "code": "block_not_honoured",
-     "dimension": "reading",
-     "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
-    },
     {
      "code": "method_version_unregistered",
      "dimension": "method",
@@ -3391,6 +3553,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3398,7 +3566,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -3410,14 +3578,8 @@
    "retry_may_help": false
   },
   "hyperliquid:0x574bafce69d9411f662a433896e74e4f153096fa": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
-    {
-     "code": "block_not_honoured",
-     "dimension": "reading",
-     "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
-    },
     {
      "code": "method_version_unregistered",
      "dimension": "method",
@@ -3437,6 +3599,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3444,7 +3612,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -3456,14 +3624,8 @@
    "retry_may_help": false
   },
   "hyperliquid:0x8dafbe89302656a7df43c470e9ebcb4c540835c0": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
-    {
-     "code": "block_not_honoured",
-     "dimension": "reading",
-     "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
-    },
     {
      "code": "method_version_unregistered",
      "dimension": "method",
@@ -3483,6 +3645,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3490,7 +3658,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -3502,14 +3670,8 @@
    "retry_may_help": false
   },
   "hyperliquid:0xa822a9ceb6d6cb5b565bd10098abcfa9cf18d748": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
-    {
-     "code": "block_not_honoured",
-     "dimension": "reading",
-     "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
-    },
     {
      "code": "method_version_unregistered",
      "dimension": "method",
@@ -3529,6 +3691,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3536,7 +3704,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -3548,14 +3716,8 @@
    "retry_may_help": false
   },
   "hyperliquid:0x2df1c51e09aecf9cacb7bc98cb1742757f163df7": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
-    {
-     "code": "block_not_honoured",
-     "dimension": "reading",
-     "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
-    },
     {
      "code": "method_version_unregistered",
      "dimension": "method",
@@ -3575,6 +3737,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3582,7 +3750,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -3594,13 +3762,13 @@
    "retry_may_help": false
   },
   "hyperliquid:0x72c98246a98bfe64022a3190e7710e157497170c": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
-     "code": "block_not_honoured",
-     "dimension": "reading",
-     "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+     "code": "admin_events_unread",
+     "dimension": "coverage",
+     "effect": "degrades",
+     "detail": "the admin events of the window since the previous record could not be read completely: a transfer started and cancelled inside it was not seen"
     },
     {
      "code": "method_version_unregistered",
@@ -3621,6 +3789,12 @@
      "detail": "the admin is a contract the reader did not resolve to a key, a Safe or a timelock: its agreement with the score checks nothing"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3628,8 +3802,8 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
-    "coverage": "ok",
+    "reading": "stale",
+    "coverage": "partial",
     "method": "ok",
     "signature": "ok",
     "journal": "ok",
@@ -3640,13 +3814,13 @@
    "retry_may_help": false
   },
   "hyperliquid:0xffaa4a3d97fe9107cef8a3f48c069f577ff76cc1": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
-     "code": "block_not_honoured",
-     "dimension": "reading",
-     "effect": "decides",
-     "detail": "the node answered for block 1 as it did for the head: it ignores the block tag, so a read pinned to a block says nothing about that block"
+     "code": "admin_events_unread",
+     "dimension": "coverage",
+     "effect": "degrades",
+     "detail": "the admin events of the window since the previous record could not be read completely: a transfer started and cancelled inside it was not seen"
     },
     {
      "code": "method_version_unregistered",
@@ -3667,6 +3841,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3674,8 +3854,8 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
-    "coverage": "ok",
+    "reading": "stale",
+    "coverage": "partial",
     "method": "ok",
     "signature": "ok",
     "journal": "ok",
@@ -3683,10 +3863,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "monad:0xd691b0afed67f96cec28ab6308cbe5b2c103b7e9": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -3713,6 +3893,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3720,7 +3906,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -3732,7 +3918,7 @@
    "retry_may_help": false
   },
   "monad:0x188d586ddcf52439676ca21a244753fa19f9ea8e": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -3759,6 +3945,12 @@
      "detail": "the admin is a contract the reader did not resolve to a key, a Safe or a timelock: its agreement with the score checks nothing"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3766,7 +3958,7 @@
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -3778,7 +3970,7 @@
    "retry_may_help": false
   },
   "monad:0x36878c6fca7e0e8a88f90dc410cfbbca5b695c95": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -3797,10 +3989,16 @@
      "dimension": "reading",
      "effect": "degrades",
      "detail": "the admin is a contract the reader did not resolve to a key, a Safe or a timelock: its agreement with the score checks nothing"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -3812,7 +4010,7 @@
    "retry_may_help": false
   },
   "monad:0xd651346d7c789536ebf06dc72ae3c8502cd695cc": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -3833,6 +4031,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3840,7 +4044,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -3852,7 +4056,7 @@
    "retry_may_help": true
   },
   "monad:0x32841a8511d5c2c5b253f45668780b99139e476d": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -3871,10 +4075,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -3886,7 +4096,7 @@
    "retry_may_help": true
   },
   "monad:0x8271e06e5887fe5ba05234f5315c19f3ec90e8ad": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -3907,6 +4117,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3914,7 +4130,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -3926,7 +4142,7 @@
    "retry_may_help": true
   },
   "monad:0xad663ac84052b52be4ed1b27ba416505e84a00bf": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -3953,6 +4169,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -3960,7 +4182,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -3972,7 +4194,7 @@
    "retry_may_help": false
   },
   "monad:0x34793fb9935f7bb5e5ae920fb963f39063e7a615": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -3993,6 +4215,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4000,7 +4228,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -4012,7 +4240,7 @@
    "retry_may_help": true
   },
   "monad:0xba4dd672062de8feedb665dd4410658864483f1e": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_events_unread",
@@ -4039,6 +4267,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4046,7 +4280,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "partial",
     "method": "ok",
     "signature": "ok",
@@ -4058,7 +4292,7 @@
    "retry_may_help": false
   },
   "plasma:0x6c50b8ca8eeaa1c75dee5b5ea79772acabc92f48": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4073,6 +4307,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4080,7 +4320,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4089,10 +4329,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "plasma:0x061d8e131f26512348ee5fa42e2df1ba9d6505e9": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4107,6 +4347,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4114,7 +4360,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4123,10 +4369,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "plasma:0x888888888889758f76e7103c6cbf23abbf58f946": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4141,6 +4387,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4148,7 +4400,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4157,10 +4409,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "plasma:0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4175,6 +4427,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4182,7 +4440,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4191,10 +4449,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "plasma:0x42388213c6f56d7e1477632b58ae6bba9adeeea3": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -4215,6 +4473,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4222,7 +4486,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4234,7 +4498,7 @@
    "retry_may_help": false
   },
   "plasma:0x9b3ceb22cab2f1b9ace4cd3132c8a123552eda2c": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "executor_open",
@@ -4255,6 +4519,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4262,7 +4532,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4271,10 +4541,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "plasma:0x52aa899454998be5b000ad077a46bbe360f4e497": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4289,6 +4559,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4296,7 +4572,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4305,7 +4581,7 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "plasma:0xa9c251f8304b1b3fc2b9e8fcae78d94eff82ac66": {
    "status": "DISPUTED",
@@ -4327,6 +4603,12 @@
      "dimension": "reading",
      "effect": "decides",
      "detail": "the timelock score says no delay (0), the contract enforces its own timelock of 24 h (timelock())"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
@@ -4342,13 +4624,19 @@
    "retry_may_help": false
   },
   "plasma:0x6695c0f8706c5ace3bdf8995073179cca47926dc": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
      "detail": "this method hash has no version in data/method_versions.json"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     },
     {
      "code": "side_roles_not_covered",
@@ -4358,7 +4646,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4367,10 +4655,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0xbeeff033f34c046626b8d0a041844c5d1a5409dd": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4383,10 +4671,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4395,10 +4689,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x1f7d7550b1b028f7571e69a784071f0205fd2efa": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4413,6 +4707,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4420,7 +4720,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4429,10 +4729,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x8366a39cc670b4001a1121b8f6a443a643e40951": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4447,6 +4747,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4454,7 +4760,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4463,10 +4769,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x94bab9693ba2f6358507effcbd372b0660afff9d": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4487,6 +4793,12 @@
      "detail": "the admin is a contract the reader did not resolve to a key, a Safe or a timelock: its agreement with the score checks nothing"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4494,7 +4806,7 @@
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4506,7 +4818,7 @@
    "retry_may_help": false
   },
   "robinhood:0x000000007a1c8e570011eedf86a2a35593013cba": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4527,6 +4839,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4534,7 +4852,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4543,10 +4861,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0xde770c84fe66e063336b31737cfe9790f18c4087": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4567,6 +4885,12 @@
      "detail": "the scorer reads this configuration and publishes constants (data/scorer_pins.json)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4574,7 +4898,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "partial",
     "signature": "ok",
@@ -4586,7 +4910,7 @@
    "retry_may_help": false
   },
   "robinhood:0x544bf81c855ae84c1e8b65d5e38770898d01eee2": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4601,6 +4925,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4608,7 +4938,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4617,10 +4947,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x8271e06e5887fe5ba05234f5315c19f3ec90e8ad": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4635,6 +4965,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4642,7 +4978,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4651,10 +4987,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x00000000000014aa86c5d3c41765bb24e11bd701": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -4675,6 +5011,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4682,7 +5024,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4694,7 +5036,7 @@
    "retry_may_help": false
   },
   "robinhood:0x8bceaa40b9acdfaedf85adf4ff01f5ad6517937f": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -4715,6 +5057,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4722,7 +5070,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4734,7 +5082,7 @@
    "retry_may_help": false
   },
   "robinhood:0x9c3663fa9ab976e67b42939486ec4966cb41a0bb": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4749,6 +5097,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4756,7 +5110,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4765,10 +5119,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x925f92f055edb79c42b5d45e64a1b74143b90ea0": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4783,6 +5137,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4790,7 +5150,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4799,10 +5159,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x4472c69d299382f8847ebce4fc6ed8e295510e3e": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -4817,6 +5177,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4824,7 +5190,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4833,10 +5199,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x322f0929c4625ed5bad873c95208d54e1c003b2d": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -4857,6 +5223,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4864,7 +5236,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4876,7 +5248,7 @@
    "retry_may_help": false
   },
   "robinhood:0x12f190a9f9d7d37a250758b26824b97ce941bf54": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -4897,6 +5269,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4904,7 +5282,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4916,7 +5294,7 @@
    "retry_may_help": false
   },
   "robinhood:0x894e1ec2d74ffe5aef8dc8a9e84686accb964f2a": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -4937,6 +5315,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4944,7 +5328,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4956,7 +5340,7 @@
    "retry_may_help": false
   },
   "robinhood:0xe0444ef8bf4ed74f74fd73686e2ddf4c1c5591e8": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -4977,6 +5361,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -4984,7 +5374,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -4996,7 +5386,7 @@
    "retry_may_help": false
   },
   "robinhood:0x86923f96303d656e4aa86d9d42d1e57ad2023fdc": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -5017,6 +5407,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5024,7 +5420,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5036,7 +5432,7 @@
    "retry_may_help": false
   },
   "robinhood:0x99347d5f70d3838763f6bddcf80304c8aa953b57": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5049,10 +5445,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5061,10 +5463,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x37788ff0c1d4e45a7fe06bc7e71e0cc00121d0a8": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5077,10 +5479,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5089,10 +5497,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0xbeeff0fb1dc19344a87b8479dab60a2e16160737": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5105,10 +5513,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5117,10 +5531,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x026df18fbd2a7639089d0a16293383ec687a5ca1": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5139,10 +5553,16 @@
      "dimension": "method",
      "effect": "degrades",
      "detail": "the scorer reads this configuration and publishes constants (data/scorer_pins.json)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "partial",
     "signature": "ok",
@@ -5154,7 +5574,7 @@
    "retry_may_help": false
   },
   "robinhood:0x65dc90cd3a0bcde967c8ae6019d6790b616e78f7": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5173,10 +5593,16 @@
      "dimension": "method",
      "effect": "degrades",
      "detail": "the scorer reads this configuration and publishes constants (data/scorer_pins.json)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "partial",
     "signature": "ok",
@@ -5188,7 +5614,7 @@
    "retry_may_help": false
   },
   "robinhood:0xe129d4cb2d454c4acfac909d1576453a9b835f61": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5207,10 +5633,16 @@
      "dimension": "method",
      "effect": "degrades",
      "detail": "the scorer reads this configuration and publishes constants (data/scorer_pins.json)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "partial",
     "signature": "ok",
@@ -5222,7 +5654,7 @@
    "retry_may_help": false
   },
   "robinhood:0x23a19d23e89166adedbdcb432518ab01e4272d94": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5243,6 +5675,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5250,7 +5688,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5262,7 +5700,7 @@
    "retry_may_help": false
   },
   "robinhood:0xbd0d173eeb87d57a09521c24388a12789f33ba96": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5283,6 +5721,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5290,7 +5734,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5302,7 +5746,7 @@
    "retry_may_help": false
   },
   "robinhood:0x1232813bdd40aa9d53066a880de78a4be70b90fd": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5323,6 +5767,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5330,7 +5780,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5342,7 +5792,7 @@
    "retry_may_help": false
   },
   "robinhood:0x1a07cc4bd17e0118bdb54d70990d2158abad7a2d": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5363,6 +5813,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5370,7 +5826,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5382,7 +5838,7 @@
    "retry_may_help": false
   },
   "robinhood:0xdf8755334ce7a73ccf6b581c02ea649ae3e864b3": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5403,6 +5859,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5410,7 +5872,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5422,7 +5884,7 @@
    "retry_may_help": false
   },
   "robinhood:0xf0ce991ea4a0d2400a4ab49b20ae333f6dce3de9": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5443,6 +5905,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5450,7 +5918,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5462,7 +5930,7 @@
    "retry_may_help": false
   },
   "robinhood:0xe0c4ceb92d08ca985bb70fe0a22feb121a9854a8": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -5489,6 +5957,12 @@
      "detail": "the scorer reads this configuration and publishes constants (data/scorer_pins.json)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5496,7 +5970,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "partial",
     "signature": "ok",
@@ -5508,7 +5982,7 @@
    "retry_may_help": false
   },
   "robinhood:0x4b37359bf291abe8453692db58d515a8b013dca9": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -5535,6 +6009,12 @@
      "detail": "the scorer reads this configuration and publishes constants (data/scorer_pins.json)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5542,7 +6022,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "partial",
     "signature": "ok",
@@ -5554,7 +6034,7 @@
    "retry_may_help": false
   },
   "robinhood:0x83341f891f898cb5e0cacc8a70501bba83d9cecf": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5575,6 +6055,12 @@
      "detail": "the scorer reads this configuration and publishes constants (data/scorer_pins.json)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5582,7 +6068,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "partial",
     "signature": "ok",
@@ -5594,7 +6080,7 @@
    "retry_may_help": false
   },
   "robinhood:0xa203a21dccb461e415daa342e8e635b6cee0ccb3": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5615,6 +6101,12 @@
      "detail": "the scorer reads this configuration and publishes constants (data/scorer_pins.json)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5622,7 +6114,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "partial",
     "signature": "ok",
@@ -5634,7 +6126,7 @@
    "retry_may_help": false
   },
   "robinhood:0xee27d5ae494300902d90454e8630a3f1c68c9c52": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -5661,6 +6153,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5668,7 +6166,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5680,7 +6178,7 @@
    "retry_may_help": false
   },
   "robinhood:0x6f475642a6e85809b1c36fa62763669b1b48dd5b": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5701,6 +6199,12 @@
      "detail": "the admin is a contract the reader did not resolve to a key, a Safe or a timelock: its agreement with the score checks nothing"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5708,7 +6212,7 @@
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5720,7 +6224,7 @@
    "retry_may_help": false
   },
   "robinhood:0xc39161c743d0307eb9bcc9fef03eeb9dc4802de7": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5741,6 +6245,12 @@
      "detail": "the admin is a contract the reader did not resolve to a key, a Safe or a timelock: its agreement with the score checks nothing"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5748,7 +6258,7 @@
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5760,7 +6270,7 @@
    "retry_may_help": false
   },
   "robinhood:0xe1844c5d63a9543023008d332bd3d2e6f1fe1043": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5781,6 +6291,12 @@
      "detail": "the admin is a contract the reader did not resolve to a key, a Safe or a timelock: its agreement with the score checks nothing"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5788,7 +6304,7 @@
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5800,7 +6316,7 @@
    "retry_may_help": false
   },
   "robinhood:0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5815,6 +6331,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5822,7 +6344,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5831,10 +6353,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0xe51960f1b45f1c9fb6d166e6a884f866fc70433b": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5849,6 +6371,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5856,7 +6384,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5865,20 +6393,26 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x292fc50e4eb66c3f6514b9e402dbc25961824d62": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
      "detail": "this method hash has no version in data/method_versions.json"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5887,10 +6421,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x0dc846db6a4ec7b5a3e542f7db88049e9add2541": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5905,6 +6439,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5912,7 +6452,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5921,10 +6461,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x159a113e012593d9b3cc63ad45e30f0467e13ef3": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5945,6 +6485,12 @@
      "detail": "the admin is a contract the reader did not resolve to a key, a Safe or a timelock: its agreement with the score checks nothing"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5952,7 +6498,7 @@
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5964,7 +6510,7 @@
    "retry_may_help": false
   },
   "robinhood:0x87673a619fc4f3fc08068a0bb04f60aa2d04ca62": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -5979,6 +6525,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -5986,7 +6538,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -5995,7 +6547,7 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x1195c074f898b7644ba732407619c9804dfe6dce": {
    "status": "DISPUTED",
@@ -6011,6 +6563,12 @@
      "dimension": "reading",
      "effect": "decides",
      "detail": "the score says one key does everything (2), the live read finds a Safe 4-of-6 via EIP-1967 admin -> ProxyAdmin owner(); the multisig score says no real multisig"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     },
     {
      "code": "side_roles_not_covered",
@@ -6032,7 +6590,7 @@
    "retry_may_help": false
   },
   "robinhood:0x02a84c1b3bbd7401a5f7fa98a384ebc70bb5749e": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -6053,6 +6611,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -6060,7 +6624,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6072,7 +6636,7 @@
    "retry_may_help": false
   },
   "robinhood:0xbeeff039907422219fb367e525954ddc092854d9": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6085,10 +6649,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6097,10 +6667,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0xbeefff136e3684273e6aa75a1669b784b373a4fd": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6113,10 +6683,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6125,10 +6701,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0xfd2fd4b046136b540a56c11c75ac679ae7d1db24": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -6155,6 +6731,12 @@
      "detail": "the scorer reads this configuration and publishes constants (data/scorer_pins.json)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -6162,7 +6744,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "partial",
     "signature": "ok",
@@ -6174,7 +6756,7 @@
    "retry_may_help": false
   },
   "robinhood:0xd540f47f214dc7d6d244e62a6ae7e06b586ef44a": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6189,6 +6771,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -6196,7 +6784,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6205,10 +6793,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x9d53d5e3bd5e8d4cbfa6db1ca238aea02e651010": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6223,6 +6811,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -6230,7 +6824,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6239,10 +6833,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x7f03effbd7ceb22a3f80dd468f67ef27826acd85": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6257,6 +6851,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -6264,7 +6864,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6273,10 +6873,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0xf28704c691290547924e2129d407da36bda8ce0f": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6291,6 +6891,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -6298,7 +6904,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6307,10 +6913,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x14b107cf534239c59571b066cb6497a321da897c": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "admin_members_not_weighed",
@@ -6331,6 +6937,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -6338,7 +6950,7 @@
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6350,13 +6962,19 @@
    "retry_may_help": false
   },
   "robinhood:0xd5c6c79692715145098a65d1eb1f2a10c524f8e8": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
      "dimension": "method",
      "effect": "info",
      "detail": "this method hash has no version in data/method_versions.json"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     },
     {
      "code": "side_roles_not_covered",
@@ -6366,7 +6984,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6375,10 +6993,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x1ac9db4a2608ba45d6127b1737949b51bb54b7f3": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6399,6 +7017,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -6406,7 +7030,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6415,10 +7039,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x16494a80e08bcb9285d87b67149d7b01774d82f8": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6439,6 +7063,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -6446,7 +7076,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6455,10 +7085,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0xb24b143ad6bb5be9559ccc75f34a2261b7456904": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6479,6 +7109,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -6486,7 +7122,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6495,10 +7131,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x128a800cbc615cc110bff16e475865c67631603a": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6519,6 +7155,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -6526,7 +7168,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6535,10 +7177,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0x5c98b2d892b37c9a1d3b69472bddc172a64cdc09": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6553,6 +7195,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -6560,7 +7208,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6569,10 +7217,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0xd01c774d4a66408326bc65728ac5ae5aaf004032": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6587,6 +7235,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -6594,7 +7248,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6603,10 +7257,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0xfe7e25de55e5cbbecccb661f3679f873f72b9b0d": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6627,6 +7281,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -6634,7 +7294,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6643,10 +7303,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "robinhood:0xd42174d3db28b0fa2bd25381c3521b18ae9db490": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -6667,6 +7327,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -6674,7 +7340,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6686,7 +7352,7 @@
    "retry_may_help": false
   },
   "solana:JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6705,10 +7371,16 @@
      "dimension": "reading",
      "effect": "degrades",
      "detail": "the admin is a program-derived address: the reader names it and cannot show who controls it"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6720,7 +7392,7 @@
    "retry_may_help": false
   },
   "solana:7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6733,10 +7405,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6745,10 +7423,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:7sf3tcWm58vhtkJMwuw2P3T6UBX7UE5VKxPMnXJUZ1Hn": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6761,10 +7439,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6773,10 +7457,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:dRiftyHA39MWEi3m9aunc5MzRF1JYuBsbn6VPcn33UH": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6789,10 +7473,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6801,10 +7491,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6817,10 +7507,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6829,10 +7525,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:4qp6Fx6tnZkY5Wropq9wUYgtFxXKwE6viZxFHg3rdAG8": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6845,10 +7541,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6857,10 +7559,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:GKnHiWh3RRrE1zsNzWxRkomymHc374TvJPSTv2wPeYdB": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6873,10 +7575,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6885,10 +7593,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:H4ND9aYttUVLFmNypZqLjZ52FYiGvdEB45GmwNoKEjTj": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6901,10 +7609,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6913,10 +7627,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:7s1da8DduuBFqGra5bJBjpnvL5E9mGzCuMk1Qkh4or2Z": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6929,10 +7643,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6941,10 +7661,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:ADyA8hdefvWN2dbGGWFotbzWxrAvLW83WG6QCVXvJKqw": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6957,10 +7677,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -6969,10 +7695,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -6991,10 +7717,16 @@
      "dimension": "reading",
      "effect": "degrades",
      "detail": "the admin is a program-derived address: the reader names it and cannot show who controls it"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7006,7 +7738,7 @@
    "retry_may_help": false
   },
   "solana:2LecshUwdy9xi7meFgHtFJQNSKk4KdTrcpvaB56dP2NQ": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7019,10 +7751,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7031,10 +7769,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:8szGkuLTAux9XMgZ2vtY39jVSowEcpBfFfD8hXSEqdGC": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7053,10 +7791,16 @@
      "dimension": "reading",
      "effect": "degrades",
      "detail": "the admin is a program-derived address: the reader names it and cannot show who controls it"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7068,7 +7812,7 @@
    "retry_may_help": false
   },
   "solana:So1endDq2YkqhipRh3WViPa8hdiSpxWy6z3Z6tMCpAo": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7081,10 +7825,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7093,10 +7843,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:SPoo1Ku8WFXoNDMHPsrGSTSG1Y47rzgn41SLUNakuHy": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7115,10 +7865,16 @@
      "dimension": "reading",
      "effect": "degrades",
      "detail": "the admin is a program-derived address: the reader names it and cannot show who controls it"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7130,7 +7886,7 @@
    "retry_may_help": false
   },
   "solana:Jito4APyf642JPZPx3hGc6WWJ8zPKtRbRs4P815Awbb": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7149,10 +7905,16 @@
      "dimension": "reading",
      "effect": "degrades",
      "detail": "the admin is a program-derived address: the reader names it and cannot show who controls it"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7164,7 +7926,7 @@
    "retry_may_help": false
   },
   "solana:5ocnV1qiCgaQR8Jb8xWnVbApfaygJ8tNoZfgPwsgx9kx": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7183,10 +7945,16 @@
      "dimension": "reading",
      "effect": "degrades",
      "detail": "the admin is a program-derived address: the reader names it and cannot show who controls it"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7198,7 +7966,7 @@
    "retry_may_help": false
   },
   "solana:SP12tWFxD9oJsVWNavTTBZvMbA6gkAmxtVgxdqvyvhY": {
-   "status": "PARTIAL",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7217,10 +7985,16 @@
      "dimension": "reading",
      "effect": "degrades",
      "detail": "the admin is a program-derived address: the reader names it and cannot show who controls it"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "partial",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7232,7 +8006,7 @@
    "retry_may_help": false
   },
   "solana:USXyiSTsPEWz55pSK7sZoUL79ntoVGQbaTDT57tH6bx": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7245,10 +8019,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7257,10 +8037,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:Gmso1uvJnLbawvw7yezdfCDcPydwW2s2iqG3w6MDucLo": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7273,10 +8053,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7285,10 +8071,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:1oopBoJG58DgkUVKkEzKgyG9dvRmpgeEm1AVjoHkF78": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7301,10 +8087,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7313,10 +8105,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:HumaXepHnjaRCpjYTokxY4UtaJcmx41prQ8cxGmFC5fn": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7329,10 +8121,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7341,10 +8139,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:FL3X2pRsQ9zHENpZSKDRREtccwJuei8yg9fwDu9UN69Q": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7357,10 +8155,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7369,10 +8173,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:ExponentnaRg3CQbW6dqQNZKXp7gtZ9DGMp1cwC4HAS7": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7385,10 +8189,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7397,10 +8207,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:FLASH6Lo6h3iasJKWDs2F8TkW2UKf3s15C8PMGuVfgBn": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7413,10 +8223,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7425,10 +8241,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "solana:sSo1iU21jBrU9VaJ8PJib1MtorefUV4fzC9GURa2KNn": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7441,10 +8257,16 @@
      "dimension": "financial_exposure",
      "effect": "info",
      "detail": "no source figures the money behind this contract"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7453,10 +8275,10 @@
     "financial_exposure": "unverified",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "tempo:0xcccccccc00000000000000000000000000000001": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7471,6 +8293,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -7478,7 +8306,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7487,10 +8315,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "tempo:0x20c000000000000000000000b9537d11c60e8b50": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -7511,6 +8339,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -7518,7 +8352,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7530,7 +8364,7 @@
    "retry_may_help": false
   },
   "tempo:0x20c00000000000000000000014f22ca97301eb73": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -7551,6 +8385,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -7558,7 +8398,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7570,7 +8410,7 @@
    "retry_may_help": false
   },
   "tempo:0x20c0000000000000000000000000000000000000": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -7591,6 +8431,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -7598,7 +8444,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7610,7 +8456,7 @@
    "retry_may_help": false
   },
   "tempo:0x20c0000000000000000000003158081efd85bfc2": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -7631,6 +8477,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -7638,7 +8490,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7650,7 +8502,7 @@
    "retry_may_help": false
   },
   "tempo:0x20c000000000000000000000c412ec89d0c08be5": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -7671,6 +8523,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -7678,7 +8536,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7690,7 +8548,7 @@
    "retry_may_help": false
   },
   "tempo:0x20c00000000000000000000058d0b8b2cfdb358c": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -7711,6 +8569,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -7718,7 +8582,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7730,7 +8594,7 @@
    "retry_may_help": false
   },
   "tempo:0x20c0000000000000000000006fd9a167923ba194": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -7751,6 +8615,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -7758,7 +8628,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7770,7 +8640,7 @@
    "retry_may_help": false
   },
   "tempo:0x20c0000000000000000000001621e21f71cf12fb": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -7791,6 +8661,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -7798,7 +8674,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7810,7 +8686,7 @@
    "retry_may_help": false
   },
   "tempo:0x20c0000000000000000000000520792dcccccccc": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "independent_read_unreadable",
@@ -7831,6 +8707,12 @@
      "detail": "no source figures the money behind this contract"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -7838,7 +8720,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7850,7 +8732,7 @@
    "retry_may_help": false
   },
   "tempo:0x9a044ae05e5e6290dcf56afd69548565e957a626": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7863,10 +8745,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7875,10 +8763,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "tempo:0x83a1491f3e7f8daab8f787a631334b9ca7a87023": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7891,10 +8779,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7903,10 +8797,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "tempo:0xc609656ed9ef219c98c8e549bf729144f211f06e": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7919,10 +8813,16 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7931,10 +8831,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "tempo:0x10ee9aac980a180dd4dcfc96c746d60b0ea88f97": {
-   "status": "VERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7947,6 +8847,12 @@
      "dimension": "coverage",
      "effect": "info",
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
+    },
+    {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
     },
     {
      "code": "side_roles_not_covered",
@@ -7956,7 +8862,7 @@
     }
    ],
    "dimensions": {
-    "reading": "ok",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",
@@ -7965,10 +8871,10 @@
     "financial_exposure": "ok",
     "surveillance": "ok"
    },
-   "retry_may_help": false
+   "retry_may_help": true
   },
   "tempo:0xe80694d6fec5d676ad4b7d51478559be8cc54f3e": {
-   "status": "UNVERIFIED",
+   "status": "STALE",
    "reasons": [
     {
      "code": "method_version_unregistered",
@@ -7995,6 +8901,12 @@
      "detail": "no pause reading for this contract: it has no paused() / isPaused(), or the RPC did not answer for it (the reader cannot tell the two apart)"
     },
     {
+     "code": "score_stale",
+     "dimension": "reading",
+     "effect": "decides",
+     "detail": "the on-chain score is stale (isStale)"
+    },
+    {
      "code": "side_roles_not_covered",
      "dimension": "coverage",
      "effect": "info",
@@ -8002,7 +8914,7 @@
     }
    ],
    "dimensions": {
-    "reading": "unverified",
+    "reading": "stale",
     "coverage": "ok",
     "method": "ok",
     "signature": "ok",

@@ -16,9 +16,9 @@
 - **Safe RemovedOwner** ethereum-l1 0x6906…4472 (6.5 d): RemovedOwner 0xDed9…A981 (redstone_feed_admin)
 - **Safe RemovedOwner** ethereum-l1 0x6906…4472 (6.5 d): RemovedOwner 0xeCad…66B1 (redstone_feed_admin)
 - **Safe RemovedOwner** ethereum-l1 0x6906…4472 (6.5 d): RemovedOwner 0x52ac…5e6d (redstone_feed_admin)
-- **Safe AddedOwner** ethereum-l1 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (6.3 d): AddedOwner 0x6799…a17B (midas_default_admin)
-- **Safe ChangedThreshold** ethereum-l1 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (6.3 d): ChangedThreshold 2 (midas_default_admin)
-- **Safe RemovedOwner** ethereum-l1 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (6.3 d): RemovedOwner 0xC50B…6880 (midas_default_admin)
+- **Safe AddedOwner** ethereum-l1 0xB608…7E89 (6.3 d): AddedOwner 0x6799…a17B (midas_default_admin)
+- **Safe ChangedThreshold** ethereum-l1 0xB608…7E89 (6.3 d): ChangedThreshold 2 (midas_default_admin)
+- **Safe RemovedOwner** ethereum-l1 0xB608…7E89 (6.3 d): RemovedOwner 0xC50B…6880 (midas_default_admin)
 - **queued operation executable** plasma 0x52Aa899454998Be5b000Ad077a46Bbe360F4e497 (4.3 d): parameter change: updateUserBorrowConfigs((address,address,uint8,uint256,uint256,uint256,uint256)[]) via plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract)
 
 ### Something happened: read before trusting the score (32)
@@ -35,16 +35,16 @@
 - **Safe RemovedOwner** ethereum-l1 0x6906…4472 (6.5 d): RemovedOwner 0xDed9…A981 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe RemovedOwner** ethereum-l1 0x6906…4472 (6.5 d): RemovedOwner 0xeCad…66B1 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe RemovedOwner** ethereum-l1 0x6906…4472 (6.5 d): RemovedOwner 0x52ac…5e6d (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** ethereum-l1 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (6.3 d): AddedOwner 0x6799…a17B (midas_default_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe ChangedThreshold** ethereum-l1 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (6.3 d): ChangedThreshold 2 (midas_default_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** ethereum-l1 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (6.3 d): RemovedOwner 0xC50B…6880 (midas_default_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** ethereum-l1 0xB608…7E89 (6.3 d): AddedOwner 0x6799…a17B (midas_default_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe ChangedThreshold** ethereum-l1 0xB608…7E89 (6.3 d): ChangedThreshold 2 (midas_default_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** ethereum-l1 0xB608…7E89 (6.3 d): RemovedOwner 0xC50B…6880 (midas_default_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **queued operation executable** plasma 0x52Aa899454998Be5b000Ad077a46Bbe360F4e497 (4.3 d): parameter change: updateUserBorrowConfigs((address,address,uint8,uint256,uint256,uint256,uint256)[]) via plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
 - **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (2.0 d): AddedOwner 0x98a6…F4BF (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (2.0 d): AddedOwner 0x7731…8308 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (2.0 d): AddedOwner 0x4423…8905 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (2.0 d): AddedOwner 0x144e…FC9b (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (2.0 d): AddedOwner 0x6C64…e0Fa (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe ChangedThreshold** base 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (2.0 d): ChangedThreshold 2 (midas_default_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe ChangedThreshold** base 0xB608…7E89 (2.0 d): ChangedThreshold 2 (midas_default_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe RemovedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (2.0 d): RemovedOwner 0x7474…7863 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe RemovedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (2.0 d): RemovedOwner 0x9b2C…B578 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe RemovedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (2.0 d): RemovedOwner 0x3476…a137 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
@@ -66,7 +66,7 @@
 - **Safe module to identify** robinhood 0x1195c074f898b7644ba732407619c9804dfe6dce (7.5 d): 0x5a25…afd8: zodiac-module, owned by the Safe itself. To do: say what this module does and who controls it; a module executes without the t-of-n. (second_opinion.json modules_detail)
 - **second opinion disagrees** robinhood 0x1195c074f898b7644ba732407619c9804dfe6dce (7.5 d): the score says one key does everything (2), the live read finds a Safe 4-of-6 via EIP-1967 admin -> ProxyAdmin owner(); the multisig score says no real multisig (0), the live read finds a Safe 4-of-6 via EIP-1967 admin -> ProxyAdmin owner(). To do: review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json. (second_opinion.json disagreements)
 - **second opinion disagrees** hyperliquid 0x393d0b87ed38fc779fd9611144ae649ba6082109 (3.0 d): the score says one key does everything (10), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(); the multisig score says no real multisig (0), the live read finds a Safe 4-of-8 via EIP-1967 admin -> ProxyAdmin owner(). To do: review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json. (second_opinion.json disagreements)
-- **timelock queue unread** hyperliquid 0xc5ded4f7f53919c714059a17d31371ae847e23d2 (2.3 d): hyperliquid timelock 0xc5de…23d2, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32005, 'message': 'rate limited'}). To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
+- **timelock queue unread** hyperliquid 0xc5de…23d2 (2.3 d): hyperliquid timelock 0xc5de…23d2, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32005, 'message': 'rate limited'}). To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 - **timelock queue unread** arbitrum 0x3fb4d38ea7ec20d91917c09591490eeda38cf88a (1.5 d): arbitrum timelock 0x3fb4…f88a, found by the independent reader (1 tracked contract): UNREAD (RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/ar. To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 - **timelock queue unread** arbitrum 0x4d6ce4f4498d59eed397bcbc687805a07f9b2346 (1.5 d): arbitrum timelock 0x4d6c…2346, found by the independent reader (1 tracked contract): UNREAD (RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/ar. To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 - **timelock queue unread** arbitrum 0x5f5e4892bab94d94dc57a3edea3c138167c4df0f (1.5 d): arbitrum timelock 0x5f5e…df0f, found by the independent reader (1 tracked contract): UNREAD (RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/ar. To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
@@ -87,7 +87,7 @@
 - **ACT NOW** Solana (Devnet): 26 targets, first entry already stale since 2026-12-23 22:37 UTC; oldest update 2026-12-14 22:37 UTC
 
 ## Safe authority changes, last 7 days
-- ethereum-l1: ChangedThreshold 2 on 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (midas_default_admin), tx a085bbfe5d80d8bcb396b74b6cc9dd93fa451524f273f3ebae1466757277294e
+- ethereum-l1: ChangedThreshold 2 on 0xB608…7E89 (midas_default_admin), tx a085bbfe5d80d8bcb396b74b6cc9dd93fa451524f273f3ebae1466757277294e
 - ethereum-l1: ChangedThreshold 3 on 0x6906…4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
 - ethereum-l1: RemovedOwner 0x7474…7863 on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
 - ethereum-l1: AddedOwner 0x98a6…F4BF on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
@@ -100,8 +100,8 @@
 - ethereum-l1: RemovedOwner 0x57af…fa71 on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
 - ethereum-l1: AddedOwner 0x6C64…e0Fa on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
 - ethereum-l1: RemovedOwner 0x2E15…845C on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
-- ethereum-l1: RemovedOwner 0xC50B…6880 on 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (midas_default_admin), tx a085bbfe5d80d8bcb396b74b6cc9dd93fa451524f273f3ebae1466757277294e
-- ethereum-l1: AddedOwner 0x6799…a17B on 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (midas_default_admin), tx a085bbfe5d80d8bcb396b74b6cc9dd93fa451524f273f3ebae1466757277294e
+- ethereum-l1: RemovedOwner 0xC50B…6880 on 0xB608…7E89 (midas_default_admin), tx a085bbfe5d80d8bcb396b74b6cc9dd93fa451524f273f3ebae1466757277294e
+- ethereum-l1: AddedOwner 0x6799…a17B on 0xB608…7E89 (midas_default_admin), tx a085bbfe5d80d8bcb396b74b6cc9dd93fa451524f273f3ebae1466757277294e
 - ethereum-l1: RemovedOwner 0xDed9…A981 on 0x6906…4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
 - ethereum-l1: AddedOwner 0x7355…0637 on 0x6906…4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
 - ethereum-l1: RemovedOwner 0xeCad…66B1 on 0x6906…4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf

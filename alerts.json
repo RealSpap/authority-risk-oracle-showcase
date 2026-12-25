@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-25T07:20:37Z",
- "run_utc": "2026-12-25T07:00:58Z",
+ "evaluated_utc": "2026-12-25T13:24:28Z",
+ "run_utc": "2026-12-25T13:01:08Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,29 +34,29 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 34382477.242326126,
+   "tvl_usd": 33854610.098896086,
    "first_seen": "2026-12-24T13:20:29Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 73170901,
-    "oracle_read_at": 1798182192,
+    "oracle_block": 73192901,
+    "oracle_read_at": 1798203817,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 54824403,
-     "block_end": null,
-     "read_gap_seconds": 747,
-     "since_score_push_seconds": 900715
+     "block_start": 54846614,
+     "block_end": 54846625,
+     "read_gap_seconds": 967,
+     "since_score_push_seconds": 922560
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 73170901",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 73192901",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-25T01:01:01Z",
+   "previous_run": "2026-12-25T07:00:58Z",
    "notified": true
   },
   {
@@ -67,29 +67,29 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 617633967.8580453,
+   "tvl_usd": 609319750.8567798,
    "first_seen": "2026-12-22T00:46:58Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 73170901,
-    "oracle_read_at": 1798182192,
+    "oracle_block": 73192901,
+    "oracle_read_at": 1798203817,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 54824403,
-     "block_end": null,
-     "read_gap_seconds": 753,
-     "since_score_push_seconds": 900721
+     "block_start": 54846614,
+     "block_end": 54846625,
+     "read_gap_seconds": 971,
+     "since_score_push_seconds": 922564
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73170901",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73192901",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-25T01:01:01Z",
+   "previous_run": "2026-12-25T07:00:58Z",
    "notified": true
   },
   {
@@ -100,7 +100,7 @@
    "title": "Fluid Lending",
    "score": 59,
    "delta": 0,
-   "tvl_usd": 22692827.638753112,
+   "tvl_usd": 22708283.950048365,
    "first_seen": "2026-12-20T19:17:40Z",
    "new": false,
    "evidence": [
@@ -119,23 +119,23 @@
    ],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 42344208,
-    "oracle_read_at": 1798182084,
+    "oracle_block": 42365812,
+    "oracle_read_at": 1798203686,
     "composite": 59,
     "previous_composite": 59,
     "score_last_updated": 1797283460,
     "second_opinion": {
      "kind": "timelock",
      "path": "EIP-1967 admin",
-     "block_start": 41206475,
-     "block_end": 41206487,
-     "read_gap_seconds": 917,
-     "since_score_push_seconds": 899541
+     "block_start": 41228320,
+     "block_end": 41228331,
+     "read_gap_seconds": 1159,
+     "since_score_push_seconds": 921385
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 42344208",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x52aa899454998be5b000ad077a46bbe360f4e497 --rpc-url https://testnet-rpc.plasma.to --block 42365812",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-25T01:01:01Z",
+   "previous_run": "2026-12-25T07:00:58Z",
    "notified": true
   }
  ],
@@ -148,11 +148,11 @@
    "target": "0x52aa899454998be5b000ad077a46bbe360f4e497",
    "title": "Fluid Lending",
    "first_seen": "2026-12-20T19:17:40Z",
-   "last_seen": "2026-12-25T07:20:37Z",
-   "times": 62,
+   "last_seen": "2026-12-25T13:24:28Z",
+   "times": 63,
    "score": 59,
    "delta": 0,
-   "tvl_usd": 22692827.638753112
+   "tvl_usd": 22708283.950048365
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
@@ -162,11 +162,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-12-22T00:46:58Z",
-   "last_seen": "2026-12-25T07:20:37Z",
-   "times": 244,
+   "last_seen": "2026-12-25T13:24:28Z",
+   "times": 245,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 617633967.8580453
+   "tvl_usd": 609319750.8567798
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
@@ -176,11 +176,11 @@
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
    "first_seen": "2026-12-24T13:20:29Z",
-   "last_seen": "2026-12-25T07:20:37Z",
-   "times": 267,
+   "last_seen": "2026-12-25T13:24:28Z",
+   "times": 268,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 34382477.242326126
+   "tvl_usd": 33854610.098896086
   },
   {
    "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|robinhood:0x94bab9693ba2f6358507effcbd372b0660afff9d",

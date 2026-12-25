@@ -7,15 +7,15 @@
 - **timelock queue unread** ethereum 0x6d903f6003cca6255D85CcA4D3B5E5146dC33925 (9.5 d): Compound Governance Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks 
 - **timelock queue unread** ethereum 0xE6841D92B0C345144506576eC13ECf5103aC7f49 (9.5 d): Arbitrum L1 Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks 
 - **timelock queue unread** ethereum 0xE8Dc0Fab349EA169283C48Ccfd09d797E6DB7c94 (9.5 d): Ethena Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks 
-- **Safe AddedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): AddedOwner 0x7355…0637 (redstone_feed_admin)
-- **Safe AddedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): AddedOwner 0x0938…7137 (redstone_feed_admin)
-- **Safe AddedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): AddedOwner 0x316A…Ccb9 (redstone_feed_admin)
-- **Safe AddedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): AddedOwner 0xfCB2…8281 (redstone_feed_admin)
-- **Safe AddedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): AddedOwner 0x2b8f…a255 (redstone_feed_admin)
-- **Safe ChangedThreshold** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): ChangedThreshold 3 (redstone_feed_admin)
-- **Safe RemovedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): RemovedOwner 0xDed9…A981 (redstone_feed_admin)
-- **Safe RemovedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): RemovedOwner 0xeCad…66B1 (redstone_feed_admin)
-- **Safe RemovedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): RemovedOwner 0x52ac…5e6d (redstone_feed_admin)
+- **Safe AddedOwner** ethereum-l1 0x6906…4472 (6.5 d): AddedOwner 0x7355…0637 (redstone_feed_admin)
+- **Safe AddedOwner** ethereum-l1 0x6906…4472 (6.5 d): AddedOwner 0x0938…7137 (redstone_feed_admin)
+- **Safe AddedOwner** ethereum-l1 0x6906…4472 (6.5 d): AddedOwner 0x316A…Ccb9 (redstone_feed_admin)
+- **Safe AddedOwner** ethereum-l1 0x6906…4472 (6.5 d): AddedOwner 0xfCB2…8281 (redstone_feed_admin)
+- **Safe AddedOwner** ethereum-l1 0x6906…4472 (6.5 d): AddedOwner 0x2b8f…a255 (redstone_feed_admin)
+- **Safe ChangedThreshold** ethereum-l1 0x6906…4472 (6.5 d): ChangedThreshold 3 (redstone_feed_admin)
+- **Safe RemovedOwner** ethereum-l1 0x6906…4472 (6.5 d): RemovedOwner 0xDed9…A981 (redstone_feed_admin)
+- **Safe RemovedOwner** ethereum-l1 0x6906…4472 (6.5 d): RemovedOwner 0xeCad…66B1 (redstone_feed_admin)
+- **Safe RemovedOwner** ethereum-l1 0x6906…4472 (6.5 d): RemovedOwner 0x52ac…5e6d (redstone_feed_admin)
 - **Safe AddedOwner** ethereum-l1 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (6.3 d): AddedOwner 0x6799…a17B (midas_default_admin)
 - **Safe ChangedThreshold** ethereum-l1 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (6.3 d): ChangedThreshold 2 (midas_default_admin)
 - **Safe RemovedOwner** ethereum-l1 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (6.3 d): RemovedOwner 0xC50B…6880 (midas_default_admin)
@@ -26,15 +26,15 @@
 - **timelock queue unread** ethereum 0x6d903f6003cca6255D85CcA4D3B5E5146dC33925 (9.5 d): Compound Governance Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 - **timelock queue unread** ethereum 0xE6841D92B0C345144506576eC13ECf5103aC7f49 (9.5 d): Arbitrum L1 Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 - **timelock queue unread** ethereum 0xE8Dc0Fab349EA169283C48Ccfd09d797E6DB7c94 (9.5 d): Ethena Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **Safe AddedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): AddedOwner 0x7355…0637 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): AddedOwner 0x0938…7137 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): AddedOwner 0x316A…Ccb9 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): AddedOwner 0xfCB2…8281 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): AddedOwner 0x2b8f…a255 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe ChangedThreshold** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): ChangedThreshold 3 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): RemovedOwner 0xDed9…A981 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): RemovedOwner 0xeCad…66B1 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** ethereum-l1 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (6.5 d): RemovedOwner 0x52ac…5e6d (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** ethereum-l1 0x6906…4472 (6.5 d): AddedOwner 0x7355…0637 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** ethereum-l1 0x6906…4472 (6.5 d): AddedOwner 0x0938…7137 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** ethereum-l1 0x6906…4472 (6.5 d): AddedOwner 0x316A…Ccb9 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** ethereum-l1 0x6906…4472 (6.5 d): AddedOwner 0xfCB2…8281 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** ethereum-l1 0x6906…4472 (6.5 d): AddedOwner 0x2b8f…a255 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe ChangedThreshold** ethereum-l1 0x6906…4472 (6.5 d): ChangedThreshold 3 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** ethereum-l1 0x6906…4472 (6.5 d): RemovedOwner 0xDed9…A981 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** ethereum-l1 0x6906…4472 (6.5 d): RemovedOwner 0xeCad…66B1 (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** ethereum-l1 0x6906…4472 (6.5 d): RemovedOwner 0x52ac…5e6d (redstone_feed_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** ethereum-l1 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (6.3 d): AddedOwner 0x6799…a17B (midas_default_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe ChangedThreshold** ethereum-l1 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (6.3 d): ChangedThreshold 2 (midas_default_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe RemovedOwner** ethereum-l1 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (6.3 d): RemovedOwner 0xC50B…6880 (midas_default_admin). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
@@ -88,7 +88,7 @@
 
 ## Safe authority changes, last 7 days
 - ethereum-l1: ChangedThreshold 2 on 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (midas_default_admin), tx a085bbfe5d80d8bcb396b74b6cc9dd93fa451524f273f3ebae1466757277294e
-- ethereum-l1: ChangedThreshold 3 on 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
+- ethereum-l1: ChangedThreshold 3 on 0x6906…4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
 - ethereum-l1: RemovedOwner 0x7474…7863 on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
 - ethereum-l1: AddedOwner 0x98a6…F4BF on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
 - ethereum-l1: RemovedOwner 0x9b2C…B578 on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
@@ -102,14 +102,14 @@
 - ethereum-l1: RemovedOwner 0x2E15…845C on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
 - ethereum-l1: RemovedOwner 0xC50B…6880 on 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (midas_default_admin), tx a085bbfe5d80d8bcb396b74b6cc9dd93fa451524f273f3ebae1466757277294e
 - ethereum-l1: AddedOwner 0x6799…a17B on 0xB60842E9DaBCd1C52e354ac30E82a97661cB7E89 (midas_default_admin), tx a085bbfe5d80d8bcb396b74b6cc9dd93fa451524f273f3ebae1466757277294e
-- ethereum-l1: RemovedOwner 0xDed9…A981 on 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
-- ethereum-l1: AddedOwner 0x7355…0637 on 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
-- ethereum-l1: RemovedOwner 0xeCad…66B1 on 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
-- ethereum-l1: AddedOwner 0x0938…7137 on 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
-- ethereum-l1: RemovedOwner 0x52ac…5e6d on 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
-- ethereum-l1: AddedOwner 0x316A…Ccb9 on 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
-- ethereum-l1: AddedOwner 0xfCB2…8281 on 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
-- ethereum-l1: AddedOwner 0x2b8f…a255 on 0x6906F3a09BCc1b7cd3b0C8626724299618dF4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
+- ethereum-l1: RemovedOwner 0xDed9…A981 on 0x6906…4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
+- ethereum-l1: AddedOwner 0x7355…0637 on 0x6906…4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
+- ethereum-l1: RemovedOwner 0xeCad…66B1 on 0x6906…4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
+- ethereum-l1: AddedOwner 0x0938…7137 on 0x6906…4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
+- ethereum-l1: RemovedOwner 0x52ac…5e6d on 0x6906…4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
+- ethereum-l1: AddedOwner 0x316A…Ccb9 on 0x6906…4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
+- ethereum-l1: AddedOwner 0xfCB2…8281 on 0x6906…4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
+- ethereum-l1: AddedOwner 0x2b8f…a255 on 0x6906…4472 (redstone_feed_admin), tx a1602ddcb1b324e6b8b63817e3109fbff3ce916598ae7854f2af0b8e6e052aaf
 - not attempted: tempo (public RPC returned no control events); monad (public RPC caps eth_getLogs near 100 blocks); hyperliquid (public RPC rate-limits the query)
 
 ## Timelock queue

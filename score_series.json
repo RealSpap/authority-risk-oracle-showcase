@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-24T19:20:11Z",
+ "run_utc": "2026-12-25T01:20:54Z",
  "targets": 203,
  "moves_recorded": 71,
  "series": {
@@ -3031,14 +3031,14 @@
  },
  "calibration": {
   "window_days": 14,
-  "actions": 12,
+  "actions": 13,
   "excluded_undecoded": 0,
   "excluded_other_target": 0,
   "under_40": 5,
   "by_band": {
    "critical": 2,
    "weak": 3,
-   "moderate": 7,
+   "moderate": 8,
    "decent": 0,
    "strong": 0
   },
@@ -3149,6 +3149,15 @@
     "via": "slot 485307311",
     "tx": null,
     "score_then": 51,
+    "band_then": "moderate"
+   },
+   {
+    "kind": "upgrade executed",
+    "key": "robinhood:0x94bab9693ba2f6358507effcbd372b0660afff9d",
+    "t": "2026-12-25T01:14:41Z",
+    "via": "0x7b6283062e3c1e8d2faa65fe2501c8a17ff9f906",
+    "tx": null,
+    "score_then": 54,
     "band_then": "moderate"
    }
   ],

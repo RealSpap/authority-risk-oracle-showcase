@@ -1,10 +1,4 @@
-## Second opinion, 2026-12-25T01:14:41Z
-
-### 1 upgrade(s) executed since the previous run (2026-12-24T19:13:18Z)
-
-- **0x94bab9693ba2f6358507effcbd372b0660afff9d** on robinhood: implementation changed since the previous run: 0xabc46ea5f2f8528ab48785f445ff06d4eed6ce70 -> 0x7b6283062e3c1e8d2faa65fe2501c8a17ff9f906 (EIP-1967 implementation slot); the score reads who may upgrade, this is an upgrade that happened
-
-The code behind a tracked proxy changed: read what the new implementation does before trusting the score (the private pipeline's implementation check names the selectors added and dropped).
+## Second opinion, 2026-12-25T07:13:30Z
 
 ### 4 disagreement(s) with the published score
 

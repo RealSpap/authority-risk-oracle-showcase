@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-25T19:20:44Z",
+ "run_utc": "2026-12-26T01:20:31Z",
  "targets": 203,
  "moves_recorded": 71,
  "series": {
@@ -3031,27 +3031,18 @@
  },
  "calibration": {
   "window_days": 14,
-  "actions": 13,
+  "actions": 12,
   "excluded_undecoded": 0,
   "excluded_other_target": 0,
   "under_40": 5,
   "by_band": {
    "critical": 2,
    "weak": 3,
-   "moderate": 8,
+   "moderate": 7,
    "decent": 0,
    "strong": 0
   },
   "list": [
-   {
-    "kind": "upgrade executed",
-    "key": "robinhood:0x0dc846db6a4ec7b5a3e542f7db88049e9add2541",
-    "t": "2026-12-12T01:11:46Z",
-    "via": "0x3407740c9d892667e5ce3f45508b0cf8eea477ec",
-    "tx": null,
-    "score_then": 44,
-    "band_then": "moderate"
-   },
    {
     "kind": "admin changed (independent read)",
     "key": "solana:dRiftyHA39MWEi3m9aunc5MzRF1JYuBsbn6VPcn33UH",

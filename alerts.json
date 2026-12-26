@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-26T13:28:39Z",
- "run_utc": "2026-12-26T12:59:40Z",
+ "evaluated_utc": "2026-12-26T19:23:08Z",
+ "run_utc": "2026-12-26T19:01:07Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -25,41 +25,7 @@
   "a pause or Safe-activity state of this contract has not been readable for 3 days or more: what is shown is the last state read, not the current one",
   "a pause or Safe-activity state of this contract with money behind it has not been readable for 3 days or more"
  ],
- "active": [
-  {
-   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
-   "severity": "medium",
-   "chain": "Hyperliquid",
-   "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
-   "title": "Kinetiq kmHYPE",
-   "score": 4,
-   "delta": 0,
-   "tvl_usd": 33584074.58635138,
-   "first_seen": "2026-12-24T13:20:29Z",
-   "new": false,
-   "evidence": [],
-   "reading": {
-    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 73280757,
-    "oracle_read_at": 1798290243,
-    "composite": 4,
-    "previous_composite": 4,
-    "score_last_updated": 1797282224,
-    "second_opinion": {
-     "kind": "safe",
-     "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 54934704,
-     "block_end": null,
-     "read_gap_seconds": 1196,
-     "since_score_push_seconds": 1009215
-    },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://hyperliquid-testnet.drpc.org --block 73280757",
-    "reproduce_exact": false
-   },
-   "previous_run": "2026-12-26T01:00:55Z",
-   "notified": true
-  }
- ],
+ "active": [],
  "history": [
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",

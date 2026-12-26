@@ -235,23 +235,7 @@
    "status": "ok",
    "queued_events": 2,
    "latest_queued": 1797701588,
-   "pending": [
-    {
-     "block": 40725084,
-     "tx": "0xf2e3e8be5ac1021deb456f2e03f182f90cd47b4aa83c159263df295ccfbe4cf9",
-     "id": "0x3b64eaa6ebbd5ae590887c3424b30f5c80ffb876bc3e1fd4385a6ed7a6c4a1eb",
-     "index": 0,
-     "target": "0x52Aa899454998Be5b000Ad077a46Bbe360F4e497",
-     "value": 0,
-     "selector": "0x01b88f86",
-     "delay": 86400,
-     "signature": "updateUserBorrowConfigs((address,address,uint8,uint256,uint256,uint256,uint256)[])",
-     "calls": 2,
-     "ready_at": 1797787988,
-     "state": "ready",
-     "decoded": "parameter change"
-    }
-   ],
+   "pending": [],
    "recent": [
     {
      "block": 40725084,
@@ -264,7 +248,7 @@
      "delay": 86400,
      "signature": "updateUserBorrowConfigs((address,address,uint8,uint256,uint256,uint256,uint256)[])",
      "calls": 2,
-     "still_queued": true,
+     "still_queued": false,
      "queued_at": 1797701588,
      "decoded": "parameter change"
     }
@@ -333,7 +317,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 0,
    "window_blocks": 3000000,
-   "window_days_est": 4.7,
+   "window_days_est": 4.4,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x87673a619fc4f3fc08068a0bb04f60aa2d04ca62"
@@ -353,7 +337,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 86400,
    "window_blocks": 3000000,
-   "window_days_est": 4.9,
+   "window_days_est": 4.6,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x14b107cf534239c59571b066cb6497a321da897c"
@@ -373,7 +357,7 @@
    "log_rpc": "https://rpc.mainnet.chain.robinhood.com",
    "delay": 86400,
    "window_blocks": 3000000,
-   "window_days_est": 5.1,
+   "window_days_est": 4.3,
    "window_note": "bounded by the RPC budget: a queue event older than this window is not seen; an OpenZeppelin operation never expires",
    "governs": [
     "0x5c98b2d892b37c9a1d3b69472bddc172a64cdc09"
@@ -414,9 +398,9 @@
    ]
   }
  ],
- "discovered_utc": "2026-12-26T01:13:29Z",
+ "discovered_utc": "2026-12-26T13:21:24Z",
  "discovered": 16,
- "squads_utc": "2026-12-26T01:20:11Z",
+ "squads_utc": "2026-12-26T13:28:24Z",
  "not_shown": [
   "squads"
  ]

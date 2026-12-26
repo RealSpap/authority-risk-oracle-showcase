@@ -1,13 +1,12 @@
 # Authority risk digest, 2026-12-26 01:31 UTC
 
-## Needs a person, 2026-12-26T01:30:52Z: 34 item(s) (priority 1: 18, priority 2: 15, priority 3: 1); oldest 76.2 d
+## Needs a person, 2026-12-26T01:30:52Z: 33 item(s) (priority 1: 17, priority 2: 15, priority 3: 1); oldest 76.2 d
 
-### Overdue: 18 priority-1 item(s) waiting for more than 2 day(s), back in the alarm
+### Overdue: 17 priority-1 item(s) waiting for more than 2 day(s), back in the alarm
 - **timelock queue unread** ethereum 0x1a9C8182C09F50c8318d769245bEA52c32BE35BC (10.5 d): Uniswap Governance Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks 
 - **timelock queue unread** ethereum 0x6d903f6003cca6255D85CcA4D3B5E5146dC33925 (10.5 d): Compound Governance Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks 
 - **timelock queue unread** ethereum 0xE6841D92B0C345144506576eC13ECf5103aC7f49 (10.5 d): Arbitrum L1 Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks 
 - **timelock queue unread** ethereum 0xE8Dc0Fab349EA169283C48Ccfd09d797E6DB7c94 (10.5 d): Ethena Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks 
-- **queued operation executable** plasma 0x52Aa899454998Be5b000Ad077a46Bbe360F4e497 (5.3 d): parameter change: updateUserBorrowConfigs((address,address,uint8,uint256,uint256,uint256,uint256)[]) via plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract)
 - **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (3.0 d): AddedOwner 0x98a6…F4BF (eigenlayer)
 - **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (3.0 d): AddedOwner 0x7731…8308 (eigenlayer)
 - **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (3.0 d): AddedOwner 0x4423…8905 (eigenlayer)
@@ -22,12 +21,11 @@
 - **timelock queue unread** arbitrum 0x34d45e99f7D8c45ed05B5cA72D54bbD1fb3F98f0 (2.5 d): Arbitrum L2 Core Governor Timelock: UNREAD (RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/ar
 - **timelock queue unread** arbitrum 0xbFc1FECa8B09A5c5D3EFfE7429eBE24b9c09EF58 (2.5 d): Arbitrum L2 Treasury Timelock: UNREAD (RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/ar
 
-### Something happened: read before trusting the score (18)
+### Something happened: read before trusting the score (17)
 - **timelock queue unread** ethereum 0x1a9C8182C09F50c8318d769245bEA52c32BE35BC (10.5 d): Uniswap Governance Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 - **timelock queue unread** ethereum 0x6d903f6003cca6255D85CcA4D3B5E5146dC33925 (10.5 d): Compound Governance Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 - **timelock queue unread** ethereum 0xE6841D92B0C345144506576eC13ECf5103aC7f49 (10.5 d): Arbitrum L1 Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 - **timelock queue unread** ethereum 0xE8Dc0Fab349EA169283C48Ccfd09d797E6DB7c94 (10.5 d): Ethena Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **queued operation executable** plasma 0x52Aa899454998Be5b000Ad077a46Bbe360F4e497 (5.3 d): parameter change: updateUserBorrowConfigs((address,address,uint8,uint256,uint256,uint256,uint256)[]) via plasma timelock 0x4d6c…2346, found by the independent reader (1 tracked contract). To do: read the call before it lands. (pending_ops.json)
 - **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (3.0 d): AddedOwner 0x98a6…F4BF (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (3.0 d): AddedOwner 0x7731…8308 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (3.0 d): AddedOwner 0x4423…8905 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
@@ -104,21 +102,13 @@
 - 16 target(s) added since that snapshot are not fingerprinted yet (informational)
 
 ## Solana Squads v4 multisigs (members, threshold, time lock)
-- [CHANGED] 2yMoQqQrtbhq3nQ3wFoQQawWS65qcqUXcwHEYha4rshW (UPGRADE_MS): member added 3jmn…Qcbe (permissions 7); member added Ghsu…Z9Ak (permissions 7); member added HD9L…Kuc8 (permissions 7); member removed 5sFJ…Pwby; member removed 6W6q…VHWz; member removed 7zc8…g6iw
-- [CHANGED] 51smH7pBDKJDgmVnVks3gMWaPQFfmQ5s4Fc223yHcjuH (EXPONENT_MS): time lock (s) 14400 -> 36000
 - [CHANGED] 5JZFPx6Qkg9PAgYMn9wHWirsiEQBfeJuE667MWeRBLPN (REWARD_SUPER_MS): member added 86mC…iMLg (permissions 6); member added CjEM…LZKY (permissions 7); member added FbcW…vHW7 (permissions 7); member removed 6Li1…ueL9; member removed BWyV…1w9C
 - [CHANGED] 5Y93cxqp8rGtjDhxGkehewfhFdxLkrCfPDWookCGeASF (JL_ADMIN_MS, ADMIN_MS): member removed 4Sqa…4Jqp; threshold 5 -> 4
 - [CHANGED] 74QKjjvoSrq2cGqFzzQNN8ox3gomYS1mBwcLsbiYaH8j (ADMIN_MS): member added 6vRh…apm9 (permissions 7); member removed 3Cxn…MEMB; member removed FwZd…YJCX
-- [CHANGED] 7FCPipJWVbPbdHymVt1gJYwKciakkJz5GahdQySemvHk (UPGRADE_MS): member added 6vRh…apm9 (permissions 7); member removed 3Cxn…MEMB; member removed FwZd…YJCX
 - [CHANGED] 7VVPGwvWh37LyhL1tVm6pGUzm3S1u6p17H6ttT9ZEFex (DELEGATE_MS): member added DAk1…KiMf (permissions 7)
-- [CHANGED] 7qipzLR9j1JcvdxE1XJEFgvoyFmgBpgw5hMdHBMPcJtM (DRIFT_MS): member added 9m11…SGRT (permissions 7); member removed 3mpT…qAfS
 - [CHANGED] 8EujzwPFNhZ5m4Kpa2XtrumNgwCbhgWwny9YWLCKA5at (ADMIN_MS): member added 9B8q…ZuhX (permissions 7); member added 9qK8…rTH2 (permissions 7); member added Ghsu…Z9Ak (permissions 7); member removed 5sFJ…Pwby; member removed 6W6q…VHWz; member removed 7zc8…g6iw
-- [CHANGED] 8Sr4rQJL2aQT3EL97mbrk1T9VMw4pCS2mxMPp2QBzHQq (LULO_MS): member added 9uyE…Jiuy (permissions 7); member added ENbm…tNmU (permissions 7); member added Ggin…bCjh (permissions 7); member added GqRN…1qYz (permissions 7); member added HKzQ…Yhz5 (permissions 7); member removed 2dMW…AYPT; member removed 2fqV…uiBD; member removed 5c9e…A2A4; member removed 6r76…So9G; member removed 9RDE…g8RZ; member removed At3T…MWTh; member removed BQZ9…JUpk; member removed DvJu…KPZk
-- [CHANGED] AEb1u8FK8EuXLcPtprCy8s4NkqBNoP5mfbuEEop2dJGf (SOLSTICE_MS): member added 5kVC…SK1G (permissions 7); member added GG2k…Ub8E (permissions 7)
-- [CHANGED] BQsDWkL417U4tVE2sDnPks469pKdm6YzFgKH77doiEjF (UPGRADE_MS): member added 3bt2…mXvi (permissions 2); member added 4NJC…89jj (permissions 2); member added 6M7B…99HV (permissions 2); member added CjEM…LZKY (permissions 5); member added E2T3…iUet (permissions 2); member removed 2NfC…7gXb; member removed 62E2…K8mn; member removed 6Li1…ueL9; member removed 744y…9Npk; member removed 9FtD…ZMn4; member removed F1FS…gDN9
 - [CHANGED] EFZxQRB58g7nTYw6bag8sJYXn7wUWHoKt3AcCNzHbe24 (SCOPE_ADMIN_MS, KLIQUIDITY_SCOPE_ADMIN_MS): time lock (s) 0 -> 1800
 - [CHANGED] HvYoRSJdVcj6WRWV57yLu2Vmwh1ccqJRdkCwhNsSfRu4 (ADMIN_MS): time lock (s) 0 -> 21600
-- [CHANGED] J3mJ3wz6xkVUk3T8qHnuAYNxsRH3ixHsryYNZAU2vG8P (JL_UPGRADE_MS, UPGRADE_MS): member added 5tjC…LKzv (permissions 7); member removed 8BR8…rz9H
 
 ## Signer accounts (plain EOA, EIP-7702 delegation, contract)
 - [CHANGED] base:0x8769…5838: eoa -> contract

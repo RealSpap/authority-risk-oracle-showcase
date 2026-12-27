@@ -5,10 +5,10 @@
    "ecosystem": "robinhood",
    "safes": 25,
    "events": [],
-   "control": 32,
+   "control": 31,
    "status": "ok",
-   "fromBlock": 142287551,
-   "toBlock": 147390731,
+   "fromBlock": 142620989,
+   "toBlock": 147691110,
    "days_read": 7
   },
   {
@@ -137,10 +137,10 @@
      "timestamp": 1797980531
     }
    ],
-   "control": 11,
+   "control": 12,
    "status": "ok",
-   "fromBlock": 26668265,
-   "toBlock": 26718356,
+   "fromBlock": 26671854,
+   "toBlock": 26721925,
    "days_read": 7
   },
   {
@@ -156,8 +156,8 @@
    "events": [],
    "control": null,
    "status": "UNREAD (call budget exhausted)",
-   "fromBlock": 72696917,
-   "toBlock": 75720922,
+   "fromBlock": 72912907,
+   "toBlock": 75936910,
    "days_read": 7
   },
   {
@@ -166,8 +166,8 @@
    "events": [],
    "control": 1,
    "status": "ok",
-   "fromBlock": 54697253,
-   "toBlock": 55826234,
+   "fromBlock": 54777911,
+   "toBlock": 55906885,
    "days_read": 7
   },
   {
@@ -176,8 +176,8 @@
    "events": [],
    "control": 5,
    "status": "ok",
-   "fromBlock": 40753455,
-   "toBlock": 41358248,
+   "fromBlock": 40796665,
+   "toBlock": 41401457,
    "days_read": 7
   },
   {
@@ -185,11 +185,11 @@
    "safes": 13,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 1 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 134227871,
-   "toBlock": 134313776,
+   "status": "UNREAD (control returned 0 ExecutionSuccess events on the tracked Safes and none from any Safe on the window's tail: the RPC may be truncating, not the Safes being idle)",
+   "fromBlock": 134371099,
+   "toBlock": 134456945,
    "days_read": 0.3,
-   "control_witness": 1
+   "control_witness": 0
   },
   {
    "ecosystem": "hyperliquid",
@@ -197,8 +197,8 @@
    "events": [],
    "control": 1,
    "status": "ok",
-   "fromBlock": 54715492,
-   "toBlock": 54978957,
+   "fromBlock": 54759437,
+   "toBlock": 55022956,
    "days_read": 3.0
   }
  ]

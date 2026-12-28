@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-28T01:20:51Z",
- "run_utc": "2026-12-28T01:00:54Z",
+ "evaluated_utc": "2026-12-28T06:45:02Z",
+ "run_utc": "2026-12-28T06:26:40Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,29 +34,29 @@
    "title": "Kinetiq kmHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 34070092.48166059,
+   "tvl_usd": 33382210.958167773,
    "first_seen": "2026-12-27T01:20:32Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 73412470,
-    "oracle_read_at": 1798419782,
+    "oracle_block": 73432339,
+    "oracle_read_at": 1798439323,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 55065989,
-     "block_end": 55066000,
-     "read_gap_seconds": 780,
-     "since_score_push_seconds": 1138338
+     "block_start": 55085785,
+     "block_end": 55085793,
+     "read_gap_seconds": 708,
+     "since_score_push_seconds": 1157807
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 73412470",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 73432339",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-27T19:00:53Z",
+   "previous_run": "2026-12-28T01:00:54Z",
    "notified": true
   },
   {
@@ -67,29 +67,29 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 603766027.258768,
+   "tvl_usd": 599590539.930453,
    "first_seen": "2026-12-27T01:20:32Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 73412470,
-    "oracle_read_at": 1798419782,
+    "oracle_block": 73432339,
+    "oracle_read_at": 1798439323,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 55065989,
-     "block_end": 55066000,
-     "read_gap_seconds": 781,
-     "since_score_push_seconds": 1138339
+     "block_start": 55085785,
+     "block_end": 55085793,
+     "read_gap_seconds": 714,
+     "since_score_push_seconds": 1157813
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73412470",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73432339",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-27T19:00:53Z",
+   "previous_run": "2026-12-28T01:00:54Z",
    "notified": true
   }
  ],
@@ -102,11 +102,11 @@
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
    "first_seen": "2026-12-27T01:20:32Z",
-   "last_seen": "2026-12-28T01:20:51Z",
-   "times": 275,
+   "last_seen": "2026-12-28T06:45:02Z",
+   "times": 276,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 34070092.48166059
+   "tvl_usd": 33382210.958167773
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
@@ -116,11 +116,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-12-27T01:20:32Z",
-   "last_seen": "2026-12-28T01:20:51Z",
-   "times": 251,
+   "last_seen": "2026-12-28T06:45:02Z",
+   "times": 252,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 603766027.258768
+   "tvl_usd": 599590539.930453
   },
   {
    "key": "a queued change against this contract is ready to execute now|plasma:0x52aa899454998be5b000ad077a46bbe360f4e497",

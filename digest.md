@@ -7,17 +7,17 @@
 - **timelock queue unread** ethereum 0x6d903f6003cca6255D85CcA4D3B5E5146dC33925 (12.5 d): Compound Governance Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks 
 - **timelock queue unread** ethereum 0xE6841D92B0C345144506576eC13ECf5103aC7f49 (12.5 d): Arbitrum L1 Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks 
 - **timelock queue unread** ethereum 0xE8Dc0Fab349EA169283C48Ccfd09d797E6DB7c94 (12.5 d): Ethena Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks 
-- **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): AddedOwner 0x98a6…F4BF (eigenlayer)
-- **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): AddedOwner 0x7731…8308 (eigenlayer)
-- **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): AddedOwner 0x4423…8905 (eigenlayer)
-- **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): AddedOwner 0x144e…FC9b (eigenlayer)
-- **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): AddedOwner 0x6C64…e0Fa (eigenlayer)
-- **Safe RemovedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): RemovedOwner 0x7474…7863 (eigenlayer)
-- **Safe RemovedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): RemovedOwner 0x9b2C…B578 (eigenlayer)
-- **Safe RemovedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): RemovedOwner 0x3476…a137 (eigenlayer)
-- **Safe RemovedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): RemovedOwner 0x45dc…4065 (eigenlayer)
-- **Safe RemovedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): RemovedOwner 0x57af…fa71 (eigenlayer)
-- **Safe RemovedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): RemovedOwner 0x2E15…845C (eigenlayer)
+- **Safe AddedOwner** ethereum-l1 0x5050…2390 (5.0 d): AddedOwner 0x98a6…F4BF (eigenlayer)
+- **Safe AddedOwner** ethereum-l1 0x5050…2390 (5.0 d): AddedOwner 0x7731…8308 (eigenlayer)
+- **Safe AddedOwner** ethereum-l1 0x5050…2390 (5.0 d): AddedOwner 0x4423…8905 (eigenlayer)
+- **Safe AddedOwner** ethereum-l1 0x5050…2390 (5.0 d): AddedOwner 0x144e…FC9b (eigenlayer)
+- **Safe AddedOwner** ethereum-l1 0x5050…2390 (5.0 d): AddedOwner 0x6C64…e0Fa (eigenlayer)
+- **Safe RemovedOwner** ethereum-l1 0x5050…2390 (5.0 d): RemovedOwner 0x7474…7863 (eigenlayer)
+- **Safe RemovedOwner** ethereum-l1 0x5050…2390 (5.0 d): RemovedOwner 0x9b2C…B578 (eigenlayer)
+- **Safe RemovedOwner** ethereum-l1 0x5050…2390 (5.0 d): RemovedOwner 0x3476…a137 (eigenlayer)
+- **Safe RemovedOwner** ethereum-l1 0x5050…2390 (5.0 d): RemovedOwner 0x45dc…4065 (eigenlayer)
+- **Safe RemovedOwner** ethereum-l1 0x5050…2390 (5.0 d): RemovedOwner 0x57af…fa71 (eigenlayer)
+- **Safe RemovedOwner** ethereum-l1 0x5050…2390 (5.0 d): RemovedOwner 0x2E15…845C (eigenlayer)
 - **timelock queue unread** arbitrum 0x34d45e99f7D8c45ed05B5cA72D54bbD1fb3F98f0 (4.5 d): Arbitrum L2 Core Governor Timelock: UNREAD (RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/ar
 - **timelock queue unread** arbitrum 0xbFc1FECa8B09A5c5D3EFfE7429eBE24b9c09EF58 (4.5 d): Arbitrum L2 Treasury Timelock: UNREAD (RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/ar
 
@@ -26,17 +26,17 @@
 - **timelock queue unread** ethereum 0x6d903f6003cca6255D85CcA4D3B5E5146dC33925 (12.5 d): Compound Governance Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 - **timelock queue unread** ethereum 0xE6841D92B0C345144506576eC13ECf5103aC7f49 (12.5 d): Arbitrum L1 Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 - **timelock queue unread** ethereum 0xE8Dc0Fab349EA169283C48Ccfd09d797E6DB7c94 (12.5 d): Ethena Timelock: UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks . To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
-- **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): AddedOwner 0x98a6…F4BF (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): AddedOwner 0x7731…8308 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): AddedOwner 0x4423…8905 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): AddedOwner 0x144e…FC9b (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe AddedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): AddedOwner 0x6C64…e0Fa (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): RemovedOwner 0x7474…7863 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): RemovedOwner 0x9b2C…B578 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): RemovedOwner 0x3476…a137 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): RemovedOwner 0x45dc…4065 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): RemovedOwner 0x57af…fa71 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
-- **Safe RemovedOwner** ethereum-l1 0x5050389572f2d220ad927CcbeA0D406831012390 (5.0 d): RemovedOwner 0x2E15…845C (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** ethereum-l1 0x5050…2390 (5.0 d): AddedOwner 0x98a6…F4BF (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** ethereum-l1 0x5050…2390 (5.0 d): AddedOwner 0x7731…8308 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** ethereum-l1 0x5050…2390 (5.0 d): AddedOwner 0x4423…8905 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** ethereum-l1 0x5050…2390 (5.0 d): AddedOwner 0x144e…FC9b (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe AddedOwner** ethereum-l1 0x5050…2390 (5.0 d): AddedOwner 0x6C64…e0Fa (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** ethereum-l1 0x5050…2390 (5.0 d): RemovedOwner 0x7474…7863 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** ethereum-l1 0x5050…2390 (5.0 d): RemovedOwner 0x9b2C…B578 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** ethereum-l1 0x5050…2390 (5.0 d): RemovedOwner 0x3476…a137 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** ethereum-l1 0x5050…2390 (5.0 d): RemovedOwner 0x45dc…4065 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** ethereum-l1 0x5050…2390 (5.0 d): RemovedOwner 0x57af…fa71 (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
+- **Safe RemovedOwner** ethereum-l1 0x5050…2390 (5.0 d): RemovedOwner 0x2E15…845C (eigenlayer). To do: who is the new signer / what changed; then note it in data/digest_acknowledged.json. (safe_changes.json)
 - **timelock queue unread** arbitrum 0x34d45e99f7D8c45ed05B5cA72D54bbD1fb3F98f0 (4.5 d): Arbitrum L2 Core Governor Timelock: UNREAD (RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/ar. To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 - **timelock queue unread** arbitrum 0xbFc1FECa8B09A5c5D3EFfE7429eBE24b9c09EF58 (4.5 d): Arbitrum L2 Treasury Timelock: UNREAD (RetryError: HTTPSConnectionPool(host='gateway.tenderly.co', port=443): Max retries exceeded with url: /public/ar. To do: find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen. (pending_ops.json)
 
@@ -72,17 +72,17 @@
 - **ACT NOW** Solana (Devnet): 26 targets, first entry already stale since 2026-12-23 22:37 UTC; oldest update 2026-12-14 22:37 UTC
 
 ## Safe authority changes, last 7 days
-- ethereum-l1: RemovedOwner 0x7474…7863 on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
-- ethereum-l1: AddedOwner 0x98a6…F4BF on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
-- ethereum-l1: RemovedOwner 0x9b2C…B578 on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
-- ethereum-l1: AddedOwner 0x7731…8308 on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
-- ethereum-l1: RemovedOwner 0x3476…a137 on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
-- ethereum-l1: AddedOwner 0x4423…8905 on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
-- ethereum-l1: RemovedOwner 0x45dc…4065 on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
-- ethereum-l1: AddedOwner 0x144e…FC9b on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
-- ethereum-l1: RemovedOwner 0x57af…fa71 on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
-- ethereum-l1: AddedOwner 0x6C64…e0Fa on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
-- ethereum-l1: RemovedOwner 0x2E15…845C on 0x5050389572f2d220ad927CcbeA0D406831012390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
+- ethereum-l1: RemovedOwner 0x7474…7863 on 0x5050…2390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
+- ethereum-l1: AddedOwner 0x98a6…F4BF on 0x5050…2390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
+- ethereum-l1: RemovedOwner 0x9b2C…B578 on 0x5050…2390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
+- ethereum-l1: AddedOwner 0x7731…8308 on 0x5050…2390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
+- ethereum-l1: RemovedOwner 0x3476…a137 on 0x5050…2390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
+- ethereum-l1: AddedOwner 0x4423…8905 on 0x5050…2390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
+- ethereum-l1: RemovedOwner 0x45dc…4065 on 0x5050…2390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
+- ethereum-l1: AddedOwner 0x144e…FC9b on 0x5050…2390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
+- ethereum-l1: RemovedOwner 0x57af…fa71 on 0x5050…2390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
+- ethereum-l1: AddedOwner 0x6C64…e0Fa on 0x5050…2390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
+- ethereum-l1: RemovedOwner 0x2E15…845C on 0x5050…2390 (eigenlayer), tx 39086128f0514b5da9d8fc2751efd5857085cf9b1bf9d7e5539d17f23b6cd06c
 - not attempted: tempo (public RPC returned no control events); monad (public RPC caps eth_getLogs near 100 blocks); hyperliquid (public RPC rate-limits the query)
 
 ## Timelock queue

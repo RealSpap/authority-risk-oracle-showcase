@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-28T13:23:19Z",
- "run_utc": "2026-12-28T13:01:11Z",
+ "evaluated_utc": "2026-12-28T19:20:34Z",
+ "run_utc": "2026-12-28T19:01:09Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -25,7 +25,148 @@
   "a pause or Safe-activity state of this contract has not been readable for 3 days or more: what is shown is the last state read, not the current one",
   "a pause or Safe-activity state of this contract with money behind it has not been readable for 3 days or more"
  ],
- "active": [],
+ "active": [
+  {
+   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
+   "severity": "medium",
+   "chain": "Hyperliquid",
+   "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
+   "title": "Kinetiq kmHYPE",
+   "score": 4,
+   "delta": 0,
+   "tvl_usd": 33166519.7974632,
+   "first_seen": "2026-12-28T19:20:34Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 73478374,
+    "oracle_read_at": 1798484627,
+    "composite": 4,
+    "previous_composite": 4,
+    "score_last_updated": 1797282224,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "EIP-1967 admin -> ProxyAdmin owner()",
+     "block_start": 55131871,
+     "block_end": 55131881,
+     "read_gap_seconds": 736,
+     "since_score_push_seconds": 1203139
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec --rpc-url https://998.rpc.thirdweb.com --block 73478374",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-28T13:01:11Z",
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
+   "severity": "medium",
+   "chain": "Hyperliquid",
+   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
+   "title": "Kinetiq kHYPE",
+   "score": 4,
+   "delta": 0,
+   "tvl_usd": 592082260.9840409,
+   "first_seen": "2026-12-28T19:20:34Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 73478374,
+    "oracle_read_at": 1798484627,
+    "composite": 4,
+    "previous_composite": 4,
+    "score_last_updated": 1797282224,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "EIP-1967 admin -> ProxyAdmin owner()",
+     "block_start": 55131871,
+     "block_end": 55131881,
+     "read_gap_seconds": 737,
+     "since_score_push_seconds": 1203140
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73478374",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-28T13:01:11Z",
+   "notified": true,
+   "delivered": []
+  },
+  {
+   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
+   "severity": "high",
+   "chain": "Solana",
+   "target": "7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF",
+   "title": "Kamino Lend",
+   "score": 56,
+   "delta": 0,
+   "tvl_usd": 853877170.6087239,
+   "first_seen": "2026-12-28T19:20:34Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
+    "oracle_block": null,
+    "oracle_read_at": 1798484631,
+    "composite": 56,
+    "previous_composite": 56,
+    "score_last_updated": 1797287825,
+    "second_opinion": {
+     "kind": "squads",
+     "path": "account owned by program KLend2g3\u2026 -> program -> ProgramData 9uSbGW\u2026 -> upgrade authority (a program-derived address, off the curve: a Squads vault or a protocol PDA, no key can sign for it directly) -> Squads v4 vault 0 of multisig 6hhBGCtmg7tPWUSgp3LG6X2rsmYWAc4tNsA6G4CnfQbM",
+     "block_start": null,
+     "block_end": null,
+     "read_gap_seconds": null,
+     "since_score_push_seconds": null
+    },
+    "reproduce": null,
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-28T13:01:11Z",
+   "notified": true,
+   "delivered": [
+    "telegram"
+   ]
+  },
+  {
+   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
+   "severity": "high",
+   "chain": "Solana",
+   "target": "So1endDq2YkqhipRh3WViPa8hdiSpxWy6z3Z6tMCpAo",
+   "title": "Save",
+   "score": 2,
+   "delta": 0,
+   "tvl_usd": 51320065.73658292,
+   "first_seen": "2026-12-28T19:20:34Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
+    "oracle_block": null,
+    "oracle_read_at": 1798484631,
+    "composite": 2,
+    "previous_composite": 2,
+    "score_last_updated": 1797287851,
+    "second_opinion": {
+     "kind": "eoa",
+     "path": "program -> ProgramData DMCvGv\u2026 -> upgrade authority (on the curve: a plain key)",
+     "block_start": null,
+     "block_end": null,
+     "read_gap_seconds": null,
+     "since_score_push_seconds": null
+    },
+    "reproduce": null,
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-28T13:01:11Z",
+   "notified": true,
+   "delivered": [
+    "telegram"
+   ]
+  }
+ ],
  "history": [
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
@@ -34,12 +175,12 @@
    "chain": "Hyperliquid",
    "target": "0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",
    "title": "Kinetiq kmHYPE",
-   "first_seen": "2026-12-27T01:20:32Z",
-   "last_seen": "2026-12-28T07:48:21Z",
-   "times": 277,
+   "first_seen": "2026-12-28T19:20:34Z",
+   "last_seen": "2026-12-28T19:20:34Z",
+   "times": 278,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 33157041.61502288
+   "tvl_usd": 33166519.7974632
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
@@ -48,12 +189,40 @@
    "chain": "Hyperliquid",
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
-   "first_seen": "2026-12-27T01:20:32Z",
-   "last_seen": "2026-12-28T06:45:02Z",
-   "times": 252,
+   "first_seen": "2026-12-28T19:20:34Z",
+   "last_seen": "2026-12-28T19:20:34Z",
+   "times": 253,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 599590539.930453
+   "tvl_usd": 592082260.9840409
+  },
+  {
+   "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|solana:7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF",
+   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
+   "severity": "high",
+   "chain": "Solana",
+   "target": "7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF",
+   "title": "Kamino Lend",
+   "first_seen": "2026-12-28T19:20:34Z",
+   "last_seen": "2026-12-28T19:20:34Z",
+   "times": 5,
+   "score": 56,
+   "delta": 0,
+   "tvl_usd": 853877170.6087239
+  },
+  {
+   "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|solana:So1endDq2YkqhipRh3WViPa8hdiSpxWy6z3Z6tMCpAo",
+   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
+   "severity": "high",
+   "chain": "Solana",
+   "target": "So1endDq2YkqhipRh3WViPa8hdiSpxWy6z3Z6tMCpAo",
+   "title": "Save",
+   "first_seen": "2026-12-28T19:20:34Z",
+   "last_seen": "2026-12-28T19:20:34Z",
+   "times": 1,
+   "score": 2,
+   "delta": 0,
+   "tvl_usd": 51320065.73658292
   },
   {
    "key": "a queued change against this contract is ready to execute now|plasma:0x52aa899454998be5b000ad077a46bbe360f4e497",
@@ -3536,20 +3705,6 @@
     "idle_days": 16.7,
     "previous_run": "2026-12-07T13:13:04Z"
    }
-  },
-  {
-   "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|solana:7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF",
-   "rule": "an upgrade was executed: the implementation behind this contract changed since the previous run",
-   "severity": "high",
-   "chain": "Solana",
-   "target": "7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF",
-   "title": "Kamino Lend",
-   "first_seen": "2026-12-07T13:14:37Z",
-   "last_seen": "2026-12-07T13:14:37Z",
-   "times": 4,
-   "score": 56,
-   "delta": 0,
-   "tvl_usd": 1011008165.5521703
   },
   {
    "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|solana:H4ND9aYttUVLFmNypZqLjZ52FYiGvdEB45GmwNoKEjTj",

@@ -1298,16 +1298,26 @@
    "what": "parameter change",
    "resolved_seen_utc": "2026-12-26T12:59:40Z",
    "final_state": "unknown"
+  },
+  "plasma:0x4d6ce4f4498d59eed397bcbc687805a07f9b2346:0x4cf69a1f662c0194f480ccafd7072f6447b139391df259f2d6b7c6f5ab50f241": {
+   "outcome": "warned",
+   "first_seen_utc": "2026-12-29T01:00:53Z",
+   "due_utc": "2026-12-29T20:52:45Z",
+   "notice_hours": 19.9,
+   "state": "queued",
+   "chain": "plasma",
+   "timelock": "plasma timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
+   "what": "parameter change"
   }
  },
- "updated_utc": "2026-12-28T19:01:09Z",
+ "updated_utc": "2026-12-29T01:00:53Z",
  "summary": {
   "since_utc": "2026-10-12T08:35:43Z",
-  "warned": 91,
+  "warned": 92,
   "seen_without_notice": 0,
   "missed": 1,
   "baseline": 26,
-  "warned_with_a_known_notice": 91,
+  "warned_with_a_known_notice": 92,
   "shortest_notice_hours": 14.0,
   "median_notice_hours": 21.2,
   "note": "warned: seen while queued and not yet executable (the notice is real); seen_without_notice: still queued but already executable when first seen; missed: queued after the ledger started and already applied when first seen (faster than the 6-hour cadence); baseline: applied before the ledger started, counted as neither."

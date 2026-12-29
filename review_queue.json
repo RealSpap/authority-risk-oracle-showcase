@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-28T19:31:35Z",
- "total": 23,
+ "generated_utc": "2026-12-29T01:30:50Z",
+ "total": 35,
  "by_priority": {
-  "1": 8,
-  "2": 14,
+  "1": 18,
+  "2": 16,
   "3": 1
  },
  "overdue": 6,
  "overdue_days": 2.0,
- "oldest_days": 78.9,
+ "oldest_days": 79.2,
  "items": [
   {
    "priority": 1,
@@ -19,7 +19,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T13:29:56Z",
-   "age_days": 13.3,
+   "age_days": 13.5,
    "overdue": true
   },
   {
@@ -31,7 +31,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T13:29:56Z",
-   "age_days": 13.3,
+   "age_days": 13.5,
    "overdue": true
   },
   {
@@ -43,7 +43,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T13:29:56Z",
-   "age_days": 13.3,
+   "age_days": 13.5,
    "overdue": true
   },
   {
@@ -55,7 +55,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T13:29:56Z",
-   "age_days": 13.3,
+   "age_days": 13.5,
    "overdue": true
   },
   {
@@ -67,7 +67,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-23T13:33:01Z",
-   "age_days": 5.2,
+   "age_days": 5.5,
    "overdue": true
   },
   {
@@ -79,30 +79,150 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-23T13:33:01Z",
-   "age_days": 5.2,
+   "age_days": 5.5,
    "overdue": true
   },
   {
    "priority": 1,
-   "kind": "upgrade executed",
-   "chain": "solana",
-   "target": "7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF",
-   "text": "program redeployed since the previous run: slot 478596751 -> 487055247 (2026-12-28T16:01:12Z); the score reads who may upgrade, this is an upgrade that happened",
-   "todo": "read what the new implementation does before trusting the score (the private pipeline's implementation check names selectors added and dropped); its source is verified on Sourcify (unnamed)",
-   "source": "second_opinion.json upgrades",
-   "first_seen": "2026-12-28T19:31:35Z",
+   "kind": "Safe AddedOwner",
+   "chain": "ethereum-l1",
+   "target": "0x5050389572f2d220ad927CcbeA0D406831012390",
+   "text": "AddedOwner 0x98a6\u2026F4BF (eigenlayer)",
+   "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
+   "source": "safe_changes.json",
+   "first_seen": "2026-12-29T01:30:50Z",
    "age_days": 0.0,
    "overdue": false
   },
   {
    "priority": 1,
-   "kind": "upgrade executed",
-   "chain": "solana",
-   "target": "So1endDq2YkqhipRh3WViPa8hdiSpxWy6z3Z6tMCpAo",
-   "text": "program redeployed since the previous run: slot 350614570 -> 487083668 (2026-12-28T17:43:59Z); the score reads who may upgrade, this is an upgrade that happened",
-   "todo": "read what the new implementation does before trusting the score (the private pipeline's implementation check names selectors added and dropped); NO verified source on Sourcify for the new implementation: read the bytecode, or find a verified source on the chain's explorer",
-   "source": "second_opinion.json upgrades",
-   "first_seen": "2026-12-28T19:31:35Z",
+   "kind": "Safe AddedOwner",
+   "chain": "ethereum-l1",
+   "target": "0x5050389572f2d220ad927CcbeA0D406831012390",
+   "text": "AddedOwner 0x7731\u20268308 (eigenlayer)",
+   "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
+   "source": "safe_changes.json",
+   "first_seen": "2026-12-29T01:30:50Z",
+   "age_days": 0.0,
+   "overdue": false
+  },
+  {
+   "priority": 1,
+   "kind": "Safe AddedOwner",
+   "chain": "ethereum-l1",
+   "target": "0x5050389572f2d220ad927CcbeA0D406831012390",
+   "text": "AddedOwner 0x4423\u20268905 (eigenlayer)",
+   "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
+   "source": "safe_changes.json",
+   "first_seen": "2026-12-29T01:30:50Z",
+   "age_days": 0.0,
+   "overdue": false
+  },
+  {
+   "priority": 1,
+   "kind": "Safe AddedOwner",
+   "chain": "ethereum-l1",
+   "target": "0x5050389572f2d220ad927CcbeA0D406831012390",
+   "text": "AddedOwner 0x144e\u2026FC9b (eigenlayer)",
+   "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
+   "source": "safe_changes.json",
+   "first_seen": "2026-12-29T01:30:50Z",
+   "age_days": 0.0,
+   "overdue": false
+  },
+  {
+   "priority": 1,
+   "kind": "Safe AddedOwner",
+   "chain": "ethereum-l1",
+   "target": "0x5050389572f2d220ad927CcbeA0D406831012390",
+   "text": "AddedOwner 0x6C64\u2026e0Fa (eigenlayer)",
+   "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
+   "source": "safe_changes.json",
+   "first_seen": "2026-12-29T01:30:50Z",
+   "age_days": 0.0,
+   "overdue": false
+  },
+  {
+   "priority": 1,
+   "kind": "Safe RemovedOwner",
+   "chain": "ethereum-l1",
+   "target": "0x5050389572f2d220ad927CcbeA0D406831012390",
+   "text": "RemovedOwner 0x7474\u20267863 (eigenlayer)",
+   "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
+   "source": "safe_changes.json",
+   "first_seen": "2026-12-29T01:30:50Z",
+   "age_days": 0.0,
+   "overdue": false
+  },
+  {
+   "priority": 1,
+   "kind": "Safe RemovedOwner",
+   "chain": "ethereum-l1",
+   "target": "0x5050389572f2d220ad927CcbeA0D406831012390",
+   "text": "RemovedOwner 0x9b2C\u2026B578 (eigenlayer)",
+   "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
+   "source": "safe_changes.json",
+   "first_seen": "2026-12-29T01:30:50Z",
+   "age_days": 0.0,
+   "overdue": false
+  },
+  {
+   "priority": 1,
+   "kind": "Safe RemovedOwner",
+   "chain": "ethereum-l1",
+   "target": "0x5050389572f2d220ad927CcbeA0D406831012390",
+   "text": "RemovedOwner 0x3476\u2026a137 (eigenlayer)",
+   "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
+   "source": "safe_changes.json",
+   "first_seen": "2026-12-29T01:30:50Z",
+   "age_days": 0.0,
+   "overdue": false
+  },
+  {
+   "priority": 1,
+   "kind": "Safe RemovedOwner",
+   "chain": "ethereum-l1",
+   "target": "0x5050389572f2d220ad927CcbeA0D406831012390",
+   "text": "RemovedOwner 0x45dc\u20264065 (eigenlayer)",
+   "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
+   "source": "safe_changes.json",
+   "first_seen": "2026-12-29T01:30:50Z",
+   "age_days": 0.0,
+   "overdue": false
+  },
+  {
+   "priority": 1,
+   "kind": "Safe RemovedOwner",
+   "chain": "ethereum-l1",
+   "target": "0x5050389572f2d220ad927CcbeA0D406831012390",
+   "text": "RemovedOwner 0x57af\u2026fa71 (eigenlayer)",
+   "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
+   "source": "safe_changes.json",
+   "first_seen": "2026-12-29T01:30:50Z",
+   "age_days": 0.0,
+   "overdue": false
+  },
+  {
+   "priority": 1,
+   "kind": "Safe RemovedOwner",
+   "chain": "ethereum-l1",
+   "target": "0x5050389572f2d220ad927CcbeA0D406831012390",
+   "text": "RemovedOwner 0x2E15\u2026845C (eigenlayer)",
+   "todo": "who is the new signer / what changed; then note it in data/digest_acknowledged.json",
+   "source": "safe_changes.json",
+   "first_seen": "2026-12-29T01:30:50Z",
+   "age_days": 0.0,
+   "overdue": false
+  },
+  {
+   "priority": 1,
+   "kind": "queued operation executable within 48 h",
+   "chain": "plasma",
+   "target": "0x643E32D5a39C1B0a483BCF2C5c2c55C4b982ac06",
+   "text": "parameter change: registerTransientOracleKey((address,uint256,uint8,uint8)) via plasma timelock 0x4d6c\u20262346, found by the independent reader (1 tracked contract)",
+   "todo": "read the call before it lands",
+   "source": "pending_ops.json",
+   "first_seen": "2026-12-29T01:30:50Z",
    "age_days": 0.0,
    "overdue": false
   },
@@ -115,7 +235,7 @@
    "todo": "say what this guard checks and who can change it",
    "source": "second_opinion.json guard_detail",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 78.9,
+   "age_days": 79.2,
    "overdue": false
   },
   {
@@ -127,7 +247,7 @@
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 78.9,
+   "age_days": 79.2,
    "overdue": false
   },
   {
@@ -139,7 +259,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-13T13:24:13Z",
-   "age_days": 15.3,
+   "age_days": 15.5,
    "overdue": false
   },
   {
@@ -151,7 +271,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-13T13:24:13Z",
-   "age_days": 15.3,
+   "age_days": 15.5,
    "overdue": false
   },
   {
@@ -163,7 +283,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-13T13:24:13Z",
-   "age_days": 15.3,
+   "age_days": 15.5,
    "overdue": false
   },
   {
@@ -175,7 +295,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-13T13:24:13Z",
-   "age_days": 15.3,
+   "age_days": 15.5,
    "overdue": false
   },
   {
@@ -187,7 +307,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-15T13:29:56Z",
-   "age_days": 13.3,
+   "age_days": 13.5,
    "overdue": false
   },
   {
@@ -199,7 +319,7 @@
    "todo": "say what this module does and who controls it; a module executes without the t-of-n",
    "source": "second_opinion.json modules_detail",
    "first_seen": "2026-12-17T13:34:10Z",
-   "age_days": 11.2,
+   "age_days": 11.5,
    "overdue": false
   },
   {
@@ -211,7 +331,7 @@
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
    "first_seen": "2026-12-17T13:34:10Z",
-   "age_days": 11.2,
+   "age_days": 11.5,
    "overdue": false
   },
   {
@@ -223,7 +343,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-23T13:33:01Z",
-   "age_days": 5.2,
+   "age_days": 5.5,
    "overdue": false
   },
   {
@@ -235,7 +355,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-23T13:33:01Z",
-   "age_days": 5.2,
+   "age_days": 5.5,
    "overdue": false
   },
   {
@@ -247,7 +367,7 @@
    "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
    "source": "pending_ops.json",
    "first_seen": "2026-12-23T13:33:01Z",
-   "age_days": 5.2,
+   "age_days": 5.5,
    "overdue": false
   },
   {
@@ -259,7 +379,7 @@
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
    "first_seen": "2026-12-28T19:31:35Z",
-   "age_days": 0.0,
+   "age_days": 0.2,
    "overdue": false
   },
   {
@@ -271,6 +391,30 @@
    "todo": "review which role the scorer weighs; then either fix the score or write the note in data/second_opinion_acknowledged.json",
    "source": "second_opinion.json disagreements",
    "first_seen": "2026-12-28T19:31:35Z",
+   "age_days": 0.2,
+   "overdue": false
+  },
+  {
+   "priority": 2,
+   "kind": "admin Safe woke up",
+   "chain": "ethereum-l1",
+   "target": "0x858646372cc42e1a627fce94aa7a7033e7cf075a",
+   "text": "ethereum-l1:0x369e\u20269111 executed after a long idle stretch",
+   "todo": "find what it executed; an upgrade or a parameter change often follows",
+   "source": "safe_activity.json",
+   "first_seen": "2026-12-29T01:30:50Z",
+   "age_days": 0.0,
+   "overdue": false
+  },
+  {
+   "priority": 2,
+   "kind": "timelock queue unread",
+   "chain": "hyperliquid",
+   "target": "0xc5ded4f7f53919c714059a17d31371ae847e23d2",
+   "text": "hyperliquid timelock 0xc5de\u202623d2, found by the independent reader (1 tracked contract): UNREAD (Web3RPCError: {'code': -32005, 'message': 'rate limited'})",
+   "todo": "find why the queue cannot be read (family getter, RPC range); until then queued operations there are not seen",
+   "source": "pending_ops.json",
+   "first_seen": "2026-12-29T01:30:50Z",
    "age_days": 0.0,
    "overdue": false
   },
@@ -283,7 +427,7 @@
    "todo": "compare with the published admin-key score; holders cannot be listed on this contract",
    "source": "admin_probe.json",
    "first_seen": "2026-10-10T21:24:57Z",
-   "age_days": 78.9,
+   "age_days": 79.2,
    "overdue": false
   }
  ],

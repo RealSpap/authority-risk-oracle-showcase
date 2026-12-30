@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-30T13:20:51Z",
- "run_utc": "2026-12-30T13:00:53Z",
+ "evaluated_utc": "2026-12-30T19:21:47Z",
+ "run_utc": "2026-12-30T19:00:57Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -27,6 +27,49 @@
  ],
  "active": [
   {
+   "rule": "the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $1M or more gone)",
+   "severity": "high",
+   "chain": "Base",
+   "target": "0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
+   "title": "0x7bfa\u2026f34a",
+   "score": 65,
+   "delta": 0,
+   "tvl_usd": 3001562.7438885905,
+   "first_seen": "2026-12-30T19:21:47Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 78677004,
+    "oracle_read_at": 1798657276,
+    "composite": 65,
+    "previous_composite": 65,
+    "score_last_updated": 1797280267,
+    "second_opinion": {
+     "kind": "timelock",
+     "path": "owner()",
+     "block_start": 77338381,
+     "block_end": 77338473,
+     "read_gap_seconds": 801,
+     "since_score_push_seconds": 1377810
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a --rpc-url https://sepolia.base.org --block 78677004",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-30T13:00:53Z",
+   "balance": {
+    "symbol": "USDC",
+    "from": 28069781.115171,
+    "to": 3001910.881047,
+    "change_pct": -89.31,
+    "since": "2026-12-30T13:06:56Z"
+   },
+   "notified": true,
+   "delivered": [
+    "telegram"
+   ]
+  },
+  {
    "rule": "the independent reader disagrees with the admin-key score, with money behind it",
    "severity": "medium",
    "chain": "Hyperliquid",
@@ -34,64 +77,30 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 543773169.0290066,
+   "tvl_usd": 542630624.2955229,
    "first_seen": "2026-12-29T13:20:08Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 73632050,
-    "oracle_read_at": 1798635761,
+    "oracle_block": 73654016,
+    "oracle_read_at": 1798657370,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 55285562,
-     "block_end": 55285573,
-     "read_gap_seconds": 781,
-     "since_score_push_seconds": 1354318
+     "block_start": 55307543,
+     "block_end": 55307552,
+     "read_gap_seconds": 791,
+     "since_score_push_seconds": 1375937
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73632050",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73654016",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-30T07:22:40Z",
+   "previous_run": "2026-12-30T13:00:53Z",
    "notified": true
-  },
-  {
-   "rule": "the live admin of this contract changed since the previous run (independent read)",
-   "severity": "high",
-   "chain": "Solana",
-   "target": "dRiftyHA39MWEi3m9aunc5MzRF1JYuBsbn6VPcn33UH",
-   "title": "dRifty\u202633UH",
-   "score": 48,
-   "delta": 0,
-   "tvl_usd": null,
-   "first_seen": "2026-12-30T13:20:51Z",
-   "new": true,
-   "evidence": [],
-   "reading": {
-    "oracle": "5VhiTAGLEViGgajhxPbzdWz7WLUAiRy42DY6qi6tYh4W",
-    "oracle_block": null,
-    "oracle_read_at": 1798635765,
-    "composite": 48,
-    "previous_composite": 48,
-    "score_last_updated": 1797287831,
-    "second_opinion": {
-     "kind": "squads",
-     "path": "program -> ProgramData 7dLgmt\u2026 -> upgrade authority (a program-derived address, off the curve: a Squads vault or a protocol PDA, no key can sign for it directly) -> Squads v4 vault 0 of multisig 7qipzLR9j1JcvdxE1XJEFgvoyFmgBpgw5hMdHBMPcJtM",
-     "block_start": null,
-     "block_end": null,
-     "read_gap_seconds": null,
-     "since_score_push_seconds": null
-    },
-    "reproduce": null,
-    "reproduce_exact": false
-   },
-   "previous_run": "2026-12-30T07:22:40Z",
-   "notified": true,
-   "delivered": []
   }
  ],
  "history": [
@@ -103,11 +112,32 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-12-29T13:20:08Z",
-   "last_seen": "2026-12-30T13:20:51Z",
-   "times": 260,
+   "last_seen": "2026-12-30T19:21:47Z",
+   "times": 261,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 543773169.0290066
+   "tvl_usd": 542630624.2955229
+  },
+  {
+   "key": "the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $1M or more gone)|base:0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
+   "rule": "the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $1M or more gone)",
+   "severity": "high",
+   "chain": "Base",
+   "target": "0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
+   "title": "0x7bfa\u2026f34a",
+   "first_seen": "2026-12-30T19:21:47Z",
+   "last_seen": "2026-12-30T19:21:47Z",
+   "times": 4,
+   "score": 65,
+   "delta": 0,
+   "tvl_usd": 3001562.7438885905,
+   "balance": {
+    "symbol": "USDC",
+    "from": 28069781.115171,
+    "to": 3001910.881047,
+    "change_pct": -89.31,
+    "since": "2026-12-30T13:06:56Z"
+   }
   },
   {
    "key": "the live admin of this contract changed since the previous run (independent read)|solana:dRiftyHA39MWEi3m9aunc5MzRF1JYuBsbn6VPcn33UH",
@@ -3315,27 +3345,6 @@
    "score": 2,
    "delta": 0,
    "tvl_usd": 199456964.4259115
-  },
-  {
-   "key": "the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $1M or more gone)|base:0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
-   "rule": "the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $1M or more gone)",
-   "severity": "high",
-   "chain": "Base",
-   "target": "0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
-   "title": "0x7bfa\u2026f34a",
-   "first_seen": "2026-12-10T13:13:45Z",
-   "last_seen": "2026-12-10T13:13:45Z",
-   "times": 3,
-   "score": 65,
-   "delta": 0,
-   "tvl_usd": 3273561.306952753,
-   "balance": {
-    "symbol": "USDC",
-    "from": 11344375.827111,
-    "to": 3274118.420466,
-    "change_pct": -71.14,
-    "since": "2026-12-10T07:04:33Z"
-   }
   },
   {
    "key": "the contract is no longer paused (paused() or isPaused() now false)|plasma:0x6695c0f8706c5ace3bdf8995073179cca47926dc",

@@ -1,10 +1,4 @@
-## Second opinion, 2026-12-30T13:13:25Z
-
-### 1 admin change(s) since the previous run (2026-12-30T07:34:46Z)
-
-- **dRiftyHA39MWEi3m9aunc5MzRF1JYuBsbn6VPcn33UH** on solana: admin read changed since the previous run: squads 8jj7zJgdr5bDndc7evM74FMGwzLPmd4u4QxNzFi1BMai 4-of-7 (6 voters), time lock 3600s -> squads 8jj7zJgdr5bDndc7evM74FMGwzLPmd4u4QxNzFi1BMai 3-of-7 (6 voters), time lock 3600s (via program -> ProgramData 7dLgmt… -> upgrade authority (a program-derived address, off the curve: a Squads vault or a protocol PDA, no key can sign for it directly) -> Squads v4 vault 0 of multisig 7qipzLR9j1JcvdxE1XJEFgvoyFmgBpgw5hMdHBMPcJtM)
-
-The live admin of a tracked contract moved between two watch runs: the published score may be out of date before the next push. Read the case now.
+## Second opinion, 2026-12-30T19:13:41Z
 
 ### 4 disagreement(s) with the published score
 

@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-30T06:40:34Z",
- "run_utc": "2026-12-30T06:21:06Z",
+ "evaluated_utc": "2026-12-30T07:42:02Z",
+ "run_utc": "2026-12-30T07:22:40Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,29 +34,29 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 567199733.8179494,
+   "tvl_usd": 565411595.0154461,
    "first_seen": "2026-12-29T13:20:08Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 73607661,
-    "oracle_read_at": 1798611768,
+    "oracle_block": 73611400,
+    "oracle_read_at": 1798615417,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 55261171,
-     "block_end": null,
-     "read_gap_seconds": 788,
-     "since_score_push_seconds": 1330332
+     "block_start": 55264908,
+     "block_end": 55264922,
+     "read_gap_seconds": 806,
+     "since_score_push_seconds": 1333999
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73607661",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73611400",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-30T01:00:54Z",
+   "previous_run": "2026-12-30T06:21:06Z",
    "notified": true
   }
  ],
@@ -69,11 +69,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-12-29T13:20:08Z",
-   "last_seen": "2026-12-30T06:40:34Z",
-   "times": 258,
+   "last_seen": "2026-12-30T07:42:02Z",
+   "times": 259,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 567199733.8179494
+   "tvl_usd": 565411595.0154461
   },
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x71f0019cc7fa79e4f42587fb7b9a817d8d2429ec",

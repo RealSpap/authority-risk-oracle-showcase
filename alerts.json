@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-31T01:21:53Z",
- "run_utc": "2026-12-31T01:00:58Z",
+ "evaluated_utc": "2026-12-31T06:38:19Z",
+ "run_utc": "2026-12-31T06:17:45Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -25,7 +25,42 @@
   "a pause or Safe-activity state of this contract has not been readable for 3 days or more: what is shown is the last state read, not the current one",
   "a pause or Safe-activity state of this contract with money behind it has not been readable for 3 days or more"
  ],
- "active": [],
+ "active": [
+  {
+   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
+   "severity": "medium",
+   "chain": "Hyperliquid",
+   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
+   "title": "Kinetiq kHYPE",
+   "score": 4,
+   "delta": 0,
+   "tvl_usd": 578466262.3548943,
+   "first_seen": "2026-12-31T06:38:19Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
+    "oracle_block": 73695309,
+    "oracle_read_at": 1798697983,
+    "composite": 4,
+    "previous_composite": 4,
+    "score_last_updated": 1797282224,
+    "second_opinion": {
+     "kind": "safe",
+     "path": "EIP-1967 admin -> ProxyAdmin owner()",
+     "block_start": 55348846,
+     "block_end": 55348863,
+     "read_gap_seconds": 806,
+     "since_score_push_seconds": 1416565
+    },
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73695309",
+    "reproduce_exact": false
+   },
+   "previous_run": "2026-12-31T01:00:58Z",
+   "notified": true,
+   "delivered": []
+  }
+ ],
  "history": [
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",
@@ -34,12 +69,12 @@
    "chain": "Hyperliquid",
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
-   "first_seen": "2026-12-29T13:20:08Z",
-   "last_seen": "2026-12-30T19:21:47Z",
-   "times": 261,
+   "first_seen": "2026-12-31T06:38:19Z",
+   "last_seen": "2026-12-31T06:38:19Z",
+   "times": 262,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 542630624.2955229
+   "tvl_usd": 578466262.3548943
   },
   {
    "key": "the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $1M or more gone)|base:0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",

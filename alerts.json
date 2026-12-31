@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-30T19:21:47Z",
- "run_utc": "2026-12-30T19:00:57Z",
+ "evaluated_utc": "2026-12-31T01:21:53Z",
+ "run_utc": "2026-12-31T01:00:58Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -25,84 +25,7 @@
   "a pause or Safe-activity state of this contract has not been readable for 3 days or more: what is shown is the last state read, not the current one",
   "a pause or Safe-activity state of this contract with money behind it has not been readable for 3 days or more"
  ],
- "active": [
-  {
-   "rule": "the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $1M or more gone)",
-   "severity": "high",
-   "chain": "Base",
-   "target": "0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",
-   "title": "0x7bfa\u2026f34a",
-   "score": 65,
-   "delta": 0,
-   "tvl_usd": 3001562.7438885905,
-   "first_seen": "2026-12-30T19:21:47Z",
-   "new": true,
-   "evidence": [],
-   "reading": {
-    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 78677004,
-    "oracle_read_at": 1798657276,
-    "composite": 65,
-    "previous_composite": 65,
-    "score_last_updated": 1797280267,
-    "second_opinion": {
-     "kind": "timelock",
-     "path": "owner()",
-     "block_start": 77338381,
-     "block_end": 77338473,
-     "read_gap_seconds": 801,
-     "since_score_push_seconds": 1377810
-    },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a --rpc-url https://sepolia.base.org --block 78677004",
-    "reproduce_exact": false
-   },
-   "previous_run": "2026-12-30T13:00:53Z",
-   "balance": {
-    "symbol": "USDC",
-    "from": 28069781.115171,
-    "to": 3001910.881047,
-    "change_pct": -89.31,
-    "since": "2026-12-30T13:06:56Z"
-   },
-   "notified": true,
-   "delivered": [
-    "telegram"
-   ]
-  },
-  {
-   "rule": "the independent reader disagrees with the admin-key score, with money behind it",
-   "severity": "medium",
-   "chain": "Hyperliquid",
-   "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
-   "title": "Kinetiq kHYPE",
-   "score": 4,
-   "delta": 0,
-   "tvl_usd": 542630624.2955229,
-   "first_seen": "2026-12-29T13:20:08Z",
-   "new": false,
-   "evidence": [],
-   "reading": {
-    "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 73654016,
-    "oracle_read_at": 1798657370,
-    "composite": 4,
-    "previous_composite": 4,
-    "score_last_updated": 1797282224,
-    "second_opinion": {
-     "kind": "safe",
-     "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 55307543,
-     "block_end": 55307552,
-     "read_gap_seconds": 791,
-     "since_score_push_seconds": 1375937
-    },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73654016",
-    "reproduce_exact": false
-   },
-   "previous_run": "2026-12-30T13:00:53Z",
-   "notified": true
-  }
- ],
+ "active": [],
  "history": [
   {
    "key": "the independent reader disagrees with the admin-key score, with money behind it|hyperliquid:0x393d0b87ed38fc779fd9611144ae649ba6082109",

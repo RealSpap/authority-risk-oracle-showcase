@@ -5,10 +5,10 @@
    "ecosystem": "robinhood",
    "safes": 25,
    "events": [],
-   "control": 22,
+   "control": 20,
    "status": "ok",
-   "fromBlock": 145292331,
-   "toBlock": 150174486,
+   "fromBlock": 145488884,
+   "toBlock": 150354360,
    "days_read": 7
   },
   {
@@ -17,8 +17,8 @@
    "events": [],
    "control": 9,
    "status": "ok",
-   "fromBlock": 26696926,
-   "toBlock": 26746961,
+   "fromBlock": 26698838,
+   "toBlock": 26748867,
    "days_read": 7
   },
   {
@@ -34,8 +34,8 @@
    "events": [],
    "control": null,
    "status": "UNREAD (call budget exhausted)",
-   "fromBlock": 74425417,
-   "toBlock": 77449420,
+   "fromBlock": 74540742,
+   "toBlock": 77564742,
    "days_read": 7
   },
   {
@@ -43,11 +43,11 @@
    "safes": 4,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 75 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 55342562,
-   "toBlock": 56471298,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 77 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 55385616,
+   "toBlock": 56514328,
    "days_read": 7,
-   "control_witness": 75
+   "control_witness": 77
   },
   {
    "ecosystem": "plasma",
@@ -55,8 +55,8 @@
    "events": [],
    "control": 5,
    "status": "ok",
-   "fromBlock": 41099134,
-   "toBlock": 41703913,
+   "fromBlock": 41122207,
+   "toBlock": 41726986,
    "days_read": 7
   },
   {
@@ -64,11 +64,11 @@
    "safes": 13,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 2 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 135373703,
-   "toBlock": 135459629,
+   "status": "UNREAD (control returned 0 ExecutionSuccess events on the tracked Safes and none from any Safe on the window's tail: the RPC may be truncating, not the Safes being idle)",
+   "fromBlock": 135450206,
+   "toBlock": 135535844,
    "days_read": 0.3,
-   "control_witness": 2
+   "control_witness": 0
   },
   {
    "ecosystem": "hyperliquid",
@@ -76,8 +76,8 @@
    "events": [],
    "control": 3,
    "status": "ok",
-   "fromBlock": 55066948,
-   "toBlock": 55330467,
+   "fromBlock": 55090409,
+   "toBlock": 55353929,
    "days_read": 3.0
   }
  ]

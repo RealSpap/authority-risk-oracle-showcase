@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2026-12-31T06:38:19Z",
- "run_utc": "2026-12-31T06:17:45Z",
+ "evaluated_utc": "2026-12-31T07:46:27Z",
+ "run_utc": "2026-12-31T07:27:41Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,31 +34,30 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 578466262.3548943,
+   "tvl_usd": 585147648.2903098,
    "first_seen": "2026-12-31T06:38:19Z",
-   "new": true,
+   "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 73695309,
-    "oracle_read_at": 1798697983,
+    "oracle_block": 73699554,
+    "oracle_read_at": 1798702125,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 55348846,
-     "block_end": 55348863,
-     "read_gap_seconds": 806,
-     "since_score_push_seconds": 1416565
+     "block_start": 55353029,
+     "block_end": 55353040,
+     "read_gap_seconds": 777,
+     "since_score_push_seconds": 1420678
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73695309",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73699554",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-31T01:00:58Z",
-   "notified": true,
-   "delivered": []
+   "previous_run": "2026-12-31T06:17:45Z",
+   "notified": true
   }
  ],
  "history": [
@@ -70,11 +69,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-12-31T06:38:19Z",
-   "last_seen": "2026-12-31T06:38:19Z",
-   "times": 262,
+   "last_seen": "2026-12-31T07:46:27Z",
+   "times": 263,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 578466262.3548943
+   "tvl_usd": 585147648.2903098
   },
   {
    "key": "the contract's own balance fell by 70% or more since the previous run (totalAssets(), token units, $1M or more gone)|base:0x7bfa7c4f149e7415b73bdedfe609237e29cbf34a",

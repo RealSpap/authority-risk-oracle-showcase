@@ -1,21 +1,25 @@
 {
- "run_utc": "2026-12-31T07:27:41Z",
- "state": "degraded",
+ "run_utc": "2026-12-31T13:00:49Z",
+ "state": "alarm",
  "health": {
   "state": "ok",
   "reasons": []
  },
  "findings": {
-  "state": "degraded",
+  "state": "alarm",
   "reasons": [
-   "4 second-opinion disagreement(s) to review"
+   "1 upgrade(s) executed on tracked contracts since the previous run",
+   "4 second-opinion disagreement(s) to review",
+   "1 high alert(s) from the rules firing now (an upgrade was executed: the implementation behind this contract changed since the previous run)"
   ]
  },
  "reasons": [
   "202 of 203 targets stale on the oracles",
   "1 retired target(s) listed apart, not counted stale (information, no change of state; names in latest.json `retired`)",
+  "1 upgrade(s) executed on tracked contracts since the previous run",
   "4 second-opinion disagreement(s) to review",
   "9 second-opinion disagreement(s) corroborated: the reader itself read and verified a second, weaker authority path on chain (listed in second_opinion.json under corroborated_disagreements with the facts read, recomputed at every run, not counted as a disagreement to review)",
+  "1 high alert(s) from the rules firing now (an upgrade was executed: the implementation behind this contract changed since the previous run)",
   "method hash not in registry on 9 oracle(s): no version is shown for it (data/method_versions.json)"
  ],
  "data_location": "https://raw.githubusercontent.com/RealSpap/authority-risk-oracle-showcase/watch-data/",
@@ -29,7 +33,7 @@
   "unread": [],
   "role_scan_behind_blocks": 0,
   "chain_ok": true,
-  "chain_entries": 758,
+  "chain_entries": 759,
   "signed": true,
   "signature_status": "signed",
   "signing_key": "11baca3ef6a69de4901c185f6cbbd3f93318fbb74f9961a8d39aead841adf409",
@@ -43,12 +47,12 @@
   },
   "methodology_mixed": 0,
   "disputes_open": 0,
-  "review_items": 23
+  "review_items": 24
  },
  "what": "the run's health in one record: ok / degraded / alarm with the reasons; written by scripts/run_status.py after every Watch run",
  "main_last_commit_age_days": 16,
- "runs_7d": 29,
- "previous_run_utc": "2026-12-31T06:17:45Z",
- "hours_since_previous_run": 1.2,
- "run_id": "52923466019.1"
+ "runs_7d": 30,
+ "previous_run_utc": "2026-12-31T07:27:41Z",
+ "hours_since_previous_run": 5.6,
+ "run_id": "52969089955.1"
 }

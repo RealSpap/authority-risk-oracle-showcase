@@ -1,4 +1,10 @@
-## Second opinion, 2026-12-31T07:39:25Z
+## Second opinion, 2026-12-31T13:12:49Z
+
+### 1 upgrade(s) executed since the previous run (2026-12-31T07:39:25Z)
+
+- **7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF** on solana: program redeployed since the previous run: slot 487055247 -> 488191752 (2026-12-31T12:21:11Z); the score reads who may upgrade, this is an upgrade that happened
+
+The code behind a tracked proxy changed: read what the new implementation does before trusting the score (the private pipeline's implementation check names the selectors added and dropped).
 
 ### 4 disagreement(s) with the published score
 

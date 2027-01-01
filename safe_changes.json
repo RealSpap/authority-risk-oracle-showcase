@@ -5,20 +5,20 @@
    "ecosystem": "robinhood",
    "safes": 25,
    "events": [],
-   "control": 19,
+   "control": 17,
    "status": "ok",
-   "fromBlock": 145865453,
-   "toBlock": 150694454,
+   "fromBlock": 146051198,
+   "toBlock": 150861729,
    "days_read": 7
   },
   {
    "ecosystem": "ethereum-l1",
    "safes": 15,
    "events": [],
-   "control": 8,
-   "status": "ok",
-   "fromBlock": 26702281,
-   "toBlock": 26752310,
+   "control": null,
+   "status": "UNREAD (Web3RPCError: {'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks wi)",
+   "fromBlock": 26704076,
+   "toBlock": 26754106,
    "days_read": 7
   },
   {
@@ -34,8 +34,8 @@
    "events": [],
    "control": null,
    "status": "UNREAD (call budget exhausted)",
-   "fromBlock": 74748912,
-   "toBlock": 77772914,
+   "fromBlock": 74857267,
+   "toBlock": 77881268,
    "days_read": 7
   },
   {
@@ -44,8 +44,8 @@
    "events": [],
    "control": 0,
    "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 80 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 55463317,
-   "toBlock": 56592172,
+   "fromBlock": 55503680,
+   "toBlock": 56632558,
    "days_read": 7,
    "control_witness": 80
   },
@@ -55,30 +55,31 @@
    "events": [],
    "control": 5,
    "status": "ok",
-   "fromBlock": 41163870,
-   "toBlock": 41768649,
+   "fromBlock": 41185492,
+   "toBlock": 41790271,
    "days_read": 7
   },
   {
    "ecosystem": "monad",
    "safes": 13,
    "events": [],
-   "control": 1,
-   "status": "ok",
-   "fromBlock": 135587335,
-   "toBlock": 135672339,
-   "days_read": 0.3
+   "control": 0,
+   "status": "UNREAD (control returned 0 ExecutionSuccess events on the tracked Safes and none from any Safe on the window's tail: the RPC may be truncating, not the Safes being idle)",
+   "fromBlock": 135658155,
+   "toBlock": 135744056,
+   "days_read": 0.3,
+   "control_witness": 0
   },
   {
    "ecosystem": "hyperliquid",
    "safes": 5,
    "events": [],
    "control": 0,
-   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 7 execution(s) from other Safes on the window's tail)",
-   "fromBlock": 55132715,
-   "toBlock": 55396234,
+   "status": "ok (quiet: no execution on the tracked Safes in the window; the endpoint served 5 execution(s) from other Safes on the window's tail)",
+   "fromBlock": 55154735,
+   "toBlock": 55418254,
    "days_read": 3.0,
-   "control_witness": 7
+   "control_witness": 5
   }
  ]
 }

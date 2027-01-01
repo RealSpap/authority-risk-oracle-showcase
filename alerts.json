@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2027-01-01T07:10:43Z",
- "run_utc": "2027-01-01T06:51:20Z",
+ "evaluated_utc": "2027-01-01T13:20:32Z",
+ "run_utc": "2027-01-01T13:00:46Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,30 +34,71 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 586017375.9454881,
+   "tvl_usd": 600097114.5234795,
    "first_seen": "2026-12-31T06:38:19Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 73785185,
-    "oracle_read_at": 1798786389,
+    "oracle_block": 73807730,
+    "oracle_read_at": 1798808564,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 55438692,
-     "block_end": 55438699,
-     "read_gap_seconds": 772,
-     "since_score_push_seconds": 1504937
+     "block_start": 55461245,
+     "block_end": null,
+     "read_gap_seconds": 786,
+     "since_score_push_seconds": 1527126
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73785185",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73807730",
     "reproduce_exact": false
    },
-   "previous_run": "2027-01-01T01:00:47Z",
+   "previous_run": "2027-01-01T06:51:20Z",
    "notified": true
+  },
+  {
+   "rule": "the contract's own balance fell by 30% to 70% since the previous run (totalAssets(), token units, $1M or more gone)",
+   "severity": "medium",
+   "chain": "Robinhood Chain",
+   "target": "0xde770c84fe66e063336b31737cfe9790f18c4087",
+   "title": "Spark Savings",
+   "score": 29,
+   "delta": 0,
+   "tvl_usd": 4887831.654849352,
+   "first_seen": "2027-01-01T13:20:32Z",
+   "new": true,
+   "evidence": [],
+   "reading": {
+    "oracle": "0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52",
+    "oracle_block": 171179672,
+    "oracle_read_at": 1798808448,
+    "composite": 29,
+    "previous_composite": 29,
+    "score_last_updated": 1797287158,
+    "second_opinion": {
+     "kind": "timelock",
+     "path": "DEFAULT_ADMIN_ROLE member 1 of 1 (AccessControl)",
+     "block_start": 151139552,
+     "block_end": 151139869,
+     "read_gap_seconds": 1003,
+     "since_score_push_seconds": 1522293
+    },
+    "reproduce": "cast call 0x9BF45734D09bC7CA39238e767B2af9AAc62a7f52 'getScore(address)' 0xde770c84fe66e063336b31737cfe9790f18c4087 --rpc-url https://rpc.testnet.chain.robinhood.com/rpc --block 171179672",
+    "reproduce_exact": false
+   },
+   "previous_run": "2027-01-01T06:51:20Z",
+   "balance": {
+    "symbol": "USDG",
+    "from": 4888198.448027,
+    "to": 2597449.194724,
+    "change_pct": -46.86,
+    "since": "2027-01-01T06:57:06Z"
+   },
+   "notified": true,
+   "delivered": []
   }
  ],
  "history": [
@@ -69,11 +110,32 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-12-31T06:38:19Z",
-   "last_seen": "2027-01-01T07:10:43Z",
-   "times": 267,
+   "last_seen": "2027-01-01T13:20:32Z",
+   "times": 268,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 586017375.9454881
+   "tvl_usd": 600097114.5234795
+  },
+  {
+   "key": "the contract's own balance fell by 30% to 70% since the previous run (totalAssets(), token units, $1M or more gone)|robinhood:0xde770c84fe66e063336b31737cfe9790f18c4087",
+   "rule": "the contract's own balance fell by 30% to 70% since the previous run (totalAssets(), token units, $1M or more gone)",
+   "severity": "medium",
+   "chain": "Robinhood Chain",
+   "target": "0xde770c84fe66e063336b31737cfe9790f18c4087",
+   "title": "Spark Savings",
+   "first_seen": "2027-01-01T13:20:32Z",
+   "last_seen": "2027-01-01T13:20:32Z",
+   "times": 1,
+   "score": 29,
+   "delta": 0,
+   "tvl_usd": 4887831.654849352,
+   "balance": {
+    "symbol": "USDG",
+    "from": 4888198.448027,
+    "to": 2597449.194724,
+    "change_pct": -46.86,
+    "since": "2027-01-01T06:57:06Z"
+   }
   },
   {
    "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|solana:7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF",

@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2027-01-01T01:21:21Z",
- "run_utc": "2027-01-01T01:00:47Z",
+ "evaluated_utc": "2027-01-01T07:10:43Z",
+ "run_utc": "2027-01-01T06:51:20Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,29 +34,29 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 583648507.3590713,
+   "tvl_usd": 586017375.9454881,
    "first_seen": "2026-12-31T06:38:19Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 73763815,
-    "oracle_read_at": 1798765370,
+    "oracle_block": 73785185,
+    "oracle_read_at": 1798786389,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 55417365,
-     "block_end": null,
-     "read_gap_seconds": 827,
-     "since_score_push_seconds": 1483973
+     "block_start": 55438692,
+     "block_end": 55438699,
+     "read_gap_seconds": 772,
+     "since_score_push_seconds": 1504937
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73763815",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73785185",
     "reproduce_exact": false
    },
-   "previous_run": "2026-12-31T19:01:08Z",
+   "previous_run": "2027-01-01T01:00:47Z",
    "notified": true
   }
  ],
@@ -69,11 +69,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-12-31T06:38:19Z",
-   "last_seen": "2027-01-01T01:21:21Z",
-   "times": 266,
+   "last_seen": "2027-01-01T07:10:43Z",
+   "times": 267,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 583648507.3590713
+   "tvl_usd": 586017375.9454881
   },
   {
    "key": "an upgrade was executed: the implementation behind this contract changed since the previous run|solana:7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF",

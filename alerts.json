@@ -1,6 +1,6 @@
 {
- "evaluated_utc": "2027-01-01T19:23:05Z",
- "run_utc": "2027-01-01T19:01:05Z",
+ "evaluated_utc": "2027-01-02T01:21:55Z",
+ "run_utc": "2027-01-02T01:00:55Z",
  "rules": [
   "score dropped by 10 or more",
   "score fell under 40",
@@ -34,29 +34,29 @@
    "title": "Kinetiq kHYPE",
    "score": 4,
    "delta": 0,
-   "tvl_usd": 612704732.705791,
+   "tvl_usd": 591083010.0608915,
    "first_seen": "2026-12-31T06:38:19Z",
    "new": false,
    "evidence": [],
    "reading": {
     "oracle": "0x50840a7667baEa9D05ad4ae3dCeb384724b58720",
-    "oracle_block": 73829832,
-    "oracle_read_at": 1798830317,
+    "oracle_block": 73851670,
+    "oracle_read_at": 1798851806,
     "composite": 4,
     "previous_composite": 4,
     "score_last_updated": 1797282224,
     "second_opinion": {
      "kind": "safe",
      "path": "EIP-1967 admin -> ProxyAdmin owner()",
-     "block_start": 55483373,
-     "block_end": 55483380,
-     "read_gap_seconds": 787,
-     "since_score_push_seconds": 1548880
+     "block_start": 55505239,
+     "block_end": 55505246,
+     "read_gap_seconds": 808,
+     "since_score_push_seconds": 1570390
     },
-    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://hyperliquid-testnet.drpc.org --block 73829832",
+    "reproduce": "cast call 0x50840a7667baEa9D05ad4ae3dCeb384724b58720 'getScore(address)' 0x393d0b87ed38fc779fd9611144ae649ba6082109 --rpc-url https://998.rpc.thirdweb.com --block 73851670",
     "reproduce_exact": false
    },
-   "previous_run": "2027-01-01T13:00:46Z",
+   "previous_run": "2027-01-01T19:01:05Z",
    "notified": true
   }
  ],
@@ -69,11 +69,11 @@
    "target": "0x393d0b87ed38fc779fd9611144ae649ba6082109",
    "title": "Kinetiq kHYPE",
    "first_seen": "2026-12-31T06:38:19Z",
-   "last_seen": "2027-01-01T19:23:05Z",
-   "times": 269,
+   "last_seen": "2027-01-02T01:21:55Z",
+   "times": 270,
    "score": 4,
    "delta": 0,
-   "tvl_usd": 612704732.705791
+   "tvl_usd": 591083010.0608915
   },
   {
    "key": "the contract's own balance fell by 30% to 70% since the previous run (totalAssets(), token units, $1M or more gone)|robinhood:0xde770c84fe66e063336b31737cfe9790f18c4087",

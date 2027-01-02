@@ -1,5 +1,5 @@
 {
- "run_utc": "2027-01-02T01:34:35Z",
+ "run_utc": "2027-01-02T01:49:01Z",
  "manifest": {
   "files": {
    "API.md": "d908126d34457312bd633895a9fc58943f4135a0235a8f88fb9e8e2e933acc98",
@@ -12,7 +12,7 @@
    "chain.json": "d30c5c3e287a8a510750f9497ed921da3918c56d2a718edc97f6be392599c0de",
    "coverage.json": "bffbb4216f69da2b13c364393ed53f5266dc2c513f52fccd0653b7c3795e22d1",
    "cross_chain.json": "81a7ae82015f34bf1448645c0f595295f496f0817308a3da00b75548dbff8281",
-   "digest.md": "a042c34d751115e6d0595736fd1ea9d770addc1279640137bba3055c315dcedb",
+   "digest.md": "05ef897952707cc613f30f9c64300cbcbd5dc9fe4c08786aeda1026156e35eca",
    "disputes.json": "a4ed324b59ea9a6e28d73f4b3dc0385f5e32551cecbfd94144f4cd966e7afcfd",
    "events.jsonl": "5ba7b6536e0166e03e5c5e2a4013d236dda66159ab557035b7c4605d7f8b6f6a",
    "feed.xml": "d05ac289fb19afe003cbe5a5999e1243cb9adaf2a6a5419dcf92c58702c44cd5",
@@ -1307,6 +1307,6 @@
  "signed": true,
  "what": "sha256 of every published watch file and the head of the event-log chain; Ed25519 over the canonical JSON of `manifest` (sort_keys, no spaces). Verify: python3 scripts/sign_run.py --watch watch --verify",
  "public_key": "11baca3ef6a69de4901c185f6cbbd3f93318fbb74f9961a8d39aead841adf409",
- "signature": "b50fb12631583cb72b892cee441f128e64364552a36dafc6315e94da722e6a1941d19b09010b560b549e1a03203046fd83c59e6ced49c672532cf6bd8c059104",
+ "signature": "43e68fc35802ca743cea1938d5d1f20e9907e24c3ccc840f77c341edc6114232d48ce7b837695c39e0881d5e4f5702567d9bbe6c1a5e3fc5c7957141d0f35a0c",
  "run_id": "53226491497.1"
 }
